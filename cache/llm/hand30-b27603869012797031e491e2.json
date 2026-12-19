@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112",
+ "act": "1961",
+ "amount_inr": 12628.57,
+ "rate": 0.2,
+ "ask_for": null,
+ "confidence": 0.72,
+ "explanation": "Units bought before 1 Apr 2023, so s.50AA doesn't apply. Held over 24 months, so it's long-term. Sold before 23 Jul 2024, so indexation applies (CII 280 to 363). Indexed cost is 259,286, so the gain is 60,714. Tax at 20% is 12,143, with no surcharge. Adding 4% cess gives 12,628.57."
+}

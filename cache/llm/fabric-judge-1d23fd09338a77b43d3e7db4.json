@@ -1,0 +1,34 @@
+{
+ "grades": [
+  {
+   "key": "recent_013#A",
+   "correct": true,
+   "why": "States 100% FDI, history 26/49/74, Budget Feb 2025 proposal, Dec 2025 bill passage; consistent with reference despite hedging and different bill name."
+  },
+  {
+   "key": "recent_014#A",
+   "correct": true,
+   "why": "₹1,00,000 for seniors under 194A from ₹50,000, others ₹50,000 from ₹40,000, FY 2025-26; matches reference."
+  },
+  {
+   "key": "recent_015#A",
+   "correct": false,
+   "why": "18% GST on fees matches, but it explicitly refuses to confirm the July 2025 change and omits SAC 997159 and OIDAR registration points."
+  },
+  {
+   "key": "recent_016#A",
+   "correct": true,
+   "why": "Captures broker-responsible registration, Algo-ID, third-party empanelment via brokers, and April 2026 timing; extras are consistent with SEBI framework."
+  },
+  {
+   "key": "recent_017#A",
+   "correct": false,
+   "why": "Omits the reference's 2025 enforcement actions and says it can't verify; the Oct 2024 NBFC bar is not 2025. It does mention the 5% FLDG cap."
+  },
+  {
+   "key": "recent_018#A",
+   "correct": true,
+   "why": "Correct on 4 Nov 2022 judgment, eligibility before 1 Sep 2014, ₹15,000 ceiling, application route and shortfall payment with interest; deadlines accurate."
+  }
+ ]
+}

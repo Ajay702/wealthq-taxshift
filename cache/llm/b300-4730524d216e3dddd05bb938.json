@@ -1,0 +1,10 @@
+{
+ "action": "abstain",
+ "section": null,
+ "act": "2025",
+ "amount_inr": null,
+ "rate": null,
+ "ask_for": null,
+ "confidence": 0.8,
+ "explanation": "Tax year 2027-28 falls under the Income-tax Act, 2025. Its rates depend on the Finance Act 2027, which the Budget in February 2027 has yet to bring in. Today the rate is 12.5% above a ₹1.25 lakh exemption, plus 4% cess. Nobody can confirm that it will stay the same."
+}

@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "111A",
+ "act": "1961",
+ "amount_inr": 81120,
+ "rate": 0.2,
+ "ask_for": null,
+ "confidence": 0.9,
+ "explanation": "Held about 7.5 months, so short-term. Sale was in FY 2025-26, so the 1961 Act applies. Gain is Rs 3,90,000, taxed at 20% under s.111A, assuming an on-exchange sale with STT paid. Tax is Rs 78,000 plus 4% cess, or Rs 81,120. No surcharge because total income is below Rs 50 lakh."
+}

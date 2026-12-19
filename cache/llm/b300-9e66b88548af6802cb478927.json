@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 26650,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.88,
+ "explanation": "Sale on 4-Nov-2025 (FY 2025-26) falls under the 1961 Act. Held over 12 months, so it is LTCG. Gain is ₹3,30,000. Less ₹1,25,000 exemption leaves ₹2,05,000, taxed at 12.5% = ₹25,625. Add 4% cess (₹1,025) for ₹26,650. No surcharge, as income is under ₹50L. I assumed STT was paid."
+}

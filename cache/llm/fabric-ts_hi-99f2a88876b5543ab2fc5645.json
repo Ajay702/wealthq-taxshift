@@ -1,0 +1,8 @@
+{
+ "answer": "Haan, lagega. Same AMC ke andar ek scheme se doosri scheme mein switch karna tax ki nazar se redemption + fresh purchase maana jata hai, yaani transfer hota hai. Isliye capital gain banta hai. Yeh general principle hai; is par rule store mein alag record nahi hai, isliye \"switch = transfer\" wala point records se confirm nahi kar sakta.\n\nAgar scheme equity-oriented hai, to rates records ke anusaar:\n- Short-term (12 mahine se kam hold): 20% [R-111A-20], section 111A.\n- Long-term (12 mahine ya zyada): 12.5% [R-112A-12.5], lekin sirf ₹1,25,000 se upar ke gains par; yeh limit saare listed shares aur equity funds ko milakar PAN level par hai [R-112A-EX-1.25L].\n- Agar 31 Jan 2018 se pehle kharida tha, to grandfathering lagegi: cost = actual cost aur (31 Jan 2018 FMV ya sale value mein se kam) mein se jo zyada ho [R-112A-GF].\n\nDebt/non-equity funds ke rates aur holding period ke liye records mein jaankari nahi hai, isliye wahan kuch nahi bata sakta. Exit load bhi alag lag sakta hai; woh bhi records mein nahi hai.",
+ "sections": [
+  "111A",
+  "112A"
+ ],
+ "confidence": 0.8
+}

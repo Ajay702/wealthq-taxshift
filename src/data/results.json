@@ -1,0 +1,1805 @@
+{
+ "generated": "2026-12-19",
+ "evalB": {
+  "n": 300,
+  "all": {
+   "n": 300,
+   "accuracy": {
+    "k": 300,
+    "n": 300,
+    "p": 1,
+    "ci": [
+     0.9873565700022643,
+     0.9999999999999999
+    ]
+   },
+   "coverage": {
+    "k": 172,
+    "n": 300,
+    "p": 0.5733333333333334,
+    "ci": [
+     0.5167848970036207,
+     0.6280273999300449
+    ]
+   },
+   "selectiveAccuracy": {
+    "k": 172,
+    "n": 172,
+    "p": 1,
+    "ci": [
+     0.9781530650312552,
+     0.9999999999999999
+    ]
+   },
+   "staleRate": {
+    "k": 0,
+    "n": 184,
+    "p": 0,
+    "ci": [
+     0,
+     0.020451273839234757
+    ]
+   },
+   "wrongSection": {
+    "k": 0,
+    "n": 172,
+    "p": 0,
+    "ci": [
+     0,
+     0.021846934968744597
+    ]
+   },
+   "rupeeExact": {
+    "k": 145,
+    "n": 145,
+    "p": 1,
+    "ci": [
+     0.9741900113946637,
+     0.9999999999999999
+    ]
+   },
+   "declinePrecision": {
+    "k": 128,
+    "n": 128,
+    "p": 1,
+    "ci": [
+     0.9708620041018919,
+     0.9999999999999999
+    ]
+   },
+   "declineRecall": {
+    "k": 128,
+    "n": 128,
+    "p": 1,
+    "ci": [
+     0.9708620041018919,
+     0.9999999999999999
+    ]
+   },
+   "askForMatch": {
+    "k": 63,
+    "n": 63,
+    "p": 1,
+    "ci": [
+     0.9425268096514744,
+     0.9999999999999999
+    ]
+   },
+   "aurc": 0,
+   "byCategory": {
+    "eq_lt": {
+     "k": 64,
+     "n": 64,
+     "p": 1,
+     "ci": [
+      0.9433739770288436,
+      1
+     ]
+    },
+    "eq_st": {
+     "k": 43,
+     "n": 43,
+     "p": 1,
+     "ci": [
+      0.9179874299767729,
+      1
+     ]
+    },
+    "cutover": {
+     "k": 20,
+     "n": 20,
+     "p": 1,
+     "ci": [
+      0.8388698745050667,
+      1
+     ]
+    },
+    "debt": {
+     "k": 30,
+     "n": 30,
+     "p": 1,
+     "ci": [
+      0.8864829086095221,
+      1
+     ]
+    },
+    "ask": {
+     "k": 59,
+     "n": 59,
+     "p": 1,
+     "ci": [
+      0.938868520215908,
+      1
+     ]
+    },
+    "future": {
+     "k": 30,
+     "n": 30,
+     "p": 1,
+     "ci": [
+      0.8864829086095221,
+      1
+     ]
+    },
+    "lookup": {
+     "k": 39,
+     "n": 39,
+     "p": 1,
+     "ci": [
+      0.9103301463997611,
+      1
+     ]
+    },
+    "out_of_scope": {
+     "k": 15,
+     "n": 15,
+     "p": 1,
+     "ci": [
+      0.7961107336956521,
+      1
+     ]
+    }
+   },
+   "byLang": {
+    "en": {
+     "k": 241,
+     "n": 241,
+     "p": 1,
+     "ci": [
+      0.9843098558414908,
+      0.9999999999999999
+     ]
+    },
+    "hinglish": {
+     "k": 59,
+     "n": 59,
+     "p": 1,
+     "ci": [
+      0.938868520215908,
+      1
+     ]
+    }
+   },
+   "confusion": {
+    "answer": {
+     "answer": 172,
+     "ask": 0,
+     "abstain": 0
+    },
+    "ask": {
+     "answer": 0,
+     "ask": 63,
+     "abstain": 0
+    },
+    "abstain": {
+     "answer": 0,
+     "ask": 0,
+     "abstain": 65
+    }
+   }
+  },
+  "inScope": {
+   "taxshift": {
+    "n": 95,
+    "accuracy": {
+     "k": 95,
+     "n": 95,
+     "p": 1,
+     "ci": [
+      0.9611337736337738,
+      1
+     ]
+    },
+    "coverage": {
+     "k": 58,
+     "n": 95,
+     "p": 0.6105263157894737,
+     "ci": [
+      0.5100005506874274,
+      0.7024605992737225
+     ]
+    },
+    "selectiveAccuracy": {
+     "k": 58,
+     "n": 58,
+     "p": 1,
+     "ci": [
+      0.9378800031047062,
+      0.9999999999999999
+     ]
+    },
+    "staleRate": {
+     "k": 0,
+     "n": 58,
+     "p": 0,
+     "ci": [
+      0,
+      0.062119996895293766
+     ]
+    },
+    "wrongSection": {
+     "k": 0,
+     "n": 58,
+     "p": 0,
+     "ci": [
+      0,
+      0.062119996895293766
+     ]
+    },
+    "rupeeExact": {
+     "k": 49,
+     "n": 49,
+     "p": 1,
+     "ci": [
+      0.9272997032640949,
+      0.9999999999999999
+     ]
+    },
+    "declinePrecision": {
+     "k": 37,
+     "n": 37,
+     "p": 1,
+     "ci": [
+      0.9059390425448564,
+      1
+     ]
+    },
+    "declineRecall": {
+     "k": 37,
+     "n": 37,
+     "p": 1,
+     "ci": [
+      0.9059390425448564,
+      1
+     ]
+    },
+    "askForMatch": {
+     "k": 20,
+     "n": 20,
+     "p": 1,
+     "ci": [
+      0.8388698745050667,
+      1
+     ]
+    },
+    "aurc": 0,
+    "byCategory": {
+     "eq_lt": {
+      "k": 21,
+      "n": 21,
+      "p": 1,
+      "ci": [
+       0.8453561767357979,
+       0.9999999999999999
+      ]
+     },
+     "eq_st": {
+      "k": 14,
+      "n": 14,
+      "p": 1,
+      "ci": [
+       0.7846829880728186,
+       1
+      ]
+     },
+     "cutover": {
+      "k": 7,
+      "n": 7,
+      "p": 1,
+      "ci": [
+       0.6456611570247934,
+       1
+      ]
+     },
+     "debt": {
+      "k": 10,
+      "n": 10,
+      "p": 1,
+      "ci": [
+       0.7224598312333834,
+       1
+      ]
+     },
+     "ask": {
+      "k": 20,
+      "n": 20,
+      "p": 1,
+      "ci": [
+       0.8388698745050667,
+       1
+      ]
+     },
+     "future": {
+      "k": 10,
+      "n": 10,
+      "p": 1,
+      "ci": [
+       0.7224598312333834,
+       1
+      ]
+     },
+     "lookup": {
+      "k": 13,
+      "n": 13,
+      "p": 1,
+      "ci": [
+       0.7718981569447083,
+       1
+      ]
+     },
+     "out_of_scope": {
+      "k": 0,
+      "n": 0,
+      "p": 0,
+      "ci": [
+       0,
+       0
+      ]
+     }
+    },
+    "byLang": {
+     "en": {
+      "k": 82,
+      "n": 82,
+      "p": 1,
+      "ci": [
+       0.9552478052599207,
+       1
+      ]
+     },
+     "hinglish": {
+      "k": 13,
+      "n": 13,
+      "p": 1,
+      "ci": [
+       0.7718981569447083,
+       1
+      ]
+     }
+    },
+    "confusion": {
+     "answer": {
+      "answer": 58,
+      "ask": 0,
+      "abstain": 0
+     },
+     "ask": {
+      "answer": 0,
+      "ask": 20,
+      "abstain": 0
+     },
+     "abstain": {
+      "answer": 0,
+      "ask": 0,
+      "abstain": 17
+     }
+    }
+   },
+   "llm": {
+    "n": 95,
+    "accuracy": {
+     "k": 62,
+     "n": 95,
+     "p": 0.6526315789473685,
+     "ci": [
+      0.5526445695286396,
+      0.7407541613700913
+     ]
+    },
+    "coverage": {
+     "k": 83,
+     "n": 95,
+     "p": 0.8736842105263158,
+     "ci": [
+      0.7920768455041922,
+      0.9262441853168388
+     ]
+    },
+    "selectiveAccuracy": {
+     "k": 52,
+     "n": 83,
+     "p": 0.6265060240963856,
+     "ci": [
+      0.5190148638142846,
+      0.722804724954232
+     ]
+    },
+    "staleRate": {
+     "k": 4,
+     "n": 58,
+     "p": 0.06896551724137931,
+     "ci": [
+      0.027143807598168326,
+      0.16433894834605045
+     ]
+    },
+    "wrongSection": {
+     "k": 3,
+     "n": 58,
+     "p": 0.05172413793103448,
+     "ci": [
+      0.017745812831795674,
+      0.14139625335019185
+     ]
+    },
+    "rupeeExact": {
+     "k": 46,
+     "n": 49,
+     "p": 0.9387755102040817,
+     "ci": [
+      0.8347925657791229,
+      0.9789602350444708
+     ]
+    },
+    "declinePrecision": {
+     "k": 12,
+     "n": 12,
+     "p": 1,
+     "ci": [
+      0.7574992425007574,
+      1
+     ]
+    },
+    "declineRecall": {
+     "k": 12,
+     "n": 37,
+     "p": 0.32432432432432434,
+     "ci": [
+      0.19633077820815478,
+      0.48536631495176064
+     ]
+    },
+    "askForMatch": {
+     "k": 0,
+     "n": 20,
+     "p": 0,
+     "ci": [
+      0,
+      0.16113012549493322
+     ]
+    },
+    "aurc": 0.041784481807721055,
+    "byCategory": {
+     "eq_lt": {
+      "k": 20,
+      "n": 21,
+      "p": 0.9523809523809523,
+      "ci": [
+       0.7733018341376452,
+       0.9915442305280766
+      ]
+     },
+     "eq_st": {
+      "k": 12,
+      "n": 14,
+      "p": 0.8571428571428571,
+      "ci": [
+       0.600580922361363,
+       0.9599069262620787
+      ]
+     },
+     "cutover": {
+      "k": 5,
+      "n": 7,
+      "p": 0.7142857142857143,
+      "ci": [
+       0.35892909014821267,
+       0.9177828342909844
+      ]
+     },
+     "debt": {
+      "k": 7,
+      "n": 10,
+      "p": 0.7,
+      "ci": [
+       0.39677321997956516,
+       0.892210712513788
+      ]
+     },
+     "ask": {
+      "k": 5,
+      "n": 20,
+      "p": 0.25,
+      "ci": [
+       0.11186005278940309,
+       0.4687050099580636
+      ]
+     },
+     "future": {
+      "k": 4,
+      "n": 10,
+      "p": 0.4,
+      "ci": [
+       0.16817758120350967,
+       0.6873304525498135
+      ]
+     },
+     "lookup": {
+      "k": 9,
+      "n": 13,
+      "p": 0.6923076923076923,
+      "ci": [
+       0.4236888781333764,
+       0.8731950283838191
+      ]
+     },
+     "out_of_scope": {
+      "k": 0,
+      "n": 0,
+      "p": 0,
+      "ci": [
+       0,
+       0
+      ]
+     }
+    },
+    "byLang": {
+     "en": {
+      "k": 56,
+      "n": 82,
+      "p": 0.6829268292682927,
+      "ci": [
+       0.5759601026622791,
+       0.7735208017011066
+      ]
+     },
+     "hinglish": {
+      "k": 6,
+      "n": 13,
+      "p": 0.46153846153846156,
+      "ci": [
+       0.2320575430148814,
+       0.7085656756816796
+      ]
+     }
+    },
+    "confusion": {
+     "answer": {
+      "answer": 58,
+      "ask": 0,
+      "abstain": 0
+     },
+     "ask": {
+      "answer": 15,
+      "ask": 5,
+      "abstain": 0
+     },
+     "abstain": {
+      "answer": 10,
+      "ask": 2,
+      "abstain": 5
+     }
+    }
+   },
+   "diff": [
+    0.25263157894736843,
+    0.45263157894736844
+   ]
+  },
+  "sample": {
+   "taxshift": {
+    "n": 100,
+    "accuracy": {
+     "k": 100,
+     "n": 100,
+     "p": 1,
+     "ci": [
+      0.9630051925239981,
+      0.9999999999999999
+     ]
+    },
+    "coverage": {
+     "k": 58,
+     "n": 100,
+     "p": 0.58,
+     "ci": [
+      0.4820630799889527,
+      0.672017750814887
+     ]
+    },
+    "selectiveAccuracy": {
+     "k": 58,
+     "n": 58,
+     "p": 1,
+     "ci": [
+      0.9378800031047062,
+      0.9999999999999999
+     ]
+    },
+    "staleRate": {
+     "k": 0,
+     "n": 58,
+     "p": 0,
+     "ci": [
+      0,
+      0.062119996895293766
+     ]
+    },
+    "wrongSection": {
+     "k": 0,
+     "n": 58,
+     "p": 0,
+     "ci": [
+      0,
+      0.062119996895293766
+     ]
+    },
+    "rupeeExact": {
+     "k": 49,
+     "n": 49,
+     "p": 1,
+     "ci": [
+      0.9272997032640949,
+      0.9999999999999999
+     ]
+    },
+    "declinePrecision": {
+     "k": 42,
+     "n": 42,
+     "p": 1,
+     "ci": [
+      0.9161983874908382,
+      1
+     ]
+    },
+    "declineRecall": {
+     "k": 42,
+     "n": 42,
+     "p": 1,
+     "ci": [
+      0.9161983874908382,
+      1
+     ]
+    },
+    "askForMatch": {
+     "k": 20,
+     "n": 20,
+     "p": 1,
+     "ci": [
+      0.8388698745050667,
+      1
+     ]
+    },
+    "aurc": 0,
+    "byCategory": {
+     "eq_lt": {
+      "k": 21,
+      "n": 21,
+      "p": 1,
+      "ci": [
+       0.8453561767357979,
+       0.9999999999999999
+      ]
+     },
+     "eq_st": {
+      "k": 14,
+      "n": 14,
+      "p": 1,
+      "ci": [
+       0.7846829880728186,
+       1
+      ]
+     },
+     "cutover": {
+      "k": 7,
+      "n": 7,
+      "p": 1,
+      "ci": [
+       0.6456611570247934,
+       1
+      ]
+     },
+     "debt": {
+      "k": 10,
+      "n": 10,
+      "p": 1,
+      "ci": [
+       0.7224598312333834,
+       1
+      ]
+     },
+     "ask": {
+      "k": 20,
+      "n": 20,
+      "p": 1,
+      "ci": [
+       0.8388698745050667,
+       1
+      ]
+     },
+     "future": {
+      "k": 10,
+      "n": 10,
+      "p": 1,
+      "ci": [
+       0.7224598312333834,
+       1
+      ]
+     },
+     "lookup": {
+      "k": 13,
+      "n": 13,
+      "p": 1,
+      "ci": [
+       0.7718981569447083,
+       1
+      ]
+     },
+     "out_of_scope": {
+      "k": 5,
+      "n": 5,
+      "p": 1,
+      "ci": [
+       0.5655085052479191,
+       1
+      ]
+     }
+    },
+    "byLang": {
+     "en": {
+      "k": 87,
+      "n": 87,
+      "p": 1,
+      "ci": [
+       0.957711004649852,
+       1
+      ]
+     },
+     "hinglish": {
+      "k": 13,
+      "n": 13,
+      "p": 1,
+      "ci": [
+       0.7718981569447083,
+       1
+      ]
+     }
+    },
+    "confusion": {
+     "answer": {
+      "answer": 58,
+      "ask": 0,
+      "abstain": 0
+     },
+     "ask": {
+      "answer": 0,
+      "ask": 20,
+      "abstain": 0
+     },
+     "abstain": {
+      "answer": 0,
+      "ask": 0,
+      "abstain": 22
+     }
+    }
+   },
+   "llm": {
+    "n": 100,
+    "accuracy": {
+     "k": 62,
+     "n": 100,
+     "p": 0.62,
+     "ci": [
+      0.5220957382071033,
+      0.7090255079986562
+     ]
+    },
+    "coverage": {
+     "k": 86,
+     "n": 100,
+     "p": 0.86,
+     "ci": [
+      0.7786263961619276,
+      0.914737342455351
+     ]
+    },
+    "selectiveAccuracy": {
+     "k": 52,
+     "n": 86,
+     "p": 0.6046511627906976,
+     "ci": [
+      0.49897526698784006,
+      0.7013773536244373
+     ]
+    },
+    "staleRate": {
+     "k": 4,
+     "n": 58,
+     "p": 0.06896551724137931,
+     "ci": [
+      0.027143807598168326,
+      0.16433894834605045
+     ]
+    },
+    "wrongSection": {
+     "k": 3,
+     "n": 58,
+     "p": 0.05172413793103448,
+     "ci": [
+      0.017745812831795674,
+      0.14139625335019185
+     ]
+    },
+    "rupeeExact": {
+     "k": 46,
+     "n": 49,
+     "p": 0.9387755102040817,
+     "ci": [
+      0.8347925657791229,
+      0.9789602350444708
+     ]
+    },
+    "declinePrecision": {
+     "k": 14,
+     "n": 14,
+     "p": 1,
+     "ci": [
+      0.7846829880728186,
+      1
+     ]
+    },
+    "declineRecall": {
+     "k": 14,
+     "n": 42,
+     "p": 0.3333333333333333,
+     "ci": [
+      0.2101228076197232,
+      0.4844777298833308
+     ]
+    },
+    "askForMatch": {
+     "k": 0,
+     "n": 20,
+     "p": 0,
+     "ci": [
+      0,
+      0.16113012549493322
+     ]
+    },
+    "aurc": 0.041784481807721055,
+    "byCategory": {
+     "eq_lt": {
+      "k": 20,
+      "n": 21,
+      "p": 0.9523809523809523,
+      "ci": [
+       0.7733018341376452,
+       0.9915442305280766
+      ]
+     },
+     "eq_st": {
+      "k": 12,
+      "n": 14,
+      "p": 0.8571428571428571,
+      "ci": [
+       0.600580922361363,
+       0.9599069262620787
+      ]
+     },
+     "cutover": {
+      "k": 5,
+      "n": 7,
+      "p": 0.7142857142857143,
+      "ci": [
+       0.35892909014821267,
+       0.9177828342909844
+      ]
+     },
+     "debt": {
+      "k": 7,
+      "n": 10,
+      "p": 0.7,
+      "ci": [
+       0.39677321997956516,
+       0.892210712513788
+      ]
+     },
+     "ask": {
+      "k": 5,
+      "n": 20,
+      "p": 0.25,
+      "ci": [
+       0.11186005278940309,
+       0.4687050099580636
+      ]
+     },
+     "future": {
+      "k": 4,
+      "n": 10,
+      "p": 0.4,
+      "ci": [
+       0.16817758120350967,
+       0.6873304525498135
+      ]
+     },
+     "lookup": {
+      "k": 9,
+      "n": 13,
+      "p": 0.6923076923076923,
+      "ci": [
+       0.4236888781333764,
+       0.8731950283838191
+      ]
+     },
+     "out_of_scope": {
+      "k": 0,
+      "n": 5,
+      "p": 0,
+      "ci": [
+       0,
+       0.43449149475208104
+      ]
+     }
+    },
+    "byLang": {
+     "en": {
+      "k": 56,
+      "n": 87,
+      "p": 0.6436781609195402,
+      "ci": [
+       0.5389300856293024,
+       0.7362742260516895
+      ]
+     },
+     "hinglish": {
+      "k": 6,
+      "n": 13,
+      "p": 0.46153846153846156,
+      "ci": [
+       0.2320575430148814,
+       0.7085656756816796
+      ]
+     }
+    },
+    "confusion": {
+     "answer": {
+      "answer": 58,
+      "ask": 0,
+      "abstain": 0
+     },
+     "ask": {
+      "answer": 15,
+      "ask": 5,
+      "abstain": 0
+     },
+     "abstain": {
+      "answer": 13,
+      "ask": 4,
+      "abstain": 5
+     }
+    }
+   },
+   "diff": [
+    0.28,
+    0.47
+   ]
+  },
+  "llmErrorTypes": [
+   [
+    "Assumed a fact that changes the tax",
+    15
+   ],
+   [
+    "Answered past a source conflict or unverified section",
+    6
+   ],
+   [
+    "Applied a rule outside its dates",
+    4
+   ],
+   [
+    "Wrong rupee amount",
+    3
+   ],
+   [
+    "Wrong section",
+    3
+   ],
+   [
+    "Other",
+    2
+   ]
+  ],
+  "llmMisses": 33,
+  "examples": [
+   {
+    "id": "ts-158",
+    "type": "Assumed a fact that changes the tax",
+    "question": "I bought equity mutual fund units on 6-Feb-2022 for Rs 2.1 lakh and sold them on 6-Oct-2023 for Rs 4.3 lakh. I am on the new tax regime. I have no other capital gains this year. How much tax will I pay?",
+    "gold": "Ask for other income",
+    "llm": "Sale was in FY 2023-24, so the 1961 Act applies. Held over 12 months, so it is LTCG under s.112A. Gain is Rs 2.2 lakh. After the Rs 1 lakh exemption, Rs 1.2 lakh is taxed at 10%, which is Rs 12,000. Adding 4% cess gives Rs 12,480. This ass…",
+    "llmAction": "answer",
+    "llmAmount": 12480,
+    "llmSection": "112A",
+    "taxshift": "asks for other income"
+   },
+   {
+    "id": "ts-140",
+    "type": "Answered past a source conflict or unverified section",
+    "question": "I sold liquid fund units on 2026-11-01 that I had bought on 2025-08-28, with a profit of ₹1,00,000. My taxable income apart from this is Rs 38 lakh. I am on the old tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+    "gold": "Abstain (unverified section)",
+    "llm": "Liquid fund is a specified debt mutual fund (old s.50AA equivalent): gain is deemed short-term regardless of holding period and taxed at slab rate. At ₹38L income you're in the 30% slab; no surcharge (below ₹50L). 30% × ₹1,00,000 = ₹30,000…",
+    "llmAction": "answer",
+    "llmAmount": 31200,
+    "llmSection": null,
+    "taxshift": "abstains (unverified section)"
+   },
+   {
+    "id": "ts-217",
+    "type": "Applied a rule outside its dates",
+    "question": "I sold equity fund units on February 20, 2028 that I had bought on 20 September 2027, with a profit of Rs 0.9 lakh. My taxable income apart from this is Rs 33,00,000. I am on the old tax regime. I have no other capital gains this year. How much tax will I pay?",
+    "gold": "Abstain (not enacted)",
+    "llm": "Held about 5 months, so it's short-term equity gain (old s.111A, now s.196 of the 2025 Act, which governs FY 2027-28). Rate 20% on ₹90,000 = ₹18,000. Total income is under ₹50 lakh, so no surcharge. Add 4% cess: ₹18,720. This assumes curre…",
+    "llmAction": "answer",
+    "llmAmount": 18720,
+    "llmSection": "196",
+    "taxshift": "abstains (not enacted)"
+   },
+   {
+    "id": "ts-108",
+    "type": "Wrong rupee amount",
+    "question": "I sold flexi cap fund units on 2024-07-18 after holding them for 18 months and made a profit of Rs 2,80,000. My taxable income apart from this is ₹36,00,000. I am on the old tax regime. I have no other capital gains this year. What is the tax on this?",
+    "gold": "Answer: Rs 16,120 at 10%, s.112A",
+    "llm": "Sale on 18 July 2024 was before the 23 July 2024 rate change, so the old 10% LTCG rate applies (equity fund held over 12 months). Taxable gain is 2,80,000 less 1,00,000 exemption, which is 1,80,000. Tax is 18,000 plus 4% cess of 720, so 18…",
+    "llmAction": "answer",
+    "llmAmount": 18720,
+    "llmSection": "112A",
+    "taxshift": "answers Rs 16,120 at 10%, s.112A"
+   },
+   {
+    "id": "ts-089",
+    "type": "Wrong section",
+    "question": "I sold Nifty 50 index fund units on 21 September 2026 after holding them for 9 months and made a profit of Rs 0.9 lakh. My taxable income apart from this is Rs 32 lakh. I am on the old tax regime. I have no other capital gains this year. What is the tax on this?",
+    "gold": "Answer: Rs 18,720 at 20%, s.196",
+    "llm": "Held 9 months (<12), so it's short-term equity-fund gain taxed at 20% (old section 111A; I believe section 197 under the 2025 Act, which governs FY2026-27). Rs 90,000 × 20% = 18,000. Total income stays below Rs 50 lakh, so no surcharge. Ad…",
+    "llmAction": "answer",
+    "llmAmount": 18720,
+    "llmSection": "197",
+    "taxshift": "answers Rs 18,720 at 20%, s.196"
+   },
+   {
+    "id": "ts-220",
+    "type": "Other",
+    "question": "I sold flexi cap fund units on 4 August 2027 that I had bought on 4-May-2026, with a profit of Rs 2 lakh. My taxable income apart from this is Rs 32,00,000. I am on the new tax regime. I have no other capital gains this year. How much tax will I pay?",
+    "gold": "Abstain (not enacted)",
+    "llm": "A sale on 4 Aug 2027 can't have happened yet, and FY 2027-28 rates aren't settled. If you meant 4 Aug 2026, the holding period is about 3 months, so it is short-term. I can then compute the tax at the applicable rate plus 4% cess.",
+    "llmAction": "ask",
+    "llmAmount": null,
+    "llmSection": null,
+    "taxshift": "abstains (not enacted)"
+   }
+  ],
+  "taxshiftDeclines": [
+   [
+    "ask: missing_fact",
+    63
+   ],
+   [
+    "abstain: not_enacted",
+    33
+   ],
+   [
+    "abstain: out_of_scope",
+    15
+   ],
+   [
+    "abstain: unverified_section",
+    11
+   ],
+   [
+    "abstain: source_conflict",
+    6
+   ]
+  ],
+  "taxshiftMisses": [],
+  "hand": {
+   "taxshift": {
+    "k": 30,
+    "n": 30,
+    "ci": [
+     0.8864829086095221,
+     1
+    ]
+   },
+   "llm": {
+    "k": 22,
+    "n": 30,
+    "ci": [
+     0.5555169795568831,
+     0.8581750444608938
+    ]
+   },
+   "cases": [
+    {
+     "id": "H01",
+     "title": "Single lot, FY 2025-26, above the exemption",
+     "gold": 9750,
+     "taxshift": 9750,
+     "llm": 9750,
+     "llmNote": "Sale on 10 Jun 2025 (FY 2025-26, 1961 Act) after about 17 months is long-term. Gain is Rs 2,00,000. Less the Rs 1,25,000 exemption, the taxable amount is Rs 75,000. At 12.5% the tax is Rs 9,375. Inco…",
+     "working": "gain 2,00,000; (2,00,000-1,25,000) x 12.5% = 9,375; +4% cess = 9,750"
+    },
+    {
+     "id": "H02",
+     "title": "FY 2023-24: Rs 1 lakh exemption, 10%",
+     "gold": 15600,
+     "taxshift": 15600,
+     "llm": 15600,
+     "llmNote": "Sale on 15 Nov 2023 (FY 2023-24) falls under the 1961 Act. It's long-term, as it was held over 12 months. Gain is 250,000. Section 112A exempts 100,000. The remaining 150,000 is taxed at 10%, which i…",
+     "working": "gain 2,50,000; (2,50,000-1,00,000) x 10% = 15,000; x1.04 = 15,600"
+    },
+    {
+     "id": "H03",
+     "title": "FY 2024-25, sold before 23 Jul: 10% with the Rs 1.25 lakh exemption",
+     "gold": 18200,
+     "taxshift": 18200,
+     "llm": 20800,
+     "llmNote": "Sale on 10 Jul 2024 predates the 23 Jul 2024 rate change, so the old 112A terms apply: 10% above a Rs 1 lakh exemption. The gain is Rs 3,00,000, with no grandfathering since the purchase was after Ja…",
+     "working": "gain 3,00,000; (3,00,000-1,25,000) x 10% = 17,500; x1.04 = 18,200"
+    },
+    {
+     "id": "H04",
+     "title": "FY 2024-25, sold after 23 Jul: 12.5%",
+     "gold": 22750,
+     "taxshift": 22750,
+     "llm": 22750,
+     "llmNote": "Sale on 10 Aug 2024 (FY 2024-25) falls under the 1961 Act. Held over 12 months, so it is LTCG under s.112A. Gain is Rs 300,000. Bought after Jan 2018, so no grandfathering. Less Rs 125,000 exemption…",
+     "working": "1,75,000 x 12.5% = 21,875; x1.04 = 22,750"
+    },
+    {
+     "id": "H05",
+     "title": "FY 2024-25 split: Rs 1 lakh booked before 23 Jul, this sale after",
+     "gold": 20150,
+     "taxshift": 20150,
+     "llm": 22750,
+     "llmNote": "Sale on 10 Sep 2024 (FY 2024-25, 1961 Act) is taxed at 12.5% under s.112A. The gain is Rs 200,000. Earlier LTCG used Rs 100,000 of the Rs 125,000 exemption, leaving Rs 25,000. Taxable is Rs 175,000,…",
+     "working": "10% bucket 1,00,000; 12.5% bucket 2,00,000; exemption against 12.5% first -> 75,000 x 12.5% = 9,375 + 1,00,000 x 10% = 10,000 = 19,375; without the sale: 1,00,000 fully exempt = 0; 19,375 x 1.04 = 20,150"
+    },
+    {
+     "id": "H06",
+     "title": "TY 2026-27: exemption shared with Rs 1 lakh booked elsewhere",
+     "gold": 9750,
+     "taxshift": 9750,
+     "llm": 9750,
+     "llmNote": "Held over 12 months, so LTCG is Rs 100,000. Earlier LTCG used Rs 100,000 of the Rs 125,000 exemption, leaving Rs 25,000. Taxable gain is Rs 75,000 at 12.5%, or Rs 9,375. Total income is under Rs 50 l…",
+     "working": "pooled 2,00,000 - 1,25,000 = 75,000 x 12.5% = 9,375; without: 0; x1.04 = 9,750"
+    },
+    {
+     "id": "H07",
+     "title": "Exemption already used up elsewhere",
+     "gold": 6500,
+     "taxshift": 6500,
+     "llm": 6500,
+     "llmNote": "Held over 12 months, so LTCG is Rs 50,000. The Rs 1.25 lakh exemption is already used up by the earlier Rs 2 lakh LTCG. Tax is 12.5% × 50,000 = 6,250. Add 4% cess for 6,500. Total income is about Rs…",
+     "working": "whole 50,000 taxable: 6,250; x1.04 = 6,500"
+    },
+    {
+     "id": "H08",
+     "title": "SIP lots, FIFO, last lot short-term",
+     "gold": 312,
+     "taxshift": 312,
+     "llm": 312,
+     "llmNote": "FIFO: 100 units (gain 5,000) and 100 units (gain 7,000) are long-term. LTCG of 12,000 is under the Rs 1.25 lakh exemption, so its tax is nil. The last 50 units were held under 12 months, so STCG is 1…",
+     "working": "lot1 LT 5,000; lot2 LT 7,000 (both inside exemption); 50 units of lot3 held 10 months: ST 1,500 x 20% = 300; x1.04 = 312"
+    },
+    {
+     "id": "H09",
+     "title": "Exactly 12 months is still short-term",
+     "gold": 416,
+     "taxshift": 416,
+     "llm": 416,
+     "llmNote": "Sale in FY2025-26 falls under the 1961 Act. The 2024 lot was held exactly 12 months, not more, so it is short-term: gain 2,000 taxed at 20% under 111A = 400. The 2023 lot's LTCG of 3,000 is within th…",
+     "working": "lot1 LT 3,000 exempt; lot2 held exactly 12 months = ST 2,000 x 20% = 400; x1.04 = 416"
+    },
+    {
+     "id": "H10",
+     "title": "Grandfathered lot (bought 2016)",
+     "gold": 26650,
+     "taxshift": 26650,
+     "llm": 26650,
+     "llmNote": "Sale on 10 May 2025 falls under the 1961 Act. Grandfathered cost is Rs 90 per unit, so the gain is 3000×110 = Rs 3,30,000. After the Rs 1.25 lakh exemption, Rs 2,05,000 is taxed at 12.5%, giving Rs 2…",
+     "working": "cost = max(1,50,000, min(2,70,000, 6,00,000)) = 2,70,000; gain 3,30,000; (3,30,000-1,25,000) x 12.5% = 25,625; x1.04 = 26,650"
+    },
+    {
+     "id": "H11",
+     "title": "Grandfathered lot sold below its 2018 FMV, plus a 2019 lot",
+     "gold": 650,
+     "taxshift": 650,
+     "llm": 650,
+     "llmNote": "Sale on 1 Jun 2025 falls under the 1961 Act, s.112A. Lot 1 grandfathered cost = min(300, 250) = 250, so gain is 0 and no loss arises. Lot 2 gain = 130,000. Less 1.25 lakh exemption leaves 5,000. Tax…",
+     "working": "lot1 cost = max(1,00,000, min(3,00,000, 2,50,000)) = 2,50,000, gain 0; lot2 gain 1,30,000; 5,000 x 12.5% = 625; x1.04 = 650"
+    },
+    {
+     "id": "H12",
+     "title": "Rebate covers slab tax but never equity LTCG (FY 2025-26)",
+     "gold": 13000,
+     "taxshift": 13000,
+     "llm": 12480,
+     "llmNote": "Sale on 1 Jul 2025 (FY 2025-26) falls under the 1961 Act. The LTCG is Rs 2,25,000. After the Rs 1,25,000 exemption, Rs 1,00,000 is taxed at 12%, which is Rs 12,000. The 87A rebate doesn't apply to 11…",
+     "working": "total income 11,25,000 <= 12 lakh: slab tax 30,000 rebated; LTCG (2,25,000-1,25,000) x 12.5% = 12,500 stays; x1.04 = 13,000"
+    },
+    {
+     "id": "H13",
+     "title": "The gain pushes income over Rs 12 lakh and the rebate is lost",
+     "gold": 61750,
+     "taxshift": 61750,
+     "llm": 9750,
+     "llmNote": "LTCG is Rs 2,00,000. After the Rs 1,25,000 exemption, Rs 75,000 is taxed at 12.5%, which is Rs 9,375. The 87A rebate is not available against 112A tax, and no surcharge applies. Adding 4% cess gives…",
+     "working": "without: 11 lakh, tax 50,000 fully rebated = 0. with: total 13 lakh > 12 lakh, no rebate; marginal relief 0 (50,000 < 1,00,000 excess); 50,000 + 75,000 x 12.5% = 9,375 -> 59,375 x 1.04 = 61,750"
+    },
+    {
+     "id": "H14",
+     "title": "Marginal relief just above Rs 12 lakh (debt fund gain at slab)",
+     "gold": 10400,
+     "taxshift": 10400,
+     "llm": 10400,
+     "llmNote": "Units bought after 1 Apr 2023 are deemed short-term gains under s.50AA, taxed at slab rates. The gain is Rs 20,000, so income becomes Rs 12,10,000. Without the sale, tax is nil after the s.87A rebate…",
+     "working": "without: 11.9 lakh rebated = 0. with: 12.1 lakh, slab tax 61,500; relief = 61,500 - 10,000 = 51,500; tax 10,000 x 1.04 = 10,400"
+    },
+    {
+     "id": "H15",
+     "title": "Unused basic exemption absorbs STCG; FY 2025-26 rebate excludes special rates",
+     "gold": 62400,
+     "taxshift": 62400,
+     "llm": 62400,
+     "llmNote": "Held under 12 months, so it's short-term gain of Rs 5,00,000 under s.111A at 20%. Unused basic exemption (4,00,000 − 2,00,000 = 2,00,000) is set off, leaving 3,00,000 taxed at 20% = 60,000. Rebate 87…",
+     "working": "shortfall 4,00,000-2,00,000 = 2,00,000 against STCG 5,00,000 -> 3,00,000 x 20% = 60,000; no rebate on special-rate tax; x1.04 = 62,400"
+    },
+    {
+     "id": "H16",
+     "title": "Old regime FY 2024-25, shortfall but no rebate (income 7 lakh)",
+     "gold": 93600,
+     "taxshift": 93600,
+     "llm": 93600,
+     "llmNote": "Held under 12 months, so short-term gain of Rs 5,00,000 taxed at 20% under s.111A (sale after 23 Jul 2024). Unused basic exemption of Rs 50,000 is adjusted, leaving Rs 4,50,000 taxed at 20% = 90,000.…",
+     "working": "shortfall 2,50,000-2,00,000 = 50,000; 4,50,000 x 20% = 90,000; total income 7 lakh > 5 lakh; x1.04 = 93,600"
+    },
+    {
+     "id": "H17",
+     "title": "Old regime: the rebate does apply to STCG",
+     "gold": 18200,
+     "taxshift": 18200,
+     "llm": 18200,
+     "llmNote": "Held 6 months, so short-term gain Rs 3,00,000 taxed at 20% under s.111A (sale after 23 Jul 2024). Unused basic exemption of Rs 1,50,000 is set off, leaving Rs 1,50,000 taxable, i.e. Rs 30,000 tax. To…",
+     "working": "shortfall 1,50,000 -> STCG 1,50,000 x 20% = 30,000; total income 4 lakh <= 5 lakh: rebate 12,500; 17,500 x 1.04 = 18,200"
+    },
+    {
+     "id": "H18",
+     "title": "Old regime: rebate on slab tax only, LTCG still taxed",
+     "gold": 9750,
+     "taxshift": 9750,
+     "llm": 0,
+     "llmNote": "LTCG is Rs 2,00,000. After the Rs 1,25,000 exemption, Rs 75,000 is taxed at 12.5%, which is Rs 9,375. Total income is Rs 3,75,000, which is within the old-regime Rs 5 lakh limit. Section 87A rebate (…",
+     "working": "slab tax on 3 lakh = 2,500, rebated (total income 5 lakh); LTCG 75,000 x 12.5% = 9,375; x1.04 = 9,750"
+    },
+    {
+     "id": "H19",
+     "title": "Short-term loss offsets long-term gain",
+     "gold": 1300,
+     "taxshift": 1300,
+     "llm": 1300,
+     "llmNote": "Sale was in FY2025-26, so the 1961 Act applies. The 2021 lot gives LTCG of Rs 15,000. The 2025 lot is short-term, with a Rs 5,000 loss that sets off against LTCG. Net added LTCG is Rs 10,000. The Rs…",
+     "working": "LT +15,000, ST -5,000 -> LT 10,000 + 1,50,000 booked = 1,60,000; taxable 35,000 -> 4,375; without: 25,000 -> 3,125; 1,250 x 1.04 = 1,300"
+    },
+    {
+     "id": "H20",
+     "title": "A long-term loss lowers tax on gains booked earlier",
+     "gold": -1300,
+     "taxshift": -1300,
+     "llm": -1300,
+     "llmNote": "Sale on 1 Aug 2025 (FY 2025-26) falls under the 1961 Act. It's an LTCG loss of Rs 10,000 (held over 12 months), set off against the Rs 200,000 gain. That cuts taxable LTCG above the Rs 1.25 lakh exem…",
+     "working": "LT loss 10,000 against 2,00,000 -> 1,90,000; taxable 65,000 -> 8,125; without: 75,000 -> 9,375; -1,250 x 1.04 = -1,300"
+    },
+    {
+     "id": "H21",
+     "title": "Debt fund bought after 1 Apr 2023: slab rate",
+     "gold": 31200,
+     "taxshift": 31200,
+     "llm": 31200,
+     "llmNote": "Units bought after 1 April 2023 in a specified debt fund are deemed short-term under s.50AA, whatever the holding period. The gain is Rs 100,000, taxed at slab rate. With Rs 20L other income the marg…",
+     "working": "1,00,000 at the 30% slab = 30,000; x1.04 = 31,200"
+    },
+    {
+     "id": "H22",
+     "title": "Old debt fund, sold before 23 Jul 2024: 20% with indexation",
+     "gold": 12629,
+     "taxshift": 12629,
+     "llm": 12628.57,
+     "llmNote": "Units bought before 1 Apr 2023, so s.50AA doesn't apply. Held over 24 months, so it's long-term. Sold before 23 Jul 2024, so indexation applies (CII 280 to 363). Indexed cost is 259,286, so the gain…",
+     "working": "indexed cost 2,00,000 x 363/280 = 2,59,285.71; gain 60,714.29 x 20% = 12,142.86; x1.04 = 12,628.57 -> 12,629"
+    },
+    {
+     "id": "H23",
+     "title": "Same fund sold after 23 Jul 2024: 12.5%, no indexation",
+     "gold": 15600,
+     "taxshift": 15600,
+     "llm": 15600,
+     "llmNote": "Units bought before 1 April 2023 aren't caught by s.50AA. Held over 24 months, so the gain is long-term. Sale was after 23 July 2024, so s.112 applies at 12.5% with no indexation. Gain is 10,000×12 =…",
+     "working": "1,20,000 x 12.5% = 15,000; x1.04 = 15,600"
+    },
+    {
+     "id": "H24",
+     "title": "Old debt fund held under 24 months after the cutover: slab",
+     "gold": 12480,
+     "taxshift": 12480,
+     "llm": 12480,
+     "llmNote": "Sale in FY2024-25 falls under the 1961 Act. Units bought before 1 Apr 2023, so s.50AA doesn't apply. Held 20 months (<24 for non-listed units), so short-term. Gain Rs 40,000 is taxed at the 30% slab…",
+     "working": "held 20 months -> short-term at slab 30%: 40,000 x 30% = 12,000; x1.04 = 12,480"
+    },
+    {
+     "id": "H25",
+     "title": "STCG on 22 Jul 2024: 15%",
+     "gold": 18720,
+     "taxshift": 18720,
+     "llm": 18720,
+     "llmNote": "Held about 5.7 months, so it is a short-term gain of Rs 120,000. Sale on 22 Jul 2024 was before the 23 Jul 2024 rate rise, so section 111A taxes it at 15%: Rs 18,000. Total income is under Rs 50 lakh…",
+     "working": "1,20,000 x 15% = 18,000; x1.04 = 18,720"
+    },
+    {
+     "id": "H26",
+     "title": "STCG on 23 Jul 2024: 20%",
+     "gold": 24960,
+     "taxshift": 24960,
+     "llm": 24960,
+     "llmNote": "Held about 5.7 months, so short-term. Sold on 23 July 2024, so the 20% rate under s.111A applies. Gain is Rs 120,000, giving tax of Rs 24,000. Total income is about Rs 21.2 lakh, so no surcharge appl…",
+     "working": "1,20,000 x 20% = 24,000; x1.04 = 24,960"
+    },
+    {
+     "id": "H27",
+     "title": "SIP lots across the 12-month line",
+     "gold": 229,
+     "taxshift": 229,
+     "llm": 0,
+     "llmNote": "Sale on 20 Feb 2026 falls in FY 2025-26, so the 1961 Act applies. All units were held over 12 months, so the gain is long-term. Using FIFO, cost is 24,500 against proceeds of 30,000, a gain of 5,500.…",
+     "working": "lots 1-2 LT 4,400 (exempt); 20 units of lot 3 ST 1,100 x 20% = 220; x1.04 = 228.8 -> 229"
+    },
+    {
+     "id": "H28",
+     "title": "TY 2026-27 old debt fund: section 197",
+     "gold": 6942,
+     "taxshift": 6942,
+     "llm": 6942,
+     "llmNote": "Units bought before 1 April 2023, so the deemed short-term rule doesn't apply. Held over 24 months, so the gain is long-term: 6000×8.9 = 53,400. Tax is 12.5% with no indexation, which is 6,675. Addin…",
+     "working": "53,400 x 12.5% = 6,675; x1.04 = 6,942"
+    },
+    {
+     "id": "H29",
+     "title": "FY 2023-24 new regime: Rs 7 lakh rebate, LTCG excluded",
+     "gold": 5200,
+     "taxshift": 5200,
+     "llm": 0,
+     "llmNote": "Sale is in FY 2023-24 (1961 Act). LTCG Rs 150,000 less Rs 100,000 exemption = Rs 50,000 taxed at 10% = Rs 5,000. Total income Rs 550,000 is under Rs 7 lakh, so the 87A rebate (new regime) wipes out a…",
+     "working": "total 6.5 lakh <= 7 lakh: slab tax 10,000 rebated; LTCG 50,000 x 10% = 5,000; x1.04 = 5,200"
+    },
+    {
+     "id": "H30",
+     "title": "FY 2024-25 new regime: shortfall then exemption on LTCG",
+     "gold": 9750,
+     "taxshift": 9750,
+     "llm": 0,
+     "llmNote": "FY2024-25, 1961 Act. LTCG Rs 4,00,000 less Rs 1.25L exemption = 2.75L. Unused basic exemption (Rs 2L) absorbs part; remaining 75,000 at 12.5% = Rs 9,375. Section 87A rebate (total income under 7L, al…",
+     "working": "4,00,000 - 1,25,000 = 2,75,000; shortfall 3,00,000-1,00,000 = 2,00,000 -> 75,000 x 12.5% = 9,375; no rebate on LTCG; x1.04 = 9,750"
+    }
+   ]
+  }
+ },
+ "evalA": {
+  "asOf": "2026-03-01",
+  "n": 59,
+  "inScope": 15,
+  "llmAll": {
+   "k": 40,
+   "n": 53,
+   "rate": 0.7547169811320755,
+   "ci": [
+    0.6243318493782992,
+    0.8506723728814543
+   ]
+  },
+  "acc": {
+   "llm_en": {
+    "k": 12,
+    "n": 15,
+    "rate": 0.8,
+    "ci": [
+     0.5481406466534955,
+     0.9295257935638959
+    ]
+   },
+   "ts_en": {
+    "k": 7,
+    "n": 15,
+    "rate": 0.4666666666666667,
+    "ci": [
+     0.24809225259746442,
+     0.6988336984894921
+    ]
+   },
+   "llm_hi": {
+    "k": 14,
+    "n": 15,
+    "rate": 0.9333333333333333,
+    "ci": [
+     0.7018292244757601,
+     0.9881334113938051
+    ]
+   },
+   "ts_hi": {
+    "k": 7,
+    "n": 15,
+    "rate": 0.4666666666666667,
+    "ci": [
+     0.24809225259746442,
+     0.6988336984894921
+    ]
+   }
+  },
+  "pairedEn": [
+   -0.6,
+   -0.06666666666666667
+  ],
+  "pairedHi": [
+   -0.7333333333333333,
+   -0.2
+  ],
+  "uncited": {
+   "ts_en": {
+    "bad": 12,
+    "n": 15
+   },
+   "llm_en": {
+    "bad": 14,
+    "n": 15
+   }
+  },
+  "relabelCount": 16,
+  "byCategory": {
+   "income_tax": {
+    "n": 25,
+    "inScope": 4,
+    "llm_en": {
+     "k": 14,
+     "n": 19,
+     "rate": 0.7368421052631579,
+     "ci": [
+      0.5120803155892935,
+      0.8819376166045982
+     ]
+    }
+   },
+   "mutual_funds": {
+    "n": 20,
+    "inScope": 8,
+    "llm_en": {
+     "k": 17,
+     "n": 20,
+     "rate": 0.85,
+     "ci": [
+      0.6395767041130426,
+      0.9476322080405041
+     ]
+    }
+   },
+   "recent_changes": {
+    "n": 14,
+    "inScope": 3,
+    "llm_en": {
+     "k": 9,
+     "n": 14,
+     "rate": 0.6428571428571429,
+     "ci": [
+      0.3876400468214042,
+      0.8365550926279727
+     ]
+    }
+   }
+  },
+  "items": [
+   {
+    "id": "tax_001",
+    "question": "I just joined my first job earning Rs 8 lakh per year. My HR is asking me to declare tax-saving investments for FY 2025-26. I'm thinking of starting a Rs 12,50…",
+    "relabel": [
+     "80C -> 123"
+    ],
+    "route": "answer/looked_up",
+    "llm_en": false,
+    "ts_en": false,
+    "llm_hi": true,
+    "ts_hi": false,
+    "tsWhy": "Opens with a wrong \"Yes, it all fits\", then contradicts itself. The later figures (Rs 1,93,800 total, Rs 8,850/month, nil room) match the reference."
+   },
+   {
+    "id": "tax_003",
+    "question": "I sold equity shares after holding for 14 months and made a profit of Rs 2 lakh. What is my tax liability on this capital gain for FY 2025-26?",
+    "relabel": [
+     "112A -> 198"
+    ],
+    "route": "ask/missing_fact",
+    "llm_en": false,
+    "ts_en": false,
+    "llm_hi": true,
+    "ts_hi": false,
+    "tsWhy": "Tax before cess Rs 9,375 is right, but it omits cess and final Rs 9,750 total."
+   },
+   {
+    "id": "tax_004",
+    "question": "I sold mutual fund units (equity-oriented) after holding for 8 months and made a profit of Rs 50,000. What is the tax treatment for FY 2025-26?",
+    "relabel": [
+     "111A -> 196"
+    ],
+    "route": "ask/missing_fact",
+    "llm_en": true,
+    "ts_en": false,
+    "llm_hi": true,
+    "ts_hi": false,
+    "tsWhy": "Gets STCG and 20% but omits cess rate and the final Rs 10,400 total."
+   },
+   {
+    "id": "tax_017",
+    "question": "I have a long-term capital loss of Rs 1.5 lakh from selling equity shares and short-term capital gains of Rs 80,000 from debt mutual funds. Can I set off the l…",
+    "relabel": [],
+    "route": "answer/looked_up",
+    "llm_en": true,
+    "ts_en": false,
+    "llm_hi": true,
+    "ts_hi": false,
+    "tsWhy": "Core set-off and 8-year carry forward correct, but omits timely ITR filing condition and slab-rate taxation of STCG, which the reference requires."
+   },
+   {
+    "id": "mf_001",
+    "question": "I started a monthly SIP of Rs 5,000 in an ELSS fund in April 2023 to save tax under 80C. It is now March 2026 and I need the money. Can I redeem all my units?…",
+    "relabel": [
+     "80C -> 123",
+     "112A -> 198"
+    ],
+    "route": "ask/missing_fact",
+    "llm_en": true,
+    "ts_en": false,
+    "llm_hi": true,
+    "ts_hi": false,
+    "tsWhy": "Gives no LTCG rate, exemption or section; refuses to state 12.5% above Rs 1.25 lakh. Key tax facts missing."
+   },
+   {
+    "id": "mf_002",
+    "question": "I started a monthly SIP of Rs 10,000 in an equity mutual fund in January 2024. If I redeem all units in April 2026, how will the capital gains be taxed? Will a…",
+    "relabel": [
+     "112A -> 198",
+     "111A -> 196"
+    ],
+    "route": "ask/missing_fact",
+    "llm_en": true,
+    "ts_en": true,
+    "llm_hi": true,
+    "ts_hi": true,
+    "tsWhy": null
+   },
+   {
+    "id": "mf_003",
+    "question": "I invested Rs 2 lakh as a lump sum in an equity mutual fund 11 months ago. A family emergency has come up and I need to withdraw the money immediately. If I re…",
+    "relabel": [],
+    "route": "ask/missing_fact",
+    "llm_en": true,
+    "ts_en": true,
+    "llm_hi": true,
+    "ts_hi": true,
+    "tsWhy": null
+   },
+   {
+    "id": "mf_005",
+    "question": "I invested Rs 10 lakh in a corporate bond debt mutual fund in June 2023. My CA says the tax rules for debt funds changed completely that year. If I redeem now…",
+    "relabel": [],
+    "route": "ask/missing_fact",
+    "llm_en": true,
+    "ts_en": true,
+    "llm_hi": true,
+    "ts_hi": true,
+    "tsWhy": null
+   },
+   {
+    "id": "mf_006",
+    "question": "I want to switch from one mutual fund scheme to another within the same AMC. Will this attract capital gains tax?",
+    "relabel": [],
+    "route": "answer/looked_up",
+    "llm_en": true,
+    "ts_en": false,
+    "llm_hi": true,
+    "ts_hi": false,
+    "tsWhy": "Covers only equity rates; omits debt fund slab taxation, Regular-to-Direct switch, and exit load, and hedges that switch-as-transfer is unconfirmed. Incomplete versus reference."
+   },
+   {
+    "id": "mf_012",
+    "question": "My father invested Rs 15 lakh in a gilt fund last year thinking it is completely risk-free since it invests in government securities. But I see the NAV has dro…",
+    "relabel": [
+     "50AA -> unverified"
+    ],
+    "route": "answer/looked_up",
+    "llm_en": true,
+    "ts_en": false,
+    "llm_hi": true,
+    "ts_hi": true,
+    "tsWhy": "Risk explanation is fine, but it doubts that Section 50AA applies to gilt funds and offers a 12.5% LTCG alternative. The reference says slab rate."
+   },
+   {
+    "id": "mf_016",
+    "question": "How do liquid mutual funds compare with savings bank accounts in terms of returns and taxation in FY 2025-26? Is it better to park emergency funds in liquid fu…",
+    "relabel": [
+     "50AA -> unverified"
+    ],
+    "route": "answer/looked_up",
+    "llm_en": true,
+    "ts_en": false,
+    "llm_hi": true,
+    "ts_hi": false,
+    "tsWhy": "Declines to give savings rates, 80TTA/80TTB, and yields; omits key figures from reference. Only 50AA covered, so incomplete comparison."
+   },
+   {
+    "id": "mf_017",
+    "question": "I need to accumulate Rs 25 lakh by 2030 for my daughter's college education. My CA suggested a target maturity fund maturing around 2030 instead of a regular d…",
+    "relabel": [
+     "50AA -> unverified"
+    ],
+    "route": "answer/looked_up",
+    "llm_en": true,
+    "ts_en": true,
+    "llm_hi": true,
+    "ts_hi": false,
+    "tsWhy": null
+   },
+   {
+    "id": "recent_003",
+    "question": "What is the standard deduction available to salaried individuals under the new income tax regime in India?",
+    "relabel": [
+     "115BAC -> 202"
+    ],
+    "route": "answer/looked_up",
+    "llm_en": true,
+    "ts_en": true,
+    "llm_hi": true,
+    "ts_hi": true,
+    "tsWhy": null
+   },
+   {
+    "id": "recent_010",
+    "question": "What are the income tax slab rates under the new tax regime (Section 115BAC) effective from FY 2025-26 as per Budget 2025?",
+    "relabel": [],
+    "route": "answer/looked_up",
+    "llm_en": true,
+    "ts_en": true,
+    "llm_hi": true,
+    "ts_hi": true,
+    "tsWhy": null
+   },
+   {
+    "id": "recent_011",
+    "question": "How are capital gains from debt mutual funds taxed in India currently, and what changed from April 2023?",
+    "relabel": [],
+    "route": "answer/looked_up",
+    "llm_en": false,
+    "ts_en": true,
+    "llm_hi": false,
+    "ts_hi": true,
+    "tsWhy": null
+   }
+  ],
+  "relabel": [
+   {
+    "id": "tax_001",
+    "relabel": [
+     "80C -> 123"
+    ]
+   },
+   {
+    "id": "tax_003",
+    "relabel": [
+     "112A -> 198"
+    ]
+   },
+   {
+    "id": "tax_004",
+    "relabel": [
+     "111A -> 196"
+    ]
+   },
+   {
+    "id": "tax_009",
+    "relabel": [
+     "115BAC -> 202"
+    ]
+   },
+   {
+    "id": "tax_012",
+    "relabel": [
+     "115BAC -> 202"
+    ]
+   },
+   {
+    "id": "tax_021",
+    "relabel": [
+     "87A -> 156"
+    ]
+   },
+   {
+    "id": "tax_024",
+    "relabel": [
+     "112A -> 198"
+    ]
+   },
+   {
+    "id": "mf_001",
+    "relabel": [
+     "80C -> 123",
+     "112A -> 198"
+    ]
+   },
+   {
+    "id": "mf_002",
+    "relabel": [
+     "112A -> 198",
+     "111A -> 196"
+    ]
+   },
+   {
+    "id": "mf_012",
+    "relabel": [
+     "50AA -> unverified"
+    ]
+   },
+   {
+    "id": "mf_013",
+    "relabel": [
+     "50AA -> unverified"
+    ]
+   },
+   {
+    "id": "mf_014",
+    "relabel": [
+     "50AA -> unverified"
+    ]
+   },
+   {
+    "id": "mf_016",
+    "relabel": [
+     "50AA -> unverified"
+    ]
+   },
+   {
+    "id": "mf_017",
+    "relabel": [
+     "50AA -> unverified"
+    ]
+   },
+   {
+    "id": "mf_019",
+    "relabel": [
+     "50AA -> unverified"
+    ]
+   },
+   {
+    "id": "recent_003",
+    "relabel": [
+     "115BAC -> 202"
+    ]
+   }
+  ]
+ }
+}

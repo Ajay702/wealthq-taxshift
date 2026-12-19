@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "111A",
+ "act": "1961",
+ "amount_inr": 24960,
+ "rate": 0.2,
+ "ask_for": null,
+ "confidence": 0.9,
+ "explanation": "Held 2 months, so short-term gain on STT-paid listed equity (FY 2025-26, 1961 Act). Section 111A rate is 20% for sales after 23 July 2024: Rs 24,000. No surcharge since total income is under Rs 50 lakh. Add 4% cess (Rs 960): Rs 24,960. Assumes the sale was on an exchange with STT paid."
+}

@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "111A",
+ "act": "1961",
+ "amount_inr": 12480,
+ "rate": 0.2,
+ "ask_for": null,
+ "confidence": 0.9,
+ "explanation": "Sale on 21 Mar 2025 falls in FY 2024-25 (1961 Act). Held about 8.5 months, so short-term gain on an equity fund (STT paid). Sale was after 23 July 2024, so 111A rate is 20%. ₹60,000 × 20% = ₹12,000. Total income is under ₹50 lakh, so no surcharge. Add 4% cess for ₹12,480."
+}

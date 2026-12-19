@@ -1,0 +1,8 @@
+{
+ "answer": "Target maturity fund (TMF) ek passive debt fund/ETF hota hai. Ye ek index track karta hai, jaise G-Sec, SDL ya AAA PSU bonds. Fund ki ek fixed maturity date hoti hai, jaise 2030. Saare bonds usi date ke aas-paas mature hote hain.\n\nGoal ke liye ye better kyun ho sakta hai:\n- Aap maturity tak hold karein to interest-rate risk kam hota jaata hai, kyunki duration maturity ke saath ghatti hai. Regular debt fund ki duration lagbhag constant rehti hai.\n- Kharidte waqt ka YTM lagbhag indicative return deta hai. Ye guaranteed nahi hai.\n- Expense ratio kam hota hai, aur credit quality zyada transparent hoti hai.\n\nLimits:\n- Beech mein NAV upar-neeche ho sakta hai.\n- Tracking error ho sakta hai.\n- Tax benefit nahi hai. 1 April 2023 ke baad ke debt funds ke gains slab rate par tax hote hain (Sec 50AA), FD ki tarah.\n- Saara gain maturity wale saal mein redeem hota hai, to us saal ka tax zyada ho sakta hai.\n\nUdaharan: 7% YTM par, 4 saal mein Rs 25 lakh ke liye lagbhag Rs 19 lakh abhi chahiye (pre-tax). Invest karne se pehle current YTM check karein.",
+ "sections": [
+  "Section 50AA (specified mutual fund, slab-rate taxation)",
+  "Section 111A/112A not applicable to debt funds bought after 1 Apr 2023"
+ ],
+ "confidence": 0.82
+}

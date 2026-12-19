@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 125000,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.95,
+ "explanation": "FY 2025-26 falls under the Income-tax Act, 1961, since the 2025 Act applies from 1 April 2026. Section 112A taxes LTCG on listed equity (STT paid) at 12.5% on gains above ₹1.25 lakh per year, plus surcharge and 4% cess."
+}

@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 125000,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.95,
+ "explanation": "FY 2024-25 falls under the Income-tax Act, 1961. Section 112A covers LTCG on listed equity where STT was paid. For transfers on or after 23 July 2024, the rate is 12.5% on gains above ₹1.25 lakh. Earlier transfers were taxed at 10% above ₹1 lakh. Cess is extra."
+}

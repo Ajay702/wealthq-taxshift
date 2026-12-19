@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "198",
+ "act": "2025",
+ "amount_inr": 0,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.85,
+ "explanation": "Holding is about 2 years 11 months, so it is long-term. The gain is ₹90,000 (3,90,000 − 3,00,000). That is below the ₹1.25 lakh exemption on equity LTCG, so extra tax is ₹0. The rate would be 12.5%, but it doesn't apply. The sale falls in FY 2026-27 (Income-tax Act 2025; old s.112A). This assumes an equity-oriented fund with STT paid."
+}

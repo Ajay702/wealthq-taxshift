@@ -1,0 +1,24 @@
+{
+ "grades": [
+  {
+   "key": "recent_010#A",
+   "correct": true,
+   "why": "Slabs, Rs 4L exemption, 87A Rs 60,000 up to Rs 12L, and Rs 75,000 standard deduction all match the reference."
+  },
+  {
+   "key": "recent_010#B",
+   "correct": true,
+   "why": "Slabs, 87A rebate Rs 60,000 up to Rs 12L, and standard deduction Rs 75,000 all match the reference."
+  },
+  {
+   "key": "recent_010#C",
+   "correct": true,
+   "why": "Slabs, rebate, Rs 12.75L salaried tax-free and surcharge cap 25% all correct."
+  },
+  {
+   "key": "recent_010#D",
+   "correct": true,
+   "why": "Slabs, rebate, Rs 12.75L, 4% cess and 25% max surcharge are all correct."
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112",
+ "act": "1961",
+ "amount_inr": 36400,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.85,
+ "explanation": "Units were bought before 1 April 2023, so section 50AA doesn't apply. They were held more than 24 months, so the gain is long-term. It's taxed at 12.5% without indexation under section 112. Tax is 35,000 plus 4% cess of 1,400, which is 36,400. Income is under Rs 50 lakh, so there's no surcharge. I assumed you're a resident."
+}

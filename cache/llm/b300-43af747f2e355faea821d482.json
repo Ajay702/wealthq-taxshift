@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "197",
+ "act": "2025",
+ "amount_inr": 20800,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.8,
+ "explanation": "57 months back puts purchase around Dec 2021, before 1 Apr 2023, so the market-linked-debenture/specified-fund deemed short-term rule doesn't apply. Holding exceeds 24 months, so it is LTCG at 12.5% without indexation: 1,60,000 × 12.5% = 20,000. Total income is under Rs 50 lakh, so no surcharge. Add 4% cess (800) for 20,800."
+}

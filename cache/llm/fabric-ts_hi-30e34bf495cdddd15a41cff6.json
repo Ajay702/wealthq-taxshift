@@ -1,0 +1,8 @@
+{
+ "answer": "Tax: Liquid fund ke units 50AA ke under aate hain agar 1 Apr 2023 ke baad kharide gaye [R-50AA]: har gain short-term maana jata hai, slab rate par tax, indexation nahi. Isliye holding period kitna bhi ho, 12.5% LTCG wala rule [R-112-12.5] (24 mahine ke baad) in units par lagu nahi hota. Records mein liquid fund ko specifically \"debt_specified\" nahi kaha gaya, par ye sabse nazdeeki rule hai; is classification ko apne fund ke hisaab se confirm karein.\n\nSavings account: interest ka tax rate, 80TTA/80TTB deduction limit, aur TDS threshold ke records mere paas nahi hain, isliye main un figures ko nahi bata sakta. Savings interest bhi normally slab rate par hi tax hota hai, par ye records se confirm nahi hota.\n\nReturns: liquid fund aur savings account ke actual returns records mein nahi hain, isliye compare nahi kar sakta.\n\nEmergency fund: records se tax ke mamle mein koi bada fayda nahi dikhta, dono slab rate par. Liquidity, exit load aur returns ke aadhar par faisla karein.",
+ "sections": [
+  "50AA",
+  "112"
+ ],
+ "confidence": 0.55
+}

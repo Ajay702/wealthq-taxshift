@@ -1,0 +1,8 @@
+{
+ "answer": "From 1 Apr 2023, under section 50AA, debt fund units bought on/after that date are taxed with every gain treated as short-term, at slab rates, with no indexation [R-50AA]. This is the \"specified mutual fund\" regime, which replaced the earlier long-term treatment with indexation for those purchases. The records only state the new rule, so I can't detail the old regime's rates from them.\n\nFor units bought before 1 Apr 2023, section 112 applies from 23 Jul 2024: 12.5% without indexation, with long-term status after 24 months [R-112-12.5]. Short-term gains on those units, and the exact rate/holding rules before 23 Jul 2024, aren't covered by the records, so I can't state them. Also, the records show both rules effective to 31 Mar 2026; they don't cover what applies after that. Check whether the fund qualifies as a debt-specified fund (the records don't define the equity-share threshold).",
+ "sections": [
+  "50AA",
+  "112"
+ ],
+ "confidence": 0.6
+}

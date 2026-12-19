@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 0,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.9,
+ "explanation": "The sale was in FY 2025-26, so the 1961 Act applies. Listed shares held over 12 months give LTCG under section 112A, taxed at 12.5% only above the Rs 1.25 lakh annual exemption. Your Rs 1.1 lakh gain is fully exempt, so the extra tax is nil. This assumes STT was paid."
+}

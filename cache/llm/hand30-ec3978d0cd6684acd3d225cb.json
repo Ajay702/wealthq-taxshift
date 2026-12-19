@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 12480,
+ "rate": 0.12,
+ "ask_for": null,
+ "confidence": 0.9,
+ "explanation": "Sale on 1 Jul 2025 (FY 2025-26) falls under the 1961 Act. The LTCG is Rs 2,25,000. After the Rs 1,25,000 exemption, Rs 1,00,000 is taxed at 12%, which is Rs 12,000. The 87A rebate doesn't apply to 112A gains, and the Rs 9L normal income is fully rebated. With 4% cess the total is Rs 12,480."
+}

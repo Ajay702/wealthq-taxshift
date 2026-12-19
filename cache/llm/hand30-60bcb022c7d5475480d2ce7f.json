@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": -1300,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.9,
+ "explanation": "Sale on 1 Aug 2025 (FY 2025-26) falls under the 1961 Act. It's an LTCG loss of Rs 10,000 (held over 12 months), set off against the Rs 200,000 gain. That cuts taxable LTCG above the Rs 1.25 lakh exemption by 10,000. Tax falls by 10,000 × 12.5% × 1.04 = Rs 1,300. No surcharge applies."
+}

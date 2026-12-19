@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 14560,
+ "rate": 0.1,
+ "ask_for": null,
+ "confidence": 0.85,
+ "explanation": "Held over 12 months, so LTCG under s.112A (Income-tax Act 1961, FY 2024-25). Sale on 5 May 2024 predates the 23 July 2024 change, so the rate is 10% above a ₹1,00,000 exemption. (2,40,000−1,00,000)×10% = 14,000, plus 4% cess = ₹14,560. This assumes STT was paid and no surcharge applies."
+}

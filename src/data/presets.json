@@ -1,0 +1,47 @@
+{
+ "statement": "My holdings: Nifty 50 index fund, SIP of Rs 10,000 on the 5th of every month from January 2019 to December 2021 (36 instalments, NAV 100 in Jan 2019 rising about 1.1% a month; latest NAV 268.4 on 18 Dec 2026). I am a resident, new tax regime, other taxable income Rs 24 lakh, no other capital gains this year.",
+ "presets": [
+  {
+   "id": "march",
+   "label": "Sale on 10 Mar 2027",
+   "q": "I sold 1,500 Nifty index fund units bought in 2019 on 10 March 2027. How much tax?"
+  },
+  {
+   "id": "april",
+   "label": "Same sale on 10 Apr 2027",
+   "q": "I sold 1,500 Nifty index fund units bought in 2019 on 10 April 2027. How much tax?"
+  },
+  {
+   "id": "rebate",
+   "label": "Which section is the rebate now?",
+   "q": "Which section gives the rebate (old section 87A) for TY 2026-27?"
+  },
+  {
+   "id": "hinglish",
+   "label": "Hinglish, 20 Jul 2024",
+   "q": "Maine 20 July 2024 ko 1,000 Nifty units beche the. Kitna tax lagega?"
+  }
+ ],
+ "baseline": {
+  "march": {
+   "answer": "LTCG under Section 112A. FIFO cost of 1,500 units ≈ Rs 1,62,836; proceeds Rs 4,02,600; gain ≈ Rs 2,39,764. After Rs 1.25 lakh exemption, taxable ≈ Rs 1,14,764 at 12.5% = ≈ Rs 14,346, plus 4% cess ≈ Rs 574. No surcharge (income under Rs 50 lakh). Total ≈ Rs 14,900, assuming NAV stays 268.4.",
+   "section": "112A",
+   "amount_inr": 14919
+  },
+  "april": {
+   "answer": "About Rs 14,914, assuming a sale NAV of 268.4. Only ~1,130.7 units were bought in 2019, so FIFO includes ~369 units from 2020. Cost ≈ Rs 1,62,884; proceeds Rs 4,02,600; LTCG ≈ Rs 2,39,716. After the Rs 1.25 lakh exemption, taxable is ~Rs 1,14,716. At 12.5% that is ~Rs 14,340, plus 4% cess.",
+   "section": "112A",
+   "amount_inr": 14914
+  },
+  "rebate": {
+   "answer": "Under the Income-tax Act, 2025 (effective 1 April 2026, tax year 2026-27), the rebate formerly in section 87A is in section 156. I'm fairly but not fully certain of the number, so verify it against the Act. It wouldn't help you anyway: the new-regime rebate applies only up to taxable income of Rs 12 lakh, and yours is about Rs 24 lakh.",
+   "section": "156",
+   "amount_inr": null
+  },
+  "hinglish": {
+   "answer": "अनुमानित टैक्स ≈ ₹73। FIFO से ये यूनिट 2019 की SIP की हैं, इसलिए LTCG है। बिक्री 23 जुलाई 2024 से पहले की है, इसलिए दर 10% लगेगी। अनुमानित NAV ~₹206 पर गेन ≈ ₹1,00,700 है। ₹1 लाख की छूट के बाद ≈ ₹700 पर 10% और 4% cess लगता है। असली NAV बताइए, तो सटीक टैक्स निकलेगा।",
+   "section": "112A",
+   "amount_inr": 73
+  }
+ }
+}

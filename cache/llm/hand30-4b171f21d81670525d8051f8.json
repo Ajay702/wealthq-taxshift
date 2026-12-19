@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "111A",
+ "act": "1961",
+ "amount_inr": 93600,
+ "rate": 0.2,
+ "ask_for": null,
+ "confidence": 0.9,
+ "explanation": "Held under 12 months, so short-term gain of Rs 5,00,000 taxed at 20% under s.111A (sale after 23 Jul 2024). Unused basic exemption of Rs 50,000 is adjusted, leaving Rs 4,50,000 taxed at 20% = 90,000. Add 4% cess = 93,600. No 87A rebate, since income exceeds Rs 5 lakh."
+}

@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 0,
+ "rate": 0.1,
+ "ask_for": null,
+ "confidence": 0.93,
+ "explanation": "Flexi cap equity fund, held over 12 months, so it is LTCG under section 112A. The sale on 19-May-2024 was before 23-Jul-2024, so the 10% rate applied above a Rs 1 lakh exemption. The Rs 90,000 gain is within the exemption, so the tax is nil, including cess. The 1961 Act applies to FY 2024-25."
+}

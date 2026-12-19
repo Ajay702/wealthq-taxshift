@@ -1,0 +1,12 @@
+{
+ "answer": "Holding 14 months (>12 months) makes this a long-term capital gain (LTCG) on listed equity shares, assuming STT was paid. For FY 2025-26, LTCG under section 112A is taxed at 12%, on gains above the Rs 1.25 lakh annual exemption.\n\nTaxable gain = Rs 2,00,000 − Rs 1,25,000 = Rs 75,000.\nTax at 12% = Rs 9,000.\nAdd 4% health and education cess (Rs 360). Total is about Rs 9,360.\n\nNotes:\n- The Rs 1.25 lakh exemption is for all your 112A gains in the year combined. If you have other LTCG, it is used up first.\n- Surcharge may apply if your total income is very high.\n- If your basic exemption limit isn't fully used by other income, a resident individual can adjust the shortfall against the LTCG.\n- Gains can be reduced by brokerage and by any set-off of capital losses.\n- Shares bought before 31 Jan 2018 use grandfathered cost.",
+ "sections": [
+  "112A",
+  "2(29AA)",
+  "2(42A)",
+  "111A (not applicable, holding >12 months)",
+  "Section 112A exemption Rs 1.25 lakh",
+  "Chapter XII-A rate 4% cess"
+ ],
+ "confidence": 0.9
+}

@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "50AA",
+ "act": "1961",
+ "amount_inr": 68640,
+ "rate": 0.3,
+ "ask_for": null,
+ "confidence": 0.9,
+ "explanation": "Sale was in FY 2023-24, so the 1961 Act applies. Units bought after 1 April 2023 in a debt fund are deemed short-term under s.50AA and taxed at slab rates. Gain ₹2,20,000 × 30% = ₹66,000, plus 4% cess ₹2,640 = ₹68,640. No surcharge, as income is below ₹50 lakh."
+}

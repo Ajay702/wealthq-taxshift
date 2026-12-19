@@ -1,0 +1,15 @@
+{
+ "answer": "Almost certainly yes. Filing is mandatory if your total income before deductions (80C etc.) exceeds the basic exemption limit: Rs 2.5 lakh (old regime) or Rs 4 lakh (new regime, FY 2025-26). Your salary plus Rs 3 lakh freelance income will almost surely cross that. Other triggers also apply: TDS/TCS of Rs 25,000 or more, or business receipts above Rs 60 lakh.\n\nFreelance income isn't covered by employer TDS, so you owe tax on it, usually as business or professional income under Sec 44ADA (presumptive: 50% of receipts taxed, if receipts are up to Rs 75 lakh). Pay any balance as self-assessment tax (Sec 140A) and advance tax if the liability is Rs 10,000 or more (Sec 208).\n\nPenalties:\n- Late filing fee (Sec 234F): Rs 5,000, or Rs 1,000 if total income is up to Rs 5 lakh.\n- Interest on unpaid tax: 1% per month (Sec 234A), plus 234B and 234C.\n- Loss of carry-forward of certain losses.\n- Prosecution under Sec 276CC is possible for wilful default, but it is rare.\n\nDeadline for FY 2025-26 (AY 2026-27): 31 July 2026 for non-audit cases. Filing is still open for the AY 2025-26 belated return until 31 December 2025, so check the date for the year you mean. Please verify the dates on the income tax portal.",
+ "sections": [
+  "139(1)",
+  "234F",
+  "234A",
+  "234B",
+  "234C",
+  "44ADA",
+  "140A",
+  "208",
+  "276CC"
+ ],
+ "confidence": 0.8
+}

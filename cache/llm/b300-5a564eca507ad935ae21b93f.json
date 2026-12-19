@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "111A",
+ "act": "1961",
+ "amount_inr": 76960,
+ "rate": 0.2,
+ "ask_for": null,
+ "confidence": 0.9,
+ "explanation": "Held about 9 months (under 12), so short-term. Gain is 6,20,000 − 2,50,000 = 3,70,000, taxed at 20% under s.111A (FY 2025-26, 1961 Act) = 74,000. Total income is about 25.7 lakh, so there's no surcharge. With 4% cess, tax is 76,960. Assumes an equity-oriented fund with STT paid."
+}

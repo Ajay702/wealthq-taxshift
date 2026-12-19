@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "198",
+ "act": "2025",
+ "amount_inr": 0,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.85,
+ "explanation": "Sale falls in FY 2026-27, so the Income-tax Act 2025 applies (the old s.112A equivalent, s.198). Holding over 12 months makes it long-term. The 12.5% LTCG rate applies only above the ₹1.25 lakh annual exemption. Your ₹1 lakh gain is within it, so tax is nil. This assumes an equity-oriented fund with STT paid."
+}

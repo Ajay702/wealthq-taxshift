@@ -1,0 +1,8 @@
+{
+ "answer": "Nahi, aap ye set off nahi kar sakte. Rule [R-70-74] ke anusaar long-term capital loss (LTCL) sirf long-term capital gain (LTCG) se hi set off hota hai (ltclAgainst: ltcg). Aapka 80,000 ka gain short-term hai (STCG), isliye 1.5 lakh ka LTCL us se adjust nahi hoga. Ulta niyam alag hai: short-term loss kisi bhi capital gain (STCG ya LTCG) se set off ho sakta hai [R-70-74].\n\nCarry forward: bina set-off hua LTCL aage 8 saal tak carry forward ho sakta hai (carryYears: 8) aur sirf future LTCG se set off hoga [R-70-74]. Pura 1.5 lakh carry forward hoga.\n\nRecords mein ye cover nahi hai, isliye main nahi bata raha: carry forward ke liye ITR file karne ki due date/shart, tax rates (STCG/LTCG), exemption limit, aur debt mutual fund gain ki classification (kaun sa gain short-term ya slab-rate mein aata hai). Ye CA ya official source se confirm karein.",
+ "sections": [
+  "Income-tax Act 1961 s.70",
+  "Income-tax Act 1961 s.74"
+ ],
+ "confidence": 0.85
+}

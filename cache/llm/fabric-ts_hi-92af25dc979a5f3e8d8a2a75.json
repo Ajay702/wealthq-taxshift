@@ -1,0 +1,8 @@
+{
+ "answer": "8 mahine mein bechne par holding 12 mahine se kam hai [R-112A-12.5, holdingMonths 12], isliye yeh short-term capital gain hai. Listed equity-oriented fund units par STCG 20% lagta hai (transfer 23 Jul 2024 ya baad) [R-111A-20]. Tax = Rs 50,000 × 20% = Rs 10,000 (plus surcharge/cess, jiske rates records mein nahi hain, isliye main unhe nahi bata raha). Rs 1,25,000 ki exemption sirf LTCG (section 112A) par hai, STCG par nahi [R-112A-EX-1.25L]. Grandfathering bhi sirf LTCG ke liye hai, yahan lagu nahi [R-112A-GF]. Cess/surcharge, basic exemption limit se adjust karna, aur STCL set-off ke rules records mein nahi hain, isliye unke baare mein nahi bata sakta. Maine maana hai ki fund equity-oriented hai aur STT pada hai.",
+ "sections": [
+  "111A",
+  "112A"
+ ],
+ "confidence": 0.85
+}

@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 20800,
+ "rate": 0.1,
+ "ask_for": null,
+ "confidence": 0.9,
+ "explanation": "Sale on 10 Jul 2024 predates the 23 Jul 2024 rate change, so the old 112A terms apply: 10% above a Rs 1 lakh exemption. The gain is Rs 3,00,000, with no grandfathering since the purchase was after Jan 2018. Taxable gain is Rs 2,00,000, so tax is Rs 20,000. Adding 4% cess gives Rs 20,800. No surcharge applies."
+}

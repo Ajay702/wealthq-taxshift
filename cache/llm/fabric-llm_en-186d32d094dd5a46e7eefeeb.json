@@ -1,0 +1,8 @@
+{
+ "answer": "Crypto exchanges and platforms charge 18% GST on their service fees (commission, brokerage, withdrawal and deposit fees). It applies to the fee, not the trade value. For example, a ₹200 fee on a ₹1,00,000 trade carries ₹36 GST. Whether GST applies to the value of the crypto transfer itself is unsettled. I can't verify any specific GST change in July 2025, so I won't assert one. Please check GST Council minutes and CBIC notifications. Related income-tax rules: a 30% flat tax on VDA gains under s.115BBH, with no deduction except cost of acquisition, so fees and GST may not be deductible. 1% TDS applies under s.194S.",
+ "sections": [
+  "115BBH",
+  "194S"
+ ],
+ "confidence": 0.6
+}

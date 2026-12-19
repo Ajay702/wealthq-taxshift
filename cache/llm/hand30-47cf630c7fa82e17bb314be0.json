@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 650,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.93,
+ "explanation": "Sale on 1 Jun 2025 falls under the 1961 Act, s.112A. Lot 1 grandfathered cost = min(300, 250) = 250, so gain is 0 and no loss arises. Lot 2 gain = 130,000. Less 1.25 lakh exemption leaves 5,000. Tax at 12.5% = 625, plus 4% cess = 650. No surcharge."
+}

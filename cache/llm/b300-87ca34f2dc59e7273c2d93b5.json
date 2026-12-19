@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "111A",
+ "act": "1961",
+ "amount_inr": 74880,
+ "rate": 0.2,
+ "ask_for": null,
+ "confidence": 0.9,
+ "explanation": "Held about 7.5 months, so it is short-term. The sale was in FY 2024-25, after 23 July 2024, so the 20% STCG rate applies under s.111A of the 1961 Act, assuming STT was paid. Gain is 3,60,000, so tax is 72,000. Cess adds 2,880, for 74,880. Total income is under 50 lakh, so there is no surcharge."
+}

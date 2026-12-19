@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 6240,
+ "rate": 0.1,
+ "ask_for": null,
+ "confidence": 0.93,
+ "explanation": "Sale in FY2023-24 under the 1961 Act. Held about 22 months, so it is long-term under s.112A. The first Rs 1 lakh of gain is exempt, leaving Rs 60,000 taxed at 10%, or Rs 6,000. Add 4% cess of Rs 240. No surcharge at Rs 23 lakh income. Total Rs 6,240."
+}

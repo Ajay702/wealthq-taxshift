@@ -1,0 +1,10 @@
+{
+ "action": "ask",
+ "section": null,
+ "act": null,
+ "amount_inr": null,
+ "rate": null,
+ "ask_for": "Please confirm the sale date and price. Today is 19 Dec 2026, so 12-Aug-2027 is in the future. Is this a planned or hypothetical sale, or is the date a typo?",
+ "confidence": 0.85,
+ "explanation": "The sale date is after today, so the sale hasn't happened. If you sell on that date, the units are held under 12 months. That makes it short-term equity gain of Rs 3.1 lakh at 20%, plus 4% cess, about Rs 64,480. I need the real date and price to confirm."
+}

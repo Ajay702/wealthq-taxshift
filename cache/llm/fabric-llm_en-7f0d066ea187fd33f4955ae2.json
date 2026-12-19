@@ -1,0 +1,11 @@
+{
+ "answer": "Units of an equity-oriented mutual fund held for 8 months (12 months or less) give short-term capital gains (STCG). For FY 2025-26 (AY 2026-27), STCG on units sold on or after 23 July 2024 is taxed under section 111A at a flat 20%. The rate was 15% before that date.\n\nYour Rs 50,000 gain is taxed as follows:\n- Tax at 20%: Rs 10,000.\n- Health and education cess at 4% on the tax: Rs 400.\n- Total: about Rs 10,400. Surcharge may apply only if your total income is high.\n\nThe Rs 1.25 lakh exemption does not apply. It covers only long-term gains under section 112A.\n\nIf your other taxable income is below the basic exemption limit, you can adjust the shortfall against this gain. Under the old regime the limit is Rs 2.5 lakh. Under the new regime it is Rs 4 lakh. The gain is then taxed only on the amount above that. Resident individuals can use this adjustment. You can also set off short-term or long-term capital losses against the gain.\n\nReport the gain in ITR Schedule CG. If you sold before 15 March 2026, advance tax on the gain is due by that date.",
+ "sections": [
+  "111A",
+  "2(42A)",
+  "70",
+  "112A",
+  "87A"
+ ],
+ "confidence": 0.9
+}

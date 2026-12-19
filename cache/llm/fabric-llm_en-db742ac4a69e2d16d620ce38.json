@@ -1,0 +1,12 @@
+{
+ "answer": "Employer NPS under 80CCD(2) stays deductible in the new regime, up to 14% of basic. That is Rs 84,000 for you. Your own Rs 50,000 (80CCD(1B)) and the Rs 20,000 health premium (80D) are lost. Other deductions still allowed: standard deduction of Rs 75,000 and the family pension deduction. 80C, HRA and home-loan interest on a self-occupied home are not available. Rough tax, assuming the Rs 84,000 is inside the Rs 15L CTC and you have no 80C, HRA or other deductions: new regime taxable income is about Rs 13.41L, so tax is about Rs 84,000 with cess. Old regime taxable income is about Rs 12.96L, so tax is about Rs 2.09L. Even with a full Rs 1.5L under 80C, the old regime is about Rs 1.63L. Switching looks right unless you have large HRA or home-loan interest. These are estimates, so confirm with your actual salary structure.",
+ "sections": [
+  "115BAC",
+  "80CCD(2)",
+  "80CCD(1B)",
+  "80D",
+  "16(ia)",
+  "57(iia)"
+ ],
+ "confidence": 0.85
+}

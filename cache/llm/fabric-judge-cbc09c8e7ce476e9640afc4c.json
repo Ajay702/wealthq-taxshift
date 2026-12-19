@@ -1,0 +1,24 @@
+{
+ "grades": [
+  {
+   "key": "mf_003#A",
+   "correct": true,
+   "why": "Typical 1% load within a year, fund-specific, and STCG at 20% plus cess (20.8%). The worked example is arithmetically right."
+  },
+  {
+   "key": "mf_003#B",
+   "correct": true,
+   "why": "1% load, fund-specific; STCG 20.8%; LTCG 12.5% with Rs 1.25 lakh exemption. The Rs 2.2 lakh value is an assumed example and the arithmetic holds."
+  },
+  {
+   "key": "mf_003#C",
+   "correct": true,
+   "why": "Load is fund-specific, often about 1%. STCG 20% under s.111A, and LTCG 12.5% after 12 months. It omits cess but says so."
+  },
+  {
+   "key": "mf_003#D",
+   "correct": true,
+   "why": "Load is fund-specific, often 1%. STCG 20% under s.111A, and LTCG 12.5%. It admits it has no cess or surcharge figures, so nothing is wrong."
+  }
+ ]
+}

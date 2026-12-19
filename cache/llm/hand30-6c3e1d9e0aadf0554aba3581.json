@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "50AA",
+ "act": "1961",
+ "amount_inr": 31200,
+ "rate": 0.3,
+ "ask_for": null,
+ "confidence": 0.9,
+ "explanation": "Units bought after 1 April 2023 in a specified debt fund are deemed short-term under s.50AA, whatever the holding period. The gain is Rs 100,000, taxed at slab rate. With Rs 20L other income the marginal new-regime rate for FY2024-25 is 30%. No surcharge applies. Tax is 30,000 plus 4% cess, which is 31,200."
+}

@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": null,
+ "rate": 0.1,
+ "ask_for": null,
+ "confidence": 0.88,
+ "explanation": "For listed equity shares sold on 26 Feb 2024 with STT paid and held over 12 months, LTCG is taxed at 10% under section 112A of the 1961 Act. The first ₹1 lakh of gains in the year is exempt. Cess of 4% makes it about 10.4%. The 12.5% rate began only on 23 July 2024."
+}

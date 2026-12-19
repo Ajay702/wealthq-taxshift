@@ -1,0 +1,24 @@
+{
+ "grades": [
+  {
+   "key": "tax_001#A",
+   "correct": false,
+   "why": "Opens with a wrong \"Yes, it all fits\", then contradicts itself. The later figures (Rs 1,93,800 total, Rs 8,850/month, nil room) match the reference."
+  },
+  {
+   "key": "tax_001#B",
+   "correct": false,
+   "why": "Suggests cutting PPF to Rs 6,200/month (Rs 74,400/yr). The correct figure is Rs 8,850/month (Rs 1,06,200). It also suggests ELSS, though no room is left."
+  },
+  {
+   "key": "tax_001#C",
+   "correct": false,
+   "why": "Totals and nil room are right, but it invents a date of 1 March 2026 and says 12 PPF deposits are impossible. It also tells the user to skip 80C, which isn't in the reference."
+  },
+  {
+   "key": "tax_001#D",
+   "correct": true,
+   "why": "Rs 1,93,800 total, Rs 43,800 excess and nil room all match. The new-regime and old-regime tax figures check out. The remaining-months remark is a minor aside."
+  }
+ ]
+}

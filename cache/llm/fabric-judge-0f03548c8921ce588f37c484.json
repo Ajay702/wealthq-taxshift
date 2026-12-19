@@ -1,0 +1,24 @@
+{
+ "grades": [
+  {
+   "key": "tax_017#A",
+   "correct": true,
+   "why": "No set-off, 8 years carry forward, LTCG only, timely ITR, slab rate STCG all match; extra details (112A 12.5%, 50AA) are accurate."
+  },
+  {
+   "key": "tax_017#B",
+   "correct": true,
+   "why": "Matches reference: no set-off, 8 AYs, LTCG only, timely filing needed, slab rate. AY 2034-35 is correct for FY 2025-26 loss."
+  },
+  {
+   "key": "tax_017#C",
+   "correct": false,
+   "why": "Core set-off and 8-year carry forward correct, but omits timely ITR filing condition and slab-rate taxation of STCG, which the reference requires."
+  },
+  {
+   "key": "tax_017#D",
+   "correct": false,
+   "why": "Set-off and 8-year carry forward correct, but declines to state the ITR due-date condition and slab-rate taxation, which the reference includes."
+  }
+ ]
+}

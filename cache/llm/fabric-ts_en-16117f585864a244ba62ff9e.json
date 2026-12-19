@@ -1,0 +1,8 @@
+{
+ "answer": "Gilt funds have no default (credit) risk, but they do have interest-rate risk. When market yields rise, existing bond prices fall, and the fund's NAV is marked to market daily. Gilt funds often hold long-duration bonds, so a rise in yields of about 0.5 percentage points can cut the NAV by roughly 4% if the duration is around 8 years. So a 4% fall in 3 months is possible, and it is a mark-to-market loss, not a default. It can reverse if yields fall. It is also not \"risk-free\".\n\nShould he exit? I can't say from the data given. It depends on:\n- his time horizon (gilt funds suit holding for about the fund's duration)\n- the fund's duration\n- his need for the money\n- his view on interest rates\n\nDon't sell in a panic. Selling locks in the loss.\n\nTax: the records say a purchase on or after 1 Apr 2023 is taxed under section 50AA, with every gain short-term at slab rates and no indexation [R-50AA]. That applies only if the fund counts as a \"specified mutual fund\". The records don't say whether a gilt fund does, so I can't confirm it. If the fund is not covered by that rule, the records give 12.5% without indexation after 24 months [R-112-12.5]. The \"last year\" purchase would be under 24 months in either case. Please check the fund's classification and his tax slab before he decides.",
+ "sections": [
+  "50AA",
+  "112"
+ ],
+ "confidence": 0.7
+}

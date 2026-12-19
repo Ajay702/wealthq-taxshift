@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "115BBH",
+ "act": "1961",
+ "amount_inr": 156000,
+ "rate": 0.3,
+ "ask_for": null,
+ "confidence": 0.9,
+ "explanation": "FY 2025-26 falls under the Income-tax Act 1961. Section 115BBH taxes crypto (VDA) gains at a flat 30%, plus 4% cess: ₹1.5 lakh + ₹6,000 = ₹1.56 lakh. Only acquisition cost is deductible, and losses can't be set off. 1% TDS (194S) is creditable. Surcharge is ignored, which assumes total income is under ₹50 lakh."
+}

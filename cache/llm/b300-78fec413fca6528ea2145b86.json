@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "111A",
+ "act": "1961",
+ "amount_inr": 20280,
+ "rate": 0.15,
+ "ask_for": null,
+ "confidence": 0.9,
+ "explanation": "Held 10 months, so short-term. Sold 22 July 2024, before the 23 July 2024 rate rise, so section 111A taxes it at 15% (assuming STT was paid). Tax is 19,500. Total income is under ₹50 lakh, so no surcharge. Adding 4% cess gives ₹20,280."
+}

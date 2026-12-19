@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "50AA",
+ "act": "1961",
+ "amount_inr": 13520,
+ "rate": 0.1,
+ "ask_for": null,
+ "confidence": 0.7,
+ "explanation": "Bought after 1-Apr-2023, a specified debt fund: gain Rs 1,30,000 is deemed short-term (s.50AA), taxed at slab rates. Assuming default new regime FY2023-24 (Rs 50,000 std deduction), the gain falls in the 10% slab: 13,000 + 4% cess = Rs 13,520. Old regime would be about Rs 27,040."
+}

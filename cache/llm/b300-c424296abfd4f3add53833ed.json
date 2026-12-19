@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "111A",
+ "act": "1961",
+ "amount_inr": 35880,
+ "rate": 0.15,
+ "ask_for": null,
+ "confidence": 0.95,
+ "explanation": "Held about 10 months (under 12), so it's short-term. The sale fell in FY 2023-24, when section 111A taxed STCG at 15%. Tax is 2,30,000 × 15% = 34,500. Add 4% cess of 1,380 for a total of 35,880. Total income is about 35.3 lakh, below 50 lakh, so no surcharge applies."
+}

@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 22750,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.9,
+ "explanation": "Sale on 10 Sep 2024 (FY 2024-25, 1961 Act) is taxed at 12.5% under s.112A. The gain is Rs 200,000. Earlier LTCG used Rs 100,000 of the Rs 125,000 exemption, leaving Rs 25,000. Taxable is Rs 175,000, so tax is Rs 21,875. No surcharge applies. Adding 4% cess gives Rs 22,750."
+}

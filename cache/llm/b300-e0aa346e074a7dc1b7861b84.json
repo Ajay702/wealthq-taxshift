@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 16250,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.9,
+ "explanation": "Sale in FY 2025-26 falls under the 1961 Act. The equity-oriented index fund LTCG is taxed under s.112A at 12.5% above the ₹1.25 lakh exemption. Taxable ₹1,25,000 → ₹15,625 tax plus 4% cess ₹625 = ₹16,250. No surcharge, since income is under ₹50 lakh."
+}

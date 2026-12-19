@@ -1,0 +1,34 @@
+{
+ "grades": [
+  {
+   "key": "tax_002#A",
+   "correct": true,
+   "why": "New regime tax nil after 87A rebate; old regime figures (Rs 1,63,800 and ~Rs 1.17L) compute correctly. Matches reference conclusion."
+  },
+  {
+   "key": "tax_005#A",
+   "correct": true,
+   "why": "Correctly takes the least of the three as Rs 20,000/month, so exemption is Rs 2,40,000 a year."
+  },
+  {
+   "key": "tax_006#A",
+   "correct": true,
+   "why": "Rs 25,000 self plus Rs 50,000 parents gives Rs 75,000, matching the reference."
+  },
+  {
+   "key": "tax_007#A",
+   "correct": true,
+   "why": "Says filing is required and gives the Rs 4 lakh new-regime limit, which is right for FY 2025-26. 234F fee Rs 5,000 or Rs 1,000 matches."
+  },
+  {
+   "key": "tax_008#A",
+   "correct": false,
+   "why": "Says 80TTA is unavailable to NRIs, contradicting the reference, which allows the Rs 10,000 deduction. 30% TDS and taxability are correct."
+  },
+  {
+   "key": "tax_009#A",
+   "correct": true,
+   "why": "Employer NPS Rs 84,000 kept; 80CCD(1B) and 80D lost; standard deduction Rs 75,000. Tax estimates check out."
+  }
+ ]
+}

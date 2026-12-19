@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 12350,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.85,
+ "explanation": "Holding was over 12 months, so it is LTCG under s.112A (FY 2024-25, post 23 July 2024 rate 12.5%). Gain is ₹2,20,000 minus the ₹1.25 lakh exemption, which leaves ₹95,000. Tax is ₹11,875 plus 4% cess, so ₹12,350. No surcharge because total income is under ₹50 lakh. This assumes no other LTCG that year."
+}

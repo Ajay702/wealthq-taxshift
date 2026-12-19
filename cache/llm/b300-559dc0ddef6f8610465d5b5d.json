@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 0,
+ "rate": 0.1,
+ "ask_for": null,
+ "confidence": 0.9,
+ "explanation": "Held about 22 months, so it's long-term. Sale was in FY 2023-24 under the 1961 Act. Section 112A taxes LTCG at 10% only above Rs 1 lakh per year. Your Rs 30,000 gain is within that exemption, so extra tax is nil. This assumes STT was paid on the sale and you have no other LTCG that year."
+}

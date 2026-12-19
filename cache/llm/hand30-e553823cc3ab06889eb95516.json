@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "111A",
+ "act": "1961",
+ "amount_inr": 62400,
+ "rate": 0.2,
+ "ask_for": null,
+ "confidence": 0.9,
+ "explanation": "Held under 12 months, so it's short-term gain of Rs 5,00,000 under s.111A at 20%. Unused basic exemption (4,00,000 − 2,00,000 = 2,00,000) is set off, leaving 3,00,000 taxed at 20% = 60,000. Rebate 87A doesn't apply to 111A income. Add 4% cess: 62,400."
+}

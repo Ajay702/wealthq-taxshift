@@ -1,0 +1,11 @@
+{
+ "answer": "No, not all units will be long-term. Each SIP instalment is a separate purchase with its own holding period. For equity funds, long-term means holding for more than 12 months.\n\nIf you redeem in April 2026:\n- Units bought up to about March 2025 (Jan 2024 to Mar 2025 instalments, if the holding period exceeds 12 months) will be long-term (LTCG).\n- Units bought from about April/May 2025 onward will be short-term (STCG). Check the exact date of each instalment.\n\nTax rates (post 23 July 2024):\n- STCG: 20% (plus surcharge and cess).\n- LTCG: 12.5% (plus surcharge and cess) on gains above Rs 1.25 lakh in the financial year. There is no indexation.\n\nUnits are matched FIFO (first in, first out), so the oldest units are sold first. Redeeming in April 2026 falls in FY 2026-27, so the Rs 1.25 lakh exemption applies to that year. You could redeem in tranches across financial years to use the exemption more than once. If you hold on, more instalments become long-term each month.",
+ "sections": [
+  "112A",
+  "111A",
+  "2(29A)",
+  "2(42A)",
+  "2(42B)"
+ ],
+ "confidence": 0.85
+}

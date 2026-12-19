@@ -1,0 +1,14 @@
+{
+ "grades": [
+  {
+   "key": "recent_019#A",
+   "correct": true,
+   "why": "Matches 28 March 2024 launch, 25 stocks, 9:15–1:30 window, same-day settlement, T+1 remains standard, optional; expansion and instant settlement noted."
+  },
+  {
+   "key": "recent_020#A",
+   "correct": true,
+   "why": "Correct Sept 2023 RBI approval, pre-sanctioned credit line via UPI, bank-set terms; omits MDR detail but nothing materially wrong."
+  }
+ ]
+}

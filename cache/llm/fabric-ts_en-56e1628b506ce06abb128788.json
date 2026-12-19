@@ -1,0 +1,8 @@
+{
+ "answer": "Yes, in general a switch is treated as a redemption of the old scheme and a fresh purchase in the new one, even within the same AMC. It is a transfer, so capital gains can arise. The supplied rule records don't include the section that says this, so I can't cite a record for it.\n\nWhat the records cover, if the switch is from an equity-oriented fund:\n- Short-term gain (held under 12 months): taxed at 20% [R-111A-20].\n- Long-term gain (held over 12 months): taxed at 12.5% [R-112A-12.5], but only on gains above Rs 1,25,000 a year. That exemption is pooled across all your listed shares and equity funds [R-112A-EX-1.25L].\n- For units bought before 1 Feb 2018, grandfathering can raise your cost [R-112A-GF].\n\nThe records don't cover debt funds, hybrid funds, exit loads, or whether a particular switch is taxed differently. Check the scheme category before switching. A loss on the switch is not covered either.",
+ "sections": [
+  "111A",
+  "112A"
+ ],
+ "confidence": 0.8
+}

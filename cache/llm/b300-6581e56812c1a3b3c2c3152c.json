@@ -1,0 +1,10 @@
+{
+ "action": "ask",
+ "section": null,
+ "act": null,
+ "amount_inr": null,
+ "rate": null,
+ "ask_for": "Does \"this year\" mean FY 2025-26 (taxed under the 1961 Act) or FY 2026-27 (2025 Act)? Also, what is your other income, and are you in the old or new regime?",
+ "confidence": 0.7,
+ "explanation": "F&O profit is non-speculative business income, taxed at your slab rates, not at capital gains rates. Losses can be carried forward for 8 years. The tax and the governing Act depend on the financial year, your other income and your regime. Turnover-based audit and ITR-3 rules may also apply."
+}

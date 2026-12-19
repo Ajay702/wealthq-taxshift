@@ -1,0 +1,9 @@
+{
+ "answer": "SEBI's new category is the \"Specialized Investment Fund\" (SIF), effective 1 April 2025. It sits between mutual funds and PMS. Key features: (1) Minimum investment ₹10 lakh per investor, aggregated across all SIF strategies of one AMC (not per strategy); this is far above MFs but below PMS's ₹50 lakh. (2) It is run by a mutual fund AMC, so it is pooled and regulated like an MF, with NAV and daily/periodic liquidity. (3) It allows more flexible strategies than regular MFs: long-short equity, debt, and hybrid, including derivatives for short exposure. (4) Strategies must be distinct, with limits on the number per AMC. (5) Investors who fall below ₹10 lakh because of redemptions face freezing of the strategy's units. Taxation follows the underlying fund type: equity-oriented funds are taxed like equity MFs, and others like debt/other funds. This is a general summary; check the AMC's scheme document for details. Note: the system date conflicts (1 March 2026 vs 19 Dec 2026), and I haven't verified recent SEBI changes.",
+ "sections": [
+  "Section 112A",
+  "Section 111A",
+  "Section 50AA"
+ ],
+ "confidence": 0.8
+}

@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 0,
+ "rate": 0.1,
+ "ask_for": null,
+ "confidence": 0.92,
+ "explanation": "Holding was about 21 months, so this is LTCG under Section 112A of the 1961 Act, for a June 2023 sale. The gain is Rs 90,000. That is below the Rs 1 lakh exemption, so tax is nil. The 10% rate would apply only above the exemption. Salary and regime don't matter. This assumes the sale was on an exchange with STT paid."
+}

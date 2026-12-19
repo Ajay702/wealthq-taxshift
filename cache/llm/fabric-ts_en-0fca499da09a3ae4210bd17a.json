@@ -1,0 +1,8 @@
+{
+ "answer": "**Taxation (covered by records):** Liquid funds are debt funds. Units bought on or after 1 Apr 2023 get no long-term treatment. Every gain is short-term, taxed at your slab rate, with no indexation [R-50AA]. The 12.5% long-term rate (after 24 months) [R-112-12.5] therefore doesn't help liquid funds bought now. R-112-12.5 is a general debt rule, and R-50AA overrides it for these units. So the tax on a liquid fund gain is about the same as on savings interest, which is also taxed at slab rate. Gains are taxed only when you redeem.\\n\\n**Not covered by the records:** I have no record for savings account interest tax, including the section 80TTA/80TTB deduction. I also have no record for current savings or liquid fund yields, exit loads, or the tax rules for liquid funds bought before April 2023. I won't guess figures for these.\\n\\n**Emergency fund:** Taxation gives liquid funds no edge over savings accounts [R-50AA]. Any advantage would come from yield, which I can't verify from these records. Check current rates. Also check redemption time, exit load and fund risk. Liquid funds aren't bank deposits. A common approach is to keep a few months of expenses in a savings account or sweep-in FD for instant access. You could put the rest in a liquid fund.",
+ "sections": [
+  "50AA",
+  "112"
+ ],
+ "confidence": 0.7
+}

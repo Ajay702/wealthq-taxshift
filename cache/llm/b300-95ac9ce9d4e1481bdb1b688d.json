@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": null,
+ "act": "2025",
+ "amount_inr": null,
+ "rate": null,
+ "ask_for": null,
+ "confidence": 0.6,
+ "explanation": "TY 2026-27 falls under the Income-tax Act, 2025. Debt funds (specified mutual funds, over 65% in debt/money market, bought after 1 Apr 2023) have gains deemed short-term and taxed at your slab rate, with no indexation. This carries over section 50AA of the 1961 Act. I'm not certain of the new section number."
+}

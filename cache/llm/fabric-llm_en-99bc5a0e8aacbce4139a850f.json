@@ -1,0 +1,5 @@
+{
+ "answer": "This comes from memory; I couldn't verify the latest circulars. It is SEBI's Feb 2025 framework on safer retail participation in algo trading, with exchange-phased deadlines. Full compliance was, as I recall, pushed to about 1 April 2026. Please confirm the dates with your broker or on the NSE/BSE and SEBI sites. Key points: (1) Brokers are principal for all API and algo orders, must register strategies with exchanges, and each strategy gets an Algo-ID. (2) Orders below about 10 orders per second per exchange/segment are treated as ordinary API orders and need no strategy registration. (3) Third-party algo providers must be empanelled with exchanges via a broker. Black-box algos need SEBI research analyst registration, and white-box algos are treated differently. (4) Retail API access needs a static IP, 2FA/OAuth and no sharing of API keys; family use needs a declaration. No income-tax sections apply. Algo gains are taxed as usual, as capital gains or F&O business income.",
+ "sections": [],
+ "confidence": 0.55
+}

@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 0,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.93,
+ "explanation": "Nifty 50 index fund is equity-oriented, held over 12 months, so it's LTCG under 112A. Whether the sale was before or after 23 July 2024, the exemption (Rs 1 lakh or Rs 1.25 lakh) exceeds the Rs 0.5 lakh gain. Extra tax is Rs 0, and the salary doesn't change that."
+}

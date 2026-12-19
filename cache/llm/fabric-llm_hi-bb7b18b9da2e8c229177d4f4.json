@@ -1,0 +1,11 @@
+{
+ "answer": "8 mahine mein becha, yaani 12 mahine se kam hold kiya, isliye yeh Short-Term Capital Gain (STCG) hai.\n\n- Rate: 20% (Section 111A). Yeh rate 23 July 2024 ke baad hue transfer par lagta hai. Pehle 15% tha.\n- Tax: ₹50,000 × 20% = ₹10,000.\n- Cess: 4% health and education cess, yaani ₹400.\n- Total tax: lagbhag ₹10,400.\n\nDhyan dene wali baatein:\n- STCG par Section 112A ki ₹1.25 lakh ki LTCG exemption lagu nahi hoti.\n- Agar aapki baaki income basic exemption limit se kam hai, toh us limit ka unused hissa STCG se adjust ho sakta hai. Yeh resident individual ke liye hai. New regime mein basic limit ₹4 lakh hai. Old regime mein yeh ₹2.5 lakh hai.\n- Aap isi saal ke capital losses, ya pichhle 8 saal ke carried-forward losses, is gain se set off kar sakte hain.\n- Equity fund par STT pay hona chahiye. Debt-oriented ya non-equity fund par yeh rule alag hota hai.\n- ITR mein ise Schedule CG mein dikhayein. Agar advance tax banta hai, toh woh bhi dekhein.",
+ "sections": [
+  "111A",
+  "112A",
+  "70",
+  "74",
+  "Section 2(42A)"
+ ],
+ "confidence": 0.9
+}

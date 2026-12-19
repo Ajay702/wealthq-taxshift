@@ -1,0 +1,10 @@
+{
+ "answer": "Exit load: this depends on your fund's scheme document, which I can't see. Most equity funds charge 1% if you redeem within 12 months (some use 3, 6 or 30 days, or none). At 11 months you would probably pay it. If it's 1%, on a value of about Rs 2 lakh the load is about Rs 2,000. It's charged on the redemption value, not just the gains. Check the fund's factsheet or SID. Also check whether the fund waives the load for part of the units. Waiting until 12 months have passed may remove the load.\n\nTax: units held under 12 months give short-term capital gains (STCG). Under the post-July 2024 rules, STCG on listed equity funds is taxed at 20% plus 4% cess, which is 20.8% before any surcharge. Tax = 20.8% × (sale value − Rs 2 lakh − exit load). For example, on a gain of Rs 20,000, with Rs 2,000 exit load deducted, the gain is Rs 18,000 and the tax is about Rs 3,744. If you redeem at a loss, there is no tax. The loss can be set off against other capital gains. STCG can't use the Rs 1.25 lakh LTCG exemption. Confirm whether the fund is equity-oriented (65% or more in equity). Debt or hybrid funds are taxed differently.",
+ "sections": [
+  "111A",
+  "2(42A)",
+  "70",
+  "48"
+ ],
+ "confidence": 0.6
+}

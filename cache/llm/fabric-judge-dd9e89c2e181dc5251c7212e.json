@@ -1,0 +1,34 @@
+{
+ "grades": [
+  {
+   "key": "mf_009#A",
+   "correct": false,
+   "why": "Says up to 10 nominees (reference: 3), calls nomination optional, and blames the freeze on death, not missing nomination or opt-out compliance."
+  },
+  {
+   "key": "mf_010#A",
+   "correct": true,
+   "why": "Correctly says low NAV isn't cheaper, with the unit-count logic, no track record, and new-strategy exception. Omits minor details but nothing wrong."
+  },
+  {
+   "key": "mf_011#A",
+   "correct": true,
+   "why": "The SIP figures (₹8.98 cr vs ₹7.41 cr, gap ₹1.57 cr) check out. It concludes an index fund is the sensible large-cap default, as the reference does."
+  },
+  {
+   "key": "mf_013#A",
+   "correct": false,
+   "why": "Contradicts the reference, which says Sec 50AA slab-rate tax applies to international funds. The candidate says the 2024 Budget narrowed 50AA and gives 12.5% LTCG after 24 months."
+  },
+  {
+   "key": "mf_014#A",
+   "correct": false,
+   "why": "Contradicts the reference: it taxes equity-oriented FoFs as equity and gold/international FoFs at 12.5% LTCG after 24 months, not slab rate under 50AA."
+  },
+  {
+   "key": "mf_015#A",
+   "correct": true,
+   "why": "Matches the core mechanics: below-BBB- trigger, units in both portfolios, main fund redeemable, listing, recoveries paid out. Tax and cost split are reasonable."
+  }
+ ]
+}

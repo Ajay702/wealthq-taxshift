@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 0,
+ "rate": 0.1,
+ "ask_for": null,
+ "confidence": 0.85,
+ "explanation": "Sale is in FY 2023-24 (1961 Act). LTCG Rs 150,000 less Rs 100,000 exemption = Rs 50,000 taxed at 10% = Rs 5,000. Total income Rs 550,000 is under Rs 7 lakh, so the 87A rebate (new regime) wipes out all tax, before and after. Extra tax is Rs 0."
+}

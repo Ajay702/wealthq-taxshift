@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "198",
+ "act": "2025",
+ "amount_inr": 26650,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.8,
+ "explanation": "Held over 12 months, so it's LTCG. Gain is 3.3L. After the 1.25L exemption, 2.05L is taxed at 12.5%, which is 25,625. Add 4% cess for 26,650. Total income is about 33.3L, so there's no surcharge. This uses current law (Income-tax Act 2025, which replaced section 112A). A future Budget could change it."
+}

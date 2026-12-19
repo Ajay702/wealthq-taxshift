@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 7280,
+ "rate": 0.1,
+ "ask_for": null,
+ "confidence": 0.9,
+ "explanation": "Sale was in FY 2023-24 under the 1961 Act. Units held over 12 months, so it is LTCG under s.112A at 10% (the pre-23-Jul-2024 rate). Gain is 1,70,000. After the 1,00,000 exemption, 70,000 is taxable. Tax is 7,000 plus 4% cess, which is 7,280. No surcharge applies. Assumes STT was paid."
+}

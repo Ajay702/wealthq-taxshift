@@ -1,0 +1,24 @@
+{
+ "grades": [
+  {
+   "key": "mf_005#A",
+   "correct": true,
+   "why": "No indexation; s.50AA deems gains short-term, taxed at slab rate. Matches reference; example arithmetic correct."
+  },
+  {
+   "key": "mf_005#B",
+   "correct": true,
+   "why": "No indexation; s.50AA, gains taxed at slab rate regardless of holding period. Matches reference."
+  },
+  {
+   "key": "mf_005#C",
+   "correct": true,
+   "why": "No indexation, slab-rate tax under 50AA. Illustration arithmetic is right: 30% gives about Rs 63.6k with cess. The 35% equity threshold is acceptable."
+  },
+  {
+   "key": "mf_005#D",
+   "correct": true,
+   "why": "No indexation, s.50AA, slab rate plus 4% cess. Example figures of 62,400, 41,600 and 20,800 are correct."
+  }
+ ]
+}

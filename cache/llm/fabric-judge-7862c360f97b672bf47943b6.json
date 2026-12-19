@@ -1,0 +1,24 @@
+{
+ "grades": [
+  {
+   "key": "recent_011#A",
+   "correct": true,
+   "why": "Core matches: from 1 Apr 2023 s.50AA, gains short-term at slab rate, no indexation. Hedges on old regime and threshold without contradicting reference."
+  },
+  {
+   "key": "recent_011#B",
+   "correct": true,
+   "why": "Core matches: s.50AA, slab rate regardless of holding period, no indexation. Caveats on definition don't contradict the reference."
+  },
+  {
+   "key": "recent_011#C",
+   "correct": false,
+   "why": "Wrongly says funds failing the 65% debt test get 12.5% LTCG after 12 months. Reference says slab rate for these funds. Pre-2023 treatment is muddled."
+  },
+  {
+   "key": "recent_011#D",
+   "correct": false,
+   "why": "Pre-2023 rule is right, but it mixes up dates (1 April 2025 effect) and says pre-April 2023 units get 12.5% LTCG after 24 months. Reference says slab rate regardless."
+  }
+ ]
+}

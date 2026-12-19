@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "111A",
+ "act": "1961",
+ "amount_inr": 416,
+ "rate": 0.2,
+ "ask_for": null,
+ "confidence": 0.8,
+ "explanation": "Sale in FY2025-26 falls under the 1961 Act. The 2024 lot was held exactly 12 months, not more, so it is short-term: gain 2,000 taxed at 20% under 111A = 400. The 2023 lot's LTCG of 3,000 is within the Rs 1.25 lakh 112A exemption. Add 4% cess: 416. No surcharge."
+}

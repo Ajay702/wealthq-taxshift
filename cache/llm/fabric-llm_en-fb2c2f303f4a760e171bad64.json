@@ -1,0 +1,10 @@
+{
+ "answer": "No, the entire SWP withdrawal is not taxable. Each withdrawal is treated as a redemption of units. Only the capital gain portion is taxed, not the principal.\n\nHow it works:\n- Units are redeemed at the NAV on the withdrawal date. Cost is matched on a FIFO basis (oldest units first).\n- Gain = sale value minus the purchase cost of the units redeemed.\n- Units held up to 12 months: short-term capital gain (STCG), taxed at 20% (section 111A).\n- Units held more than 12 months: long-term capital gain (LTCG), taxed at 12.5% (section 112A). The first Rs 1.25 lakh of LTCG in a financial year is exempt, counting all equity LTCG together.\n- Plus surcharge and 4% cess as applicable.\n- No TDS for resident investors. You pay the tax yourself through advance tax and report it in the ITR.\n\nExample: Rs 50,000 withdrawn, of which Rs 30,000 is cost and Rs 20,000 is gain. Only the Rs 20,000 is taxed. Early in an SWP most of each withdrawal is principal, so the taxable share is small.\n\nThese rates apply to transfers on or after 23 July 2024. Check the current rates before filing. The date in my context is inconsistent (1 March 2026 versus 19 December 2026), so confirm which financial year you are in.",
+ "sections": [
+  "111A",
+  "112A",
+  "Section 48 (cost of acquisition)",
+  "Section 70/74 (set-off)"
+ ],
+ "confidence": 0.9
+}

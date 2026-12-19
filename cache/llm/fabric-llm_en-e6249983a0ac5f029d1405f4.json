@@ -1,0 +1,8 @@
+{
+ "answer": "Gilt funds have no credit (default) risk, but they carry interest-rate risk. When market yields rise, existing bond prices fall, so the fund's NAV falls. Gilt funds, especially long-duration ones, hold bonds with long maturities, so a small rise in yields can cause a noticeable fall in NAV. A 4% drop in 3 months is plausible for a long-duration gilt fund. The loss is a mark-to-market fall. It is about Rs 60,000 on Rs 15 lakh, and only if the fall is measured against his cost.\n\nShould he exit? Not automatically. Selling now locks in the loss. Points to check:\n1. Fund type and duration. Is it a 10-year constant maturity fund or a dynamic gilt fund? His horizon should be at least as long as the fund's duration.\n2. His time horizon. If he can hold 3 years or more, NAV usually recovers when yields stabilise or fall, and the fund's yield (accrual) keeps adding to returns.\n3. Tax. Units held under 12 months are short-term. Debt fund gains are taxed at slab rate. Check the exact holding period before selling.\n4. Needs. If he needs this money within 1-2 years, shifting to a shorter-duration fund, a bank FD or a short-term gilt fund may suit him better.\n\nI haven't checked the specific fund's duration or current yields. Share the fund name and his time horizon, and a SEBI-registered advisor can help you decide.",
+ "sections": [
+  "Section 50AA",
+  "Section 2(42A)"
+ ],
+ "confidence": 0.7
+}

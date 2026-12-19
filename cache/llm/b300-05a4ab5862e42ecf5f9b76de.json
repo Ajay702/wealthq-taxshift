@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 34450,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.9,
+ "explanation": "Sale on 10 Feb 2026 (FY 2025-26) falls under the 1961 Act. Held over 12 months, so it is LTCG under s.112A. Taxable gain is 3,90,000 − 1,25,000 exemption = 2,65,000. At 12.5% that is 33,125, plus 4% cess = 34,450. No surcharge, as total income is under 50 lakh."
+}

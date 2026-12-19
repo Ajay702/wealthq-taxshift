@@ -1,0 +1,11 @@
+{
+ "answer": "Dono par tax slab rate se lagta hai (FY 2025-26), lekin tareeka alag hai.\n\n**Savings account:** Interest ~2.5–4% (kuch banks/small finance banks 5–7%). Interest \"Income from other sources\" mein slab rate par taxable. Section 80TTA (non-senior) mein ₹10,000 tak ki deduction (old regime mein hi); senior citizens ke liye 80TTB mein ₹50,000. New regime mein 80TTA/80TTB nahi milta. Bank TDS sirf ₹10,000 (senior ₹50,000) se upar FD/RD interest par kaat'ta hai.\n\n**Liquid fund:** Returns generally ~6–7% (yield ke hisaab se badalte hain, guaranteed nahi). Apr 2023 ke baad debt funds ke gains par hamesha slab rate se tax lagta hai (Sec 50AA), chahe kitne bhi time rakho — LTCG benefit nahi. Tax tab lagta hai jab redeem karo (gain tabhi realise hota hai).\n\n**Farak:** Liquid fund ka pre-tax return aksar savings se 2–3% zyada hota hai, aur tax sirf redemption par. Lekin savings par 80TTA (old regime) ka chhota fayda hai.\n\n**Emergency fund:** Behtar approach: 1–2 mahine ka kharch savings account mein (turant access), baaki liquid fund mein. Liquid fund mein T+1 redemption hota hai (kuch fund instant redemption ~₹50,000 tak dete hain), market/credit risk kam hai par zero nahi, aur DICGC insurance nahi hai. Mujhe aapki tax regime ya slab pata nahi, isliye post-tax fark slab par nirbhar karega. Current rates apne fund/bank se verify karein.",
+ "sections": [
+  "Section 50AA",
+  "Section 56",
+  "Section 80TTA",
+  "Section 80TTB",
+  "Section 194A"
+ ],
+ "confidence": 0.8
+}

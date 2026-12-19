@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 0,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.9,
+ "explanation": "Sale on 20 Feb 2026 falls in FY 2025-26, so the 1961 Act applies. All units were held over 12 months, so the gain is long-term. Using FIFO, cost is 24,500 against proceeds of 30,000, a gain of 5,500. That is within the Rs 1.25 lakh exemption under 112A, so the extra tax is nil."
+}

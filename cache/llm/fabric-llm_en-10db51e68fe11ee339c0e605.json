@@ -1,0 +1,5 @@
+{
+ "answer": "Credit line on UPI (RBI, Sept 2023) lets you link a pre-sanctioned credit line from a bank to UPI and pay through it, like a bank account. How it works: 1) A scheduled commercial bank (and, since 2025, small finance banks) sanctions a pre-approved credit limit to you. 2) You link it to a UPI app (e.g. GPay, PhonePe, Paytm, BHIM) and pay merchants by scanning QR/UPI ID, using your UPI PIN. 3) Spending draws down the limit; interest is charged only on the amount used, for the period used, as per your lending agreement. Repay per the bank's cycle. Key points: it is a loan, not free money; interest/fees apply and vary by bank. Initially for merchant payments, not person-to-person transfers (later permitted in some cases). Limits and charges are bank-specific, so check your bank's terms. It's regulatory/credit, not an income-tax matter: personal-use borrowing interest isn't deductible. Verify current RBI circulars, as rules may have changed.",
+ "sections": [],
+ "confidence": 0.8
+}

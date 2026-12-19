@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "111A",
+ "act": "1961",
+ "amount_inr": null,
+ "rate": 0.2,
+ "ask_for": null,
+ "confidence": 0.95,
+ "explanation": "For equity-oriented fund units sold after 22 July 2024 with STT paid, STCG is taxed at 20% under section 111A of the Income-tax Act, 1961 (up from 15%). Surcharge and 4% cess are extra, so the effective rate with cess is 20.8%. A 2024 sale falls under the 1961 Act."
+}

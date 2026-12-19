@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 19760,
+ "rate": 0.1,
+ "ask_for": null,
+ "confidence": 0.93,
+ "explanation": "Sale on 18-Feb-2024 (FY 2023-24) is a long-term gain on an equity-oriented fund under s.112A, taxed at 10% (the 12.5% rate began 23-Jul-2024). Gain is 2,90,000. After the Rs 1 lakh exemption, 1,90,000 is taxable. Tax is 19,000 plus 4% cess (760), so 19,760. No surcharge applies."
+}

@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "111A",
+ "act": "1961",
+ "amount_inr": 18720,
+ "rate": 0.2,
+ "ask_for": null,
+ "confidence": 0.93,
+ "explanation": "Held about 9 months (under 12), so it's short-term. Assuming STT was paid on the sale, section 111A taxes it at 20%: ₹90,000 × 20% = ₹18,000. Add 4% cess (₹720) for ₹18,720. Total income is under ₹50 lakh, so there's no surcharge. The sale falls in FY 2025-26, under the 1961 Act."
+}

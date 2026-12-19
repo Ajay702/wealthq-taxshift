@@ -1,0 +1,5 @@
+{
+ "answer": "I have no live data, so this is from memory and may be out of date. Check SEBI and exchange circulars for the current position.\n\nSEBI launched the T+0 optional rolling settlement in beta on 28 March 2024. It ran alongside the regular T+1 cycle and was voluntary.\n- Scope: initially 25 stocks and a few brokers. It was later expanded to about 500 stocks and more brokers.\n- Timing: trades executed between 9:15 am and 1:30 pm were settled the same day by about 4:30 pm.\n- Uptake: it stayed very small, at a tiny fraction of cash-market volumes.\n- Next step: SEBI planned an instant settlement phase, with trade-by-trade settlement within about an hour. It was to start with 25 stocks and a few brokers. I'm not sure it has been fully rolled out.\n\nT+1 remains the standard settlement cycle. T+0 is optional and has not replaced it. The pilot's current scope is unconfirmed.",
+ "sections": [],
+ "confidence": 0.55
+}

@@ -1,0 +1,10 @@
+{
+ "action": "ask",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": null,
+ "rate": 0.125,
+ "ask_for": "The units' NAV (fair market value) on 31 January 2018, or the number of units held, so the grandfathered cost can be computed.",
+ "confidence": 0.9,
+ "explanation": "The sale falls in FY 2025-26, so the 1961 Act applies. It's LTCG under s.112A at 12.5% above the Rs 1.25 lakh exemption. The units were bought before 31 Jan 2018, so grandfathering applies and the 31-Jan-2018 NAV changes the cost. Without it, the maximum tax is about Rs 1,00,750 with cess."
+}

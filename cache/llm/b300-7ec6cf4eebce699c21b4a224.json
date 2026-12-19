@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 3250,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.85,
+ "explanation": "Sale was in FY 2025-26, so the 1961 Act applies. Held over 12 months, so it is LTCG under s.112A. Gain is ₹1,50,000, less the ₹1,25,000 exemption, leaving ₹25,000 taxed at 12.5% = ₹3,125. Adding 4% cess gives ₹3,250. This assumes STT was paid and no basic-exemption adjustment applies."
+}

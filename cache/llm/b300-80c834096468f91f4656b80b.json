@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": null,
+ "act": "2025",
+ "amount_inr": 121680,
+ "rate": 0.3,
+ "ask_for": null,
+ "confidence": 0.8,
+ "explanation": "Debt fund units bought after 1 Apr 2023 (old s.50AA rule, carried into the 2025 Act) give deemed short-term gains taxed at slab rates. At ₹29L income you're in the 30% slab: 3.9L×30%=1,17,000; no surcharge; +4% cess = ₹1,21,680. I couldn't confirm the 2025 Act section number."
+}

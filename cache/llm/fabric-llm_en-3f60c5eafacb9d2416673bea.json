@@ -1,0 +1,9 @@
+{
+ "answer": "Generally no. Under Section 56(2)(x), money received without consideration is taxable only if the total from non-relatives in a financial year exceeds Rs 50,000. Here the gift is Rs 75,000 from a friend, who isn't a \"relative\" under the Act. That's above the limit, so the full Rs 75,000 (not just the Rs 25,000 excess) is taxable as \"Income from other sources\" at your slab rate.\n\nExemptions: gifts received on marriage, by inheritance or will, or from a relative are exempt. A birthday gift from a friend doesn't qualify for any of these. The exemption for gifts from relatives would apply only if the giver were a relative, such as a spouse, sibling or parent.\n\nAlso, add any other gifts from non-relatives in FY 2025-26. The Rs 50,000 limit applies to the aggregate.\n\nCash: the gift is legal, but a donor giving Rs 2 lakh or more in cash would face issues under Section 269ST. Rs 75,000 is fine.\n\nReport it under \"Income from Other Sources\" in your ITR. Keep proof of the gift.\n\nNote: your system date is inconsistent (1 March 2026 vs 19 Dec 2026), but FY 2025-26 rules are the same either way.",
+ "sections": [
+  "56(2)(x)",
+  "56(2)(x) proviso - relative definition",
+  "269ST"
+ ],
+ "confidence": 0.93
+}

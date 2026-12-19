@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 25350,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.9,
+ "explanation": "Sale on 4 Aug 2024 (FY 2024-25) falls under the 1961 Act. Units held over 12 months, so this is LTCG under s.112A at 12.5% (sale after 23 Jul 2024). Taxable gain is 3.2L minus 1.25L exemption, which is 1.95L. Tax is 24,375 plus 4% cess of 975, so 25,350. This assumes STT was paid."
+}

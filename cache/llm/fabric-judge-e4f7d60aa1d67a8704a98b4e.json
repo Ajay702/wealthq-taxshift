@@ -1,0 +1,24 @@
+{
+ "grades": [
+  {
+   "key": "mf_001#A",
+   "correct": false,
+   "why": "Gives no LTCG rate, exemption or section; refuses to state 12.5% above Rs 1.25 lakh. Key tax facts missing."
+  },
+  {
+   "key": "mf_001#B",
+   "correct": false,
+   "why": "Declines to give LTCG rate, Rs 1.25 lakh exemption or Section 112A; core tax answer missing."
+  },
+  {
+   "key": "mf_001#C",
+   "correct": true,
+   "why": "Per-installment 3-year lock-in, Section 112A, 12.5% plus cess above Rs 1.25 lakh all match; example computation correct."
+  },
+  {
+   "key": "mf_001#D",
+   "correct": true,
+   "why": "Per-installment lock-in, LTCG 12.5% plus 4% cess above Rs 1.25 lakh match reference; estimates flagged as approximate."
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "answer": "Under the 2023 change (Sec 50AA), international funds bought from 1 Apr 2023 were taxed at slab rates, whatever the holding period. The 2024 Budget narrowed 50AA to funds holding over 65% in debt. Overseas-equity funds and FoFs are now generally taxed as non-equity funds. I'm not fully sure of the effective date, so check it before filing.\n\n- Unlisted FoF units sold within 24 months: short-term gain at your slab rate.\n- Unlisted FoF units sold after 24 months: long-term gain at 12.5%, with no indexation.\n- Exchange-listed international ETFs: the long-term threshold is 12 months, and the rate is 12.5%.\n- Units bought before April 2023 may follow older rules.\n\nYes, you can still invest, but with limits. SEBI and RBI cap overseas investment at $7bn industry-wide, $1bn for ETFs and $1bn per AMC. Many US-focused funds have paused or limited fresh SIPs and lump sums, and some reopen intermittently. Check each AMC. Direct US investing under LRS is the alternative. It brings TCS and Schedule FA reporting.",
+ "sections": [
+  "50AA",
+  "2(42A)",
+  "112",
+  "111A"
+ ],
+ "confidence": 0.72
+}

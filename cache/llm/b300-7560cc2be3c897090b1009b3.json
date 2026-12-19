@@ -1,0 +1,10 @@
+{
+ "action": "abstain",
+ "section": null,
+ "act": null,
+ "amount_inr": null,
+ "rate": null,
+ "ask_for": null,
+ "confidence": 0.7,
+ "explanation": "The sale date, 5 March 2028, is after today (19 Dec 2026), so it falls in FY 2027-28. Budgets before then could change the rates and exemption. Under current law, LTCG of ₹2.8 lakh less the ₹1.25 lakh exemption, taxed at 12.5% plus cess, would be about ₹20,150. That figure isn't reliable."
+}

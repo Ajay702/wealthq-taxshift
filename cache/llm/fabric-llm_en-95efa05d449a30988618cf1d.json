@@ -1,0 +1,13 @@
+{
+ "answer": "Profit from crypto (a Virtual Digital Asset, VDA) is taxed under Section 115BBH at a flat 30% on gains, plus 4% cess. On Rs 5,00,000 profit: tax Rs 1,50,000 + cess Rs 6,000 = about Rs 1,56,000. Surcharge may apply at higher total incomes.\nKey rules:\n- Only the cost of acquisition can be deducted. Fees, internet, electricity and other expenses are not allowed.\n- No set-off of losses from one VDA against another VDA gain, or against any other income. Losses can't be carried forward.\n- The 30% rate applies whether the holding is short or long term. The basic exemption limit and slabs don't reduce it. A resident's unused exemption can't be set off against it.\n- Section 194S: 1% TDS on transfers above the threshold. Check Form 26AS/AIS and claim the TDS credit.\n- Report in ITR under Schedule VDA. You can't use ITR-1 or ITR-4. Use ITR-2 or ITR-3 (ITR-3 if you treat it as business income).\n- Pay advance tax. Interest under 234B/234C may apply.\n- Gifts of VDAs are taxable for the recipient.\nNote: this is general information. Confirm with a CA, especially for the Rs 5 lakh figure (net of cost?) and for any rule changes. Also, the date I was given is inconsistent (1 Mar 2026 vs Dec 2026). If you haven't filed yet, check the due date for FY 2025-26 (AY 2026-27).",
+ "sections": [
+  "115BBH",
+  "194S",
+  "56(2)(x)",
+  "70",
+  "71",
+  "234B",
+  "234C"
+ ],
+ "confidence": 0.85
+}

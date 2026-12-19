@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112",
+ "act": "1961",
+ "amount_inr": 22100,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.85,
+ "explanation": "Assuming you're a resident individual: units were held about 47 months (over 24), so it's long-term. It was sold after 23 July 2024, so the rate is 12.5% with no indexation (a pre-April 2023 purchase isn't caught by section 50AA). Gain is ₹1,70,000. Tax is ₹21,250 plus 4% cess of ₹850, which makes ₹22,100."
+}

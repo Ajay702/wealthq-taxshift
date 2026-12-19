@@ -1,0 +1,8 @@
+{
+ "answer": "No, not all units will be long-term. Each SIP instalment is tested separately against the 12-month holding threshold [R-112A-12.5]. For an April 2026 redemption, instalments from Jan 2024 to about April 2025 would be long-term, and those from about May 2025 onward would be short-term. The exact cut-off depends on your redemption date. Rates in the records: long-term gains 12.5% [R-112A-12.5], with Rs 1,25,000 a year exempt, pooled across your PAN [R-112A-EX-1.25L]. Short-term gains 20% [R-111A-20]. Grandfathering doesn't apply, as units were bought after 31 Jan 2018 [R-112A-GF]. Not covered: every record ends on 31 Mar 2026, and an April 2026 redemption falls in FY 2026-27. The records therefore don't confirm the rates or exemption for it. Please verify the FY 2026-27 rules before redeeming.",
+ "sections": [
+  "112A",
+  "111A"
+ ],
+ "confidence": 0.8
+}

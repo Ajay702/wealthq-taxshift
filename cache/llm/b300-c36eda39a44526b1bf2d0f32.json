@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 5850,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.88,
+ "explanation": "Held over 12 months, so long-term. The sale was in FY 2025-26, which falls under the 1961 Act. Section 112A applies, assuming STT was paid on the buy and the sale. Taxable gain is 1,70,000 − 1,25,000 = 45,000. Tax at 12.5% is 5,625. Adding 4% cess (225) gives ₹5,850. No surcharge applies."
+}

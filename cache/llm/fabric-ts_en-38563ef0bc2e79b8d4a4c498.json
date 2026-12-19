@@ -1,0 +1,8 @@
+{
+ "answer": "A target maturity fund (TMF) is a passively managed open-ended debt fund (index fund or ETF) that holds bonds (G-secs, SDLs, PSU bonds) maturing close to a fixed year, e.g. 2030. The fund winds up at that date. This is general product knowledge; the rule records don't cover it.\n\nWhy it can suit a 2030 goal:\n- Lower interest-rate risk at the end: as bonds approach maturity, price volatility shrinks. A regular debt fund holds a rolling maturity, so its value on your date depends on prevailing yields.\n- Predictable yield: if held to maturity, your return is roughly the portfolio yield at purchase, before expenses. This is indicative, not guaranteed.\n- Low cost, high-quality holdings, and no manager bets.\n- Not fixed like an FD: interim NAVs fluctuate, and there is some credit and tracking risk.\n\nTax: the records cover only part of this. Under [R-50AA], debt fund units bought on or after 1 Apr 2023 have every gain treated as short-term, taxed at slab rates, with no indexation. I'm assuming a TMF counts as a specified debt fund, which you should confirm. That would apply equally to a regular debt fund, so tax isn't an advantage. [R-112-12.5] (12.5% long-term, no indexation, 24 months) would not apply to such units. Please confirm the classification with your CA.\n\nSizing the monthly investment needs your timeline and expected yield. I can't give those figures from the records.",
+ "sections": [
+  "50AA",
+  "112"
+ ],
+ "confidence": 0.7
+}

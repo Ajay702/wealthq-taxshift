@@ -1,0 +1,24 @@
+{
+ "grades": [
+  {
+   "key": "recent_003#A",
+   "correct": true,
+   "why": "States Rs 75,000 under new regime from FY 2024-25; old regime Rs 50,000 is correct."
+  },
+  {
+   "key": "recent_003#B",
+   "correct": true,
+   "why": "Rs 75,000 under new regime, valid for FY 2025-26; old regime Rs 50,000 is correct."
+  },
+  {
+   "key": "recent_003#C",
+   "correct": true,
+   "why": "Rs 75,000, raised from Rs 50,000 in Budget 2024. Family pension Rs 25,000 and the 87A Rs 12 lakh details are accurate."
+  },
+  {
+   "key": "recent_003#D",
+   "correct": true,
+   "why": "Rs 75,000 raised from Rs 50,000, effective FY 2024-25. Old regime Rs 50,000 and family pension limit are correct."
+  }
+ ]
+}

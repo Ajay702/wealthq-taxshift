@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "197",
+ "act": "2025",
+ "amount_inr": 125000,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.75,
+ "explanation": "Tax year 2026-27 falls under the Income-tax Act, 2025, where section 197 replaces section 112A of the 1961 Act. STT-paid listed equity LTCG is taxed at 12.5% above a ₹1.25 lakh annual exemption, plus 4% cess. I'm recalling the section number from memory, so please verify it."
+}

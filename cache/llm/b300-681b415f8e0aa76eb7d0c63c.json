@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 0,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.9,
+ "explanation": "Held over 12 months, so it's long-term capital gain under section 112A (FY 2025-26, 1961 Act). The first ₹1.25 lakh of LTCG is exempt, regardless of your other income. Your ₹80,000 gain is fully exempt, so the extra tax, including cess, is nil. The 12.5% rate would apply only to gains above ₹1.25 lakh."
+}

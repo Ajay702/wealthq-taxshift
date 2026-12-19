@@ -1,0 +1,24 @@
+{
+ "grades": [
+  {
+   "key": "mf_012#A",
+   "correct": true,
+   "why": "Zero credit risk, interest-rate risk, slab-rate tax for debt funds all match. Minor looseness on the 12-month holding-period remark."
+  },
+  {
+   "key": "mf_012#B",
+   "correct": true,
+   "why": "Matches on credit vs interest-rate risk and slab-rate tax for post-April 2023 purchases. Loss set-off and 8-year carry-forward are accurate."
+  },
+  {
+   "key": "mf_012#C",
+   "correct": false,
+   "why": "Risk explanation is fine, but it doubts that Section 50AA applies to gilt funds and offers a 12.5% LTCG alternative. The reference says slab rate."
+  },
+  {
+   "key": "mf_012#D",
+   "correct": true,
+   "why": "Correct on interest-rate risk, no credit risk, and Section 50AA slab-rate tax. Says the fund is wrong for short-term money."
+  }
+ ]
+}

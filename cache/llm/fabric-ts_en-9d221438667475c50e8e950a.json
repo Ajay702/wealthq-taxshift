@@ -1,0 +1,8 @@
+{
+ "answer": "Holding 14 months exceeds the 12-month threshold [R-112A-12.5], so this is a long-term capital gain under section 112A. The records give the following:\n\n- Gain: Rs 2,00,000\n- Exemption: Rs 1,25,000 a year, pooled across all your listed shares and equity funds [R-112A-EX-1.25L]\n- Taxable LTCG: 2,00,000 − 1,25,000 = Rs 75,000\n- Tax at 12.5% [R-112A-12.5]: Rs 9,375\n\nThe short-term rate of 20% [R-111A-20] doesn't apply, because you held the shares for more than 12 months.\n\nThis assumes the Rs 2 lakh is your only LTCG this year and that the shares were bought on or after 1 Feb 2018. If you bought them before that, grandfathering could lower the gain [R-112A-GF]. If you have other LTCG this year, the exemption is shared, so the tax could be higher.\n\nThe records don't cover surcharge, cess, or set-off of losses and basic exemption limits. Those would change the final figure, and I haven't estimated them.",
+ "sections": [
+  "112A",
+  "111A"
+ ],
+ "confidence": 0.85
+}

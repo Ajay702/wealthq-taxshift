@@ -1,0 +1,10 @@
+{
+ "action": "ask",
+ "section": "50AA",
+ "act": "1961",
+ "amount_inr": null,
+ "rate": null,
+ "ask_for": "Did you file FY 2024-25 under the new regime or the old regime?",
+ "confidence": 0.85,
+ "explanation": "The ₹80,000 gain is a deemed short-term gain under section 50AA, taxed at slab rates, because the units were bought after 31 March 2023. The marginal rate at ₹9L is 10% in the new regime (tax ₹8,320 with cess) and 20% in the old regime (₹16,640). The regime decides the answer."
+}

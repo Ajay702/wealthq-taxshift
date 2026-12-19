@@ -1,0 +1,12 @@
+{
+ "answer": "No. You can't set off the Rs 1.5 lakh long-term capital loss (LTCL) against the Rs 80,000 short-term gain. Under Section 70, a long-term capital loss can be set off only against long-term capital gains. A short-term loss can be set off against either. Your Rs 80,000 debt fund gain is also taxed at your slab rate, and it is probably a deemed short-term gain under Section 50AA if the units were bought after 1 April 2023. So you pay tax on the full Rs 80,000.\n\nCarry forward (Sections 74 and 80):\n- The Rs 1.5 lakh LTCL can be carried forward for 8 assessment years after the year of loss.\n- In those years it can be set off only against long-term gains. For listed equity, that means LTCG under Section 112A, which is taxed at 12.5% above Rs 1.25 lakh a year.\n- You must file the ITR on or before the due date (Section 139(1)), and the loss must be shown in Schedule CFL. If you file late, you lose the carry-forward.\n- Keep the carried-forward loss reported every year until it is used up.",
+ "sections": [
+  "70",
+  "74",
+  "80",
+  "139(1)",
+  "112A",
+  "50AA"
+ ],
+ "confidence": 0.9
+}

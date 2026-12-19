@@ -1,0 +1,9 @@
+{
+ "answer": "Budget 2025 ke baad FY 2025-26 (AY 2026-27) ke liye new regime (Sec 115BAC) ke slabs:\n\n- ₹0 – 4 lakh: Nil\n- ₹4 – 8 lakh: 5%\n- ₹8 – 12 lakh: 10%\n- ₹12 – 16 lakh: 15%\n- ₹16 – 20 lakh: 20%\n- ₹20 – 24 lakh: 25%\n- ₹24 lakh se upar: 30%\n\nRebate u/s 87A: taxable income ₹12 lakh tak ho to rebate max ₹60,000, yaani tax zero. Ye rebate special rate income (jaise capital gains u/s 111A/112A) par tax ke liye nahi milta. Salaried ke liye standard deduction ₹75,000 hai, isliye ₹12.75 lakh tak salary income par tax nahi banta. Health & education cess 4% alag se lagta hai. High income par surcharge lagta hai, new regime mein max 25%. Ye default regime hai, aur aap old regime chun sakte hain.",
+ "sections": [
+  "115BAC",
+  "87A",
+  "16(ia)"
+ ],
+ "confidence": 0.95
+}

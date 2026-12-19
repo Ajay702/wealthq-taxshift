@@ -1,0 +1,11 @@
+{
+ "answer": "**Current position (FY 2025-26 / AY 2026-27):**\n- **Specified mutual funds (s.50AA):** these are funds investing more than 65% in debt and money-market instruments. For units bought on or after 1 April 2023, gains are always treated as **short-term capital gains**. They are taxed at your **slab rate**, whatever the holding period. There is no indexation and no LTCG benefit.\n- **Other debt funds:** funds that don't meet the 65% debt test are taxed as non-specified. An example is an equity-oriented fund with at least 65% in equity. Gains on these are LTCG at 12.5% after 12 months, with a ₹1.25 lakh annual exemption. Short-term gains are taxed at 20%.\n- **Units bought before 1 April 2023:** these were taxed as specified funds only up to 31 March 2023. Before that, units held more than 36 months got LTCG at 20% with indexation.\n\n**What changed from April 2023:** the Finance Act 2023 introduced s.50AA. It removed the LTCG and indexation benefit for debt funds bought on or after 1 April 2023.\n\n**Later changes:** the July 2024 Budget changed the definition. From 23 July 2024, s.50AA applies only to funds with more than 65% in debt. It no longer covers funds with 35% or less in equity, which previously fell in the \"specified\" bracket. Other LTCG rates also changed, with a 12.5% rate and no indexation.\n\nPlease confirm the details against the latest Finance Act and your fund's asset allocation before you file.",
+ "sections": [
+  "50AA",
+  "2(42A)",
+  "112",
+  "111A",
+  "112A"
+ ],
+ "confidence": 0.6
+}

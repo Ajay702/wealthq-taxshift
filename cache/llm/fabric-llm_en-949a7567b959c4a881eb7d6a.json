@@ -1,0 +1,14 @@
+{
+ "answer": "At 72 your father is a senior citizen (60–79). His gross income is Rs 8 lakh (pension 5L + FD interest 3L).\n\n**New regime (default):** The standard deduction is Rs 75,000, so taxable income is Rs 7.25L. Tax before rebate is about Rs 16,250. The s.87A rebate (income up to Rs 12L) cuts this to nil. Senior-specific benefits such as the higher exemption limit and 80TTB don't apply here.\n\n**Old regime:** The basic exemption is Rs 3L. The standard deduction on pension is Rs 50,000. Section 80TTB allows up to Rs 50,000 on deposit interest. Taxable income is Rs 7L, and tax is about Rs 52,000 including cess. The 80D deduction (up to Rs 50,000) and 80C can reduce this, but the rebate isn't available.\n\n**Other benefits:**\n- TDS on FD interest applies only above Rs 1L a year (194A). He can submit Form 15H if tax is nil.\n- He is exempt from advance tax if he has no business income.\n\nOn these figures the new regime is better, unless his old-regime deductions are very large. Please verify against his actual figures.",
+ "sections": [
+  "Section 87A",
+  "Section 16(ia)",
+  "Section 80TTB",
+  "Section 80D",
+  "Section 194A",
+  "Section 197A / Form 15H",
+  "Section 207",
+  "Section 115BAC"
+ ],
+ "confidence": 0.88
+}

@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "197",
+ "act": "2025",
+ "amount_inr": 6500,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.85,
+ "explanation": "Held over 12 months, so LTCG is Rs 50,000. The Rs 1.25 lakh exemption is already used up by the earlier Rs 2 lakh LTCG. Tax is 12.5% × 50,000 = 6,250. Add 4% cess for 6,500. Total income is about Rs 26.5 lakh, so no surcharge. The Income-tax Act 2025 applies to FY 2026-27; I believe section 197 replaces old 112A."
+}

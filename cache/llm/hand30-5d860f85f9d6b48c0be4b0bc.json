@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 15600,
+ "rate": 0.1,
+ "ask_for": null,
+ "confidence": 0.93,
+ "explanation": "Sale on 15 Nov 2023 (FY 2023-24) falls under the 1961 Act. It's long-term, as it was held over 12 months. Gain is 250,000. Section 112A exempts 100,000. The remaining 150,000 is taxed at 10%, which is 15,000. Adding 4% cess (600) gives 15,600. Total income is below 50 lakh, so no surcharge applies."
+}

@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 0,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.8,
+ "explanation": "Maine maana ki aap resident individual hain aur STT pay hua tha. Holding 12 mahine se zyada thi, isliye yeh LTCG hai: ₹2,90,000. ₹1.25 lakh chhoot ke baad ₹1,65,000 bachta hai, jo 12.5% par taxable hai. Naye regime ki ₹4 lakh basic exemption isse cover kar leti hai, to tax nil hai. Non-resident hota to ₹21,450 lagta."
+}

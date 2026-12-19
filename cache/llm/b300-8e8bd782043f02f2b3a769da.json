@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "197",
+ "act": "2025",
+ "amount_inr": 18720,
+ "rate": 0.2,
+ "ask_for": null,
+ "confidence": 0.85,
+ "explanation": "Held 9 months (<12), so it's short-term equity-fund gain taxed at 20% (old section 111A; I believe section 197 under the 2025 Act, which governs FY2026-27). Rs 90,000 × 20% = 18,000. Total income stays below Rs 50 lakh, so no surcharge. Add 4% cess: Rs 18,720."
+}

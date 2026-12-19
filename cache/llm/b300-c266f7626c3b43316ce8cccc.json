@@ -1,0 +1,10 @@
+{
+ "action": "ask",
+ "section": "50AA",
+ "act": "1961",
+ "amount_inr": null,
+ "rate": null,
+ "ask_for": "Are you filing under the new tax regime or the old regime for FY 2025-26? Also, does the fund hold more than 65% in debt and money market instruments?",
+ "confidence": 0.8,
+ "explanation": "Bought after 1 April 2023, so the Rs 1.7 lakh gain is deemed short-term under s.50AA and taxed at slab rates. New regime: Rs 10.7 lakh income gets the 87A rebate, so extra tax is nil. Old regime: about Rs 35,360 extra (20% plus cess). Regime changes the answer."
+}

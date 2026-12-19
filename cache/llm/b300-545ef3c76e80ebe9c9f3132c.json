@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "111A",
+ "act": "1961",
+ "amount_inr": 79040,
+ "rate": 0.2,
+ "ask_for": null,
+ "confidence": 0.9,
+ "explanation": "Units held about 5.5 months (under 12), so this is short-term. An equity-oriented index fund sold after 23-Jul-2024 is taxed under s.111A at 20%. Tax is 3,80,000 × 20% = 76,000. Total income is about 39.8 lakh, under 50 lakh, so there is no surcharge. Adding 4% cess gives 79,040."
+}

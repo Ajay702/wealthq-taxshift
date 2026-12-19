@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "50AA",
+ "act": "1961",
+ "amount_inr": 18720,
+ "rate": 0.3,
+ "ask_for": null,
+ "confidence": 0.85,
+ "explanation": "Units bought around Aug 2023 (after 1 Apr 2023) in a debt fund, so section 50AA treats the gain as short-term, taxed at slab rates whatever the holding period. Your income is above ₹15 lakh, so the 30% slab applies, plus 4% cess (31.2%). Tax is 60,000 × 31.2% = ₹18,720. No surcharge applies. This assumes a specified debt fund."
+}

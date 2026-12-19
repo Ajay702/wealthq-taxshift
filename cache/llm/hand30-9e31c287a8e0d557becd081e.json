@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 26650,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.93,
+ "explanation": "Sale on 10 May 2025 falls under the 1961 Act. Grandfathered cost is Rs 90 per unit, so the gain is 3000×110 = Rs 3,30,000. After the Rs 1.25 lakh exemption, Rs 2,05,000 is taxed at 12.5%, giving Rs 25,625. Adding 4% cess makes Rs 26,650. No surcharge applies."
+}

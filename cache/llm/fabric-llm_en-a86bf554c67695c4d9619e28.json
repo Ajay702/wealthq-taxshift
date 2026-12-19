@@ -1,0 +1,12 @@
+{
+ "answer": "Yes. A switch between schemes, even within the same AMC, is treated as a redemption of the old scheme and a fresh purchase of the new one. That is a \"transfer\" under section 2(47), so capital gains tax applies on any gain. Only a switch between the Regular and Direct plans of the SAME scheme is also commonly treated as a transfer, so don't expect an exemption there either.\n\nRates (for transfers on or after 23 July 2024):\n- Equity-oriented funds: held over 12 months is LTCG at 12.5% on gains above Rs 1.25 lakh a year. Held 12 months or less is STCG at 20%.\n- Debt funds bought on or after 1 April 2023, and specified mutual funds: gains are taxed at slab rates, with no indexation or LTCG benefit.\n- Other non-equity funds: long-term (over 24 months) gains are taxed at 12.5%, and short-term at slab rates. The rules vary by fund type, so check yours.\n\nOther points:\n- Exit load may apply if you switch before the exit-load period ends.\n- Tax is on the gain only, computed on units redeemed (FIFO).\n- Surcharge and 4% cess apply on top.\n- Consider switching in tranches to use the Rs 1.25 lakh equity LTCG exemption each year.\n- Check your fund's category to confirm which rate applies.",
+ "sections": [
+  "2(47)",
+  "45",
+  "48",
+  "50AA",
+  "111A",
+  "112A"
+ ],
+ "confidence": 0.85
+}

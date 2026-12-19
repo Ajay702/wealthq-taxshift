@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "72",
+ "act": "2025",
+ "amount_inr": 118560,
+ "rate": 0.312,
+ "ask_for": null,
+ "confidence": 0.8,
+ "explanation": "Liquid fund (non-equity) bought after 1 Apr 2023 is deemed short-term, whatever the holding period (old s.50AA, which I believe is s.72 of the 2025 Act; I'm not certain of that number). Gain ₹3,80,000 is taxed at the 30% slab rate. Surcharge is nil because total income is below ₹50L. Tax is ₹1,14,000 plus 4% cess of ₹4,560, so ₹1,18,560."
+}

@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "111A",
+ "act": "1961",
+ "amount_inr": 51480,
+ "rate": 0.15,
+ "ask_for": null,
+ "confidence": 0.93,
+ "explanation": "Holding period is about 2 months, so this is a short-term gain (STCG) under section 111A of the 1961 Act. The rate was 15% for a sale in April 2023. Tax is 3,30,000 × 15% = 49,500. Total income is about 43.3 lakh, so there is no surcharge. Adding 4% cess gives Rs 51,480. I assumed STT was paid."
+}

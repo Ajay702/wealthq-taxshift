@@ -1,0 +1,1394 @@
+{
+ "asOf": "2026-03-01",
+ "n": 59,
+ "inScope": 15,
+ "byCategory": {
+  "income_tax": {
+   "n": 25,
+   "inScope": 4,
+   "llm_en": {
+    "k": 14,
+    "n": 19,
+    "rate": 0.7368421052631579,
+    "ci": [
+     0.5120803155892935,
+     0.8819376166045982
+    ]
+   }
+  },
+  "mutual_funds": {
+   "n": 20,
+   "inScope": 8,
+   "llm_en": {
+    "k": 17,
+    "n": 20,
+    "rate": 0.85,
+    "ci": [
+     0.6395767041130426,
+     0.9476322080405041
+    ]
+   }
+  },
+  "recent_changes": {
+   "n": 14,
+   "inScope": 3,
+   "llm_en": {
+    "k": 9,
+    "n": 14,
+    "rate": 0.6428571428571429,
+    "ci": [
+     0.3876400468214042,
+     0.8365550926279727
+    ]
+   }
+  }
+ },
+ "llmAll": {
+  "k": 40,
+  "n": 53,
+  "rate": 0.7547169811320755,
+  "ci": [
+   0.6243318493782992,
+   0.8506723728814543
+  ]
+ },
+ "inScopeAcc": {
+  "llm_en": {
+   "k": 12,
+   "n": 15,
+   "rate": 0.8,
+   "ci": [
+    0.5481406466534955,
+    0.9295257935638959
+   ]
+  },
+  "ts_en": {
+   "k": 7,
+   "n": 15,
+   "rate": 0.4666666666666667,
+   "ci": [
+    0.24809225259746442,
+    0.6988336984894921
+   ]
+  },
+  "llm_hi": {
+   "k": 14,
+   "n": 15,
+   "rate": 0.9333333333333333,
+   "ci": [
+    0.7018292244757601,
+    0.9881334113938051
+   ]
+  },
+  "ts_hi": {
+   "k": 7,
+   "n": 15,
+   "rate": 0.4666666666666667,
+   "ci": [
+    0.24809225259746442,
+    0.6988336984894921
+   ]
+  }
+ },
+ "pairedEn": [
+  -0.6,
+  -0.06666666666666667
+ ],
+ "pairedHi": [
+  -0.7333333333333333,
+  -0.2
+ ],
+ "uncited": {
+  "ts_en": {
+   "bad": 12,
+   "n": 15
+  },
+  "llm_en": {
+   "bad": 14,
+   "n": 15
+  }
+ },
+ "relabelCount": 16,
+ "items": [
+  {
+   "id": "tax_001",
+   "category": "income_tax",
+   "question": "I just joined my first job earning Rs 8 lakh per year. My HR is asking me to declare tax-saving investments for FY 2025-26. I'm thinking of starting a Rs 12,500 monthly PPF contribution and paying Rs 15,000 annual life insurance premium. My employer also deducts Rs 28,800 per year towards EPF (my share). Will all of this fit within my 80C limit? How much more room do I have to invest in ELSS or other 80C instruments?",
+   "reference": "Your total 80C investments: PPF = Rs 12,500 x 12 = Rs 1,50,000; Life insurance premium = Rs 15,000; Employee EPF contribution = Rs 28,800. Total = Rs 1,93,800. However, the maximum Section 80C deduction is Rs 1,50,000 per financial year. Since your PPF alone exhausts the full Rs 1.5 lakh limit, your life insurance premium (Rs 15,000) and EPF contribution (Rs 28,800) will NOT give you any additiona",
+   "inScope": true,
+   "route": "answer/looked_up",
+   "rules": [
+    "R-OLD-SLABS",
+    "R-80C"
+   ],
+   "relabel": [
+    "80C -> 123"
+   ],
+   "grades": {
+    "llm_en": {
+     "correct": false,
+     "why": "Totals and nil room are right, but it invents a date of 1 March 2026 and says 12 PPF deposits are impossible. It also tells the user to skip 80C, which isn't in the reference.",
+     "answer": "No. Your 80C items total Rs 1,93,800: PPF Rs 1,50,000 (12,500 x 12), life insurance Rs 15,000 and EPF Rs 28,800. That is Rs 43,800 over the Rs 1.5 lakh cap, and PPF alone uses the whole limit. You have no room left for ELSS, and the excess gets no deduction. 80C applies only under the old regime. Under the new regime for FY 2025-26, taxable income is Rs 8,00,000 - Rs 75,000 standard deduction = Rs 7,25,000, and the 87A rebate makes tax nil. Under the old regime, with the full Rs 1.5 lakh deduction, tax is about Rs 33,800 including cess. The new regime is better for you, so you needn't declare 80C investments. Today is 1 March 2026, so only March is left in FY 2025-26. You can't make 12 monthly PPF deposits this year. Invest in PPF for its returns, not for tax."
+    },
+    "ts_en": {
+     "correct": false,
+     "why": "Opens with a wrong \"Yes, it all fits\", then contradicts itself. The later figures (Rs 1,93,800 total, Rs 8,850/month, nil room) match the reference.",
+     "answer": "Yes, it all fits within the 80C cap of Rs 1,50,000 [R-80C].\n\n- PPF: Rs 12,500 x 12 = Rs 1,50,000\n- Life insurance premium: Rs 15,000\n- EPF (your share): Rs 28,800\n- Total: Rs 1,93,800\n\nThat is over the cap, so it does not all fit. The excess is Rs 43,800. Only Rs 1,50,000 can be claimed under 80C [R-80C].\n\nEPF and the premium already use Rs 43,800. That leaves Rs 1,06,200 of room, and a Rs 1,50,000 PPF contribution would exceed it by Rs 43,800. To stay within the cap, you could cut PPF to about Rs 1,06,200 for the year (about Rs 8,850 a month). That would leave no room for ELSS.\n\nIf you keep the full PPF, the room left for ELSS or other 80C instruments is nil.\n\n80C applies to the old regime only [R-80C]. The old-regime slabs are in [R-OLD-SLABS]. The records don't include the new-regime slabs, the rebate, the standard deduction or PPF limits. So I can't say whether the old regime suits you better, and I can't confirm the PPF annual limit."
+    },
+    "llm_hi": {
+     "correct": true,
+     "why": "Rs 1,93,800 total, Rs 43,800 excess and nil room all match. The new-regime and old-regime tax figures check out. The remaining-months remark is a minor aside.",
+     "answer": "Total 80C-type outgo = PPF Rs 1,50,000 + LIC Rs 15,000 + EPF Rs 28,800 = Rs 1,93,800, jo Rs 1.5 lakh limit se Rs 43,800 zyada hai. PPF akela hi limit bhar deta hai, isliye ELSS ya kisi aur 80C instrument mein extra invest karne ka tax fayda nahi hai. Asli baat: FY 2025-26 mein new regime default hai aur usme 80C nahi milta. Rs 8 lakh income par new regime mein Rs 75,000 standard deduction ke baad taxable Rs 7.25 lakh hai, jo 87A rebate (Rs 12 lakh tak) ke andar hai, to tax Rs 0 hai. Old regime mein 80C ke baad bhi lagbhag Rs 33,800 tax banta hai. Isliye new regime chuniye; PPF/insurance sirf zaroorat ke hisaab se rakhiye. PPF ka Rs 12,500 monthly sirf FY ke bache mahino mein count hoga."
+    },
+    "ts_hi": {
+     "correct": false,
+     "why": "Suggests cutting PPF to Rs 6,200/month (Rs 74,400/yr). The correct figure is Rs 8,850/month (Rs 1,06,200). It also suggests ELSS, though no room is left.",
+     "answer": "Hisaab: PPF 12,500 x 12 = Rs 1,50,000; life insurance Rs 15,000; EPF (aapka share) Rs 28,800. Total = Rs 1,93,800. Yeh 80C ki Rs 1,50,000 cap se upar hai [R-80C], to sirf Rs 1,50,000 hi deduct hoga, aur woh bhi sirf old regime mein [R-80C]. Sirf PPF se hi cap poori ho jaati hai, aur EPF + insurance (Rs 43,800) ka koi extra fayda nahi milega. Isliye ELSS ya kisi aur 80C instrument mein aur invest karne ki gunjaish 0 hai; Rs 43,800 excess hai. Behtar hoga PPF ghata kar ~Rs 6,200/month (Rs 74,400/year) karein, ya ELSS mein baant dein, taaki total Rs 1,50,000 rahe. Old regime slabs: Rs 2,50,000 tak 0%, 2.5-5 lakh 5%, 5-10 lakh 20%, uske upar 30% [R-OLD-SLABS]. New regime ke slabs, rebate aur standard deduction ke records mere paas nahi hain, isliye old vs new ki tulna (8 lakh income par) main nahi kar sakta. Wahan 80C milta hi nahi [R-80C]. Regime chunne se pehle woh check karein."
+    }
+   }
+  },
+  {
+   "id": "tax_002",
+   "category": "income_tax",
+   "question": "I earn Rs 12 lakh per year. Should I choose the old tax regime or the new tax regime for FY 2025-26? What would be my tax liability under each?",
+   "reference": "Under the new regime (default, as revised by Budget 2025): Rs 0-4 lakh is nil, Rs 4-8 lakh at 5%, Rs 8-12 lakh at 10%, Rs 12-16 lakh at 15%, Rs 16-20 lakh at 20%, Rs 20-24 lakh at 25%, above Rs 24 lakh at 30%. With the tax rebate increased to Rs 60,000, income up to Rs 12 lakh is effectively tax-free. For salaried individuals, standard deduction of Rs 75,000 means income up to Rs 12.75 lakh is tax",
+   "inScope": false,
+   "route": "abstain/not_understood",
+   "rules": [],
+   "relabel": [],
+   "grades": {
+    "llm_en": {
+     "correct": true,
+     "why": "New regime tax nil after 87A rebate; old regime figures (Rs 1,63,800 and ~Rs 1.17L) compute correctly. Matches reference conclusion.",
+     "answer": "Choose the new regime. Assuming Rs 12 lakh gross salary and no other income: New regime taxable income = 12,00,000 - 75,000 standard deduction = Rs 11,25,000. Slab tax is Rs 52,500, fully covered by the Sec 87A rebate (up to Rs 60,000 for taxable income up to Rs 12 lakh), so tax payable is Rs 0. Old regime: with only Rs 50,000 standard deduction, taxable income is Rs 11.5 lakh, tax Rs 1,57,500 + 4% cess = Rs 1,63,800. With Rs 1.5 lakh under 80C, taxable income is Rs 10 lakh, tax Rs 1,12,500 + cess = about Rs 1,17,000. To reach nil under old regime you would need roughly Rs 6.5-7 lakh of deductions beyond standard deduction, which is unrealistic for most people. Caveat: if income exceeds Rs 12 lakh, marginal relief applies; the new regime disallows most deductions except employer NPS (80CCD(2))."
+    }
+   }
+  },
+  {
+   "id": "tax_003",
+   "category": "income_tax",
+   "question": "I sold equity shares after holding for 14 months and made a profit of Rs 2 lakh. What is my tax liability on this capital gain for FY 2025-26?",
+   "reference": "Since shares were held for more than 12 months, this is Long Term Capital Gain (LTCG). Under Section 112A (as amended by Budget 2024), LTCG on listed equity above Rs 1.25 lakh is taxed at 12.5%. Tax = 12.5% of (Rs 2,00,000 - Rs 1,25,000) = 12.5% of Rs 75,000 = Rs 9,375 plus 4% cess = Rs 9,750.",
+   "inScope": true,
+   "route": "ask/missing_fact",
+   "rules": [
+    "R-112A-12.5",
+    "R-112A-EX-1.25L",
+    "R-111A-20",
+    "R-112A-GF"
+   ],
+   "relabel": [
+    "112A -> 198"
+   ],
+   "grades": {
+    "llm_en": {
+     "correct": false,
+     "why": "Uses 12% rate instead of 12.5%; tax Rs 9,360 instead of Rs 9,750.",
+     "answer": "Holding 14 months (>12 months) makes this a long-term capital gain (LTCG) on listed equity shares, assuming STT was paid. For FY 2025-26, LTCG under section 112A is taxed at 12%, on gains above the Rs 1.25 lakh annual exemption.\n\nTaxable gain = Rs 2,00,000 − Rs 1,25,000 = Rs 75,000.\nTax at 12% = Rs 9,000.\nAdd 4% health and education cess (Rs 360). Total is about Rs 9,360.\n\nNotes:\n- The Rs 1.25 lakh exemption is for all your 112A gains in the year combined. If you have other LTCG, it is used up first.\n- Surcharge may apply if your total income is very high.\n- If your basic exemption limit isn't fully used by other income, a resident individual can adjust the shortfall against the LTCG.\n- Gains can be reduced by brokerage and by any set-off of capital losses.\n- Shares bought before 31 Jan 2018 use grandfathered cost."
+    },
+    "ts_en": {
+     "correct": false,
+     "why": "Tax before cess Rs 9,375 is right, but it omits cess and final Rs 9,750 total.",
+     "answer": "Holding 14 months exceeds the 12-month threshold [R-112A-12.5], so this is a long-term capital gain under section 112A. The records give the following:\n\n- Gain: Rs 2,00,000\n- Exemption: Rs 1,25,000 a year, pooled across all your listed shares and equity funds [R-112A-EX-1.25L]\n- Taxable LTCG: 2,00,000 − 1,25,000 = Rs 75,000\n- Tax at 12.5% [R-112A-12.5]: Rs 9,375\n\nThe short-term rate of 20% [R-111A-20] doesn't apply, because you held the shares for more than 12 months.\n\nThis assumes the Rs 2 lakh is your only LTCG this year and that the shares were bought on or after 1 Feb 2018. If you bought them before that, grandfathering could lower the gain [R-112A-GF]. If you have other LTCG this year, the exemption is shared, so the tax could be higher.\n\nThe records don't cover surcharge, cess, or set-off of losses and basic exemption limits. Those would change the final figure, and I haven't estimated them."
+    },
+    "llm_hi": {
+     "correct": true,
+     "why": "12.5% on Rs 75,000 = Rs 9,375, plus cess Rs 375 gives about Rs 9,750; matches reference.",
+     "answer": "Assuming these are listed equity shares (or equity MF) sold on a recognised exchange with STT paid, 14 months holding makes this a long-term capital gain (LTCG, held >12 months). For FY 2025-26 (sold on or after 23 July 2024), LTCG is taxed at 12.5% under Section 112A, on gains above the Rs 1.25 lakh annual exemption.\n\nCalculation:\n- LTCG: Rs 2,00,000\n- Less exemption: Rs 1,25,000 (assuming no other LTCG this year)\n- Taxable LTCG: Rs 75,000\n- Tax @12.5%: Rs 9,375\n- Plus 4% cess: Rs 375\n- Total: about Rs 9,750\n\nNotes: If you have other LTCG in FY 2025-26, the Rs 1.25 lakh exemption is shared. Capital losses can be set off. If your total income is low, the unused basic exemption limit can be adjusted for resident individuals. Surcharge may apply at high incomes. If the shares were unlisted or STT was not paid, the rules differ. If you bought before 31 Jan 2018, grandfathering applies to the cost."
+    },
+    "ts_hi": {
+     "correct": false,
+     "why": "Gives total about Rs 9,375, excluding the 4% cess; reference final is Rs 9,750.",
+     "answer": "Maan rahe hain ki ye listed equity shares hain (STT paid) aur sale 23 Jul 2024 ke baad hui. 14 mahine hold kiye, isliye 12 mahine se zyada hone se ye long-term hai [R-112A-12.5].\n\n- Profit: Rs 2,00,000\n- Exemption: Rs 1,25,000 per year, sab listed shares/equity funds par combined (PAN level) [R-112A-EX-1.25L]\n- Taxable LTCG: 2,00,000 − 1,25,000 = Rs 75,000\n- Tax @ 12.5%: Rs 9,375 [R-112A-12.5]\n\nTotal ≈ Rs 9,375 (health & education cess aur surcharge alag se lag sakte hain; records mein inka rate nahi hai, isliye main nahi bata raha).\n\nDhyan dein: agar is saal aur LTCG hua ho, to Rs 1.25 lakh exemption share hoti hai. Agar shares 1 Feb 2018 se pehle kharide the, to grandfathering se cost badh sakti hai aur tax kam ho sakta hai [R-112A-GF]. Profit 2 lakh actual cost par hai ya grandfathered cost par, ye aap confirm karein."
+    }
+   }
+  },
+  {
+   "id": "tax_004",
+   "category": "income_tax",
+   "question": "I sold mutual fund units (equity-oriented) after holding for 8 months and made a profit of Rs 50,000. What is the tax treatment for FY 2025-26?",
+   "reference": "Since equity-oriented mutual fund units were held for less than 12 months, this is Short Term Capital Gain (STCG) under Section 111A. STCG tax rate is 20% (revised from 15% in Budget 2024). Tax = 20% of Rs 50,000 = Rs 10,000 plus 4% cess = Rs 10,400.",
+   "inScope": true,
+   "route": "ask/missing_fact",
+   "rules": [
+    "R-112A-12.5",
+    "R-112A-EX-1.25L",
+    "R-111A-20",
+    "R-112A-GF"
+   ],
+   "relabel": [
+    "111A -> 196"
+   ],
+   "grades": {
+    "llm_en": {
+     "correct": true,
+     "why": "STCG under 111A at 20%, Rs 10,000 plus cess Rs 400 = Rs 10,400; extra details are accurate and consistent.",
+     "answer": "Units of an equity-oriented mutual fund held for 8 months (12 months or less) give short-term capital gains (STCG). For FY 2025-26 (AY 2026-27), STCG on units sold on or after 23 July 2024 is taxed under section 111A at a flat 20%. The rate was 15% before that date.\n\nYour Rs 50,000 gain is taxed as follows:\n- Tax at 20%: Rs 10,000.\n- Health and education cess at 4% on the tax: Rs 400.\n- Total: about Rs 10,400. Surcharge may apply only if your total income is high.\n\nThe Rs 1.25 lakh exemption does not apply. It covers only long-term gains under section 112A.\n\nIf your other taxable income is below the basic exemption limit, you can adjust the shortfall against this gain. Under the old regime the limit is Rs 2.5 lakh. Under the new regime it is Rs 4 lakh. The gain is then taxed only on the amount above that. Resident individuals can use this adjustment. You can also set off short-term or long-term capital losses against the gain.\n\nReport the gain in ITR Schedule CG. If you sold before 15 March 2026, advance tax on the gain is due by that date."
+    },
+    "ts_en": {
+     "correct": false,
+     "why": "Gets STCG and 20% but omits cess rate and the final Rs 10,400 total.",
+     "answer": "Holding period: 8 months is under the 12-month threshold in [R-112A-12.5] (holdingMonths 12), so this is a short-term capital gain, not long-term. Section 112A and its Rs 1,25,000 exemption [R-112A-EX-1.25L] therefore don't apply to this gain.\n\nTax: STCG on equity-oriented units is taxed under section 111A at 20% [R-111A-20] (transfers on or after 23 Jul 2024).\n20% × Rs 50,000 = Rs 10,000, plus applicable surcharge and cess.\n\nThe records don't cover these points, so I can't state them: the 4% cess rate, surcharge, set-off of losses, adjusting unused basic exemption limit against STCG, and STT conditions. Please check these separately. The records also don't confirm whether the fund counts as equity-oriented, so I've taken that from your description."
+    },
+    "llm_hi": {
+     "correct": true,
+     "why": "Correctly STCG, 20% under 111A, Rs 10,000 plus 4% cess Rs 400, about Rs 10,400.",
+     "answer": "8 mahine mein becha, yaani 12 mahine se kam hold kiya, isliye yeh Short-Term Capital Gain (STCG) hai.\n\n- Rate: 20% (Section 111A). Yeh rate 23 July 2024 ke baad hue transfer par lagta hai. Pehle 15% tha.\n- Tax: ₹50,000 × 20% = ₹10,000.\n- Cess: 4% health and education cess, yaani ₹400.\n- Total tax: lagbhag ₹10,400.\n\nDhyan dene wali baatein:\n- STCG par Section 112A ki ₹1.25 lakh ki LTCG exemption lagu nahi hoti.\n- Agar aapki baaki income basic exemption limit se kam hai, toh us limit ka unused hissa STCG se adjust ho sakta hai. Yeh resident individual ke liye hai. New regime mein basic limit ₹4 lakh hai. Old regime mein yeh ₹2.5 lakh hai.\n- Aap isi saal ke capital losses, ya pichhle 8 saal ke carried-forward losses, is gain se set off kar sakte hain.\n- Equity fund par STT pay hona chahiye. Debt-oriented ya non-equity fund par yeh rule alag hota hai.\n- ITR mein ise Schedule CG mein dikhayein. Agar advance tax banta hai, toh woh bhi dekhein."
+    },
+    "ts_hi": {
+     "correct": false,
+     "why": "Gives Rs 10,000 but declines to state 4% cess and the Rs 10,400 total.",
+     "answer": "8 mahine mein bechne par holding 12 mahine se kam hai [R-112A-12.5, holdingMonths 12], isliye yeh short-term capital gain hai. Listed equity-oriented fund units par STCG 20% lagta hai (transfer 23 Jul 2024 ya baad) [R-111A-20]. Tax = Rs 50,000 × 20% = Rs 10,000 (plus surcharge/cess, jiske rates records mein nahi hain, isliye main unhe nahi bata raha). Rs 1,25,000 ki exemption sirf LTCG (section 112A) par hai, STCG par nahi [R-112A-EX-1.25L]. Grandfathering bhi sirf LTCG ke liye hai, yahan lagu nahi [R-112A-GF]. Cess/surcharge, basic exemption limit se adjust karna, aur STCL set-off ke rules records mein nahi hain, isliye unke baare mein nahi bata sakta. Maine maana hai ki fund equity-oriented hai aur STT pada hai."
+    }
+   }
+  },
+  {
+   "id": "tax_005",
+   "category": "income_tax",
+   "question": "I live in Mumbai, pay rent of Rs 25,000 per month, my basic salary is Rs 40,000 per month, and I receive HRA of Rs 20,000 per month. How much HRA exemption can I claim under the old regime?",
+   "reference": "HRA exemption is the minimum of: (1) Actual HRA received = Rs 20,000/month = Rs 2,40,000/year; (2) 50% of basic salary (for metro cities) = Rs 20,000/month = Rs 2,40,000/year; (3) Rent paid minus 10% of basic salary = Rs 25,000 - Rs 4,000 = Rs 21,000/month = Rs 2,52,000/year. Minimum of the three = Rs 2,40,000 per year. HRA exemption = Rs 2,40,000.",
+   "inScope": false,
+   "route": "abstain/out_of_scope",
+   "rules": [],
+   "relabel": [],
+   "grades": {
+    "llm_en": {
+     "correct": true,
+     "why": "Correctly takes the least of the three as Rs 20,000/month, so exemption is Rs 2,40,000 a year.",
+     "answer": "You can claim the full HRA of Rs 20,000 a month, which is Rs 2,40,000 a year, under the old regime. Mumbai is a metro, so the basic-salary percentage is 50%. The exemption is the least of: (1) actual HRA received, Rs 20,000; (2) 50% of basic, Rs 20,000; (3) rent paid minus 10% of basic, 25,000 − 4,000 = Rs 21,000. The least is Rs 20,000 a month, so your HRA is fully exempt. I assumed Rs 40,000 is your basic and that you get no DA that counts as salary. Annual rent is Rs 3,00,000, which is above Rs 1,00,000, so you must give your landlord's PAN to your employer. Keep rent receipts and the rental agreement. The new regime does not allow this exemption."
+    }
+   }
+  },
+  {
+   "id": "tax_006",
+   "category": "income_tax",
+   "question": "I am 35 years old. I pay Rs 30,000 for my health insurance premium and Rs 50,000 for my parents' health insurance (both parents are senior citizens above 60). What is my total deduction under Section 80D?",
+   "reference": "For self (below 60): Maximum deduction is Rs 25,000. Since you paid Rs 30,000, you can claim Rs 25,000. For parents (senior citizens above 60): Maximum deduction is Rs 50,000. Since you paid Rs 50,000, you can claim Rs 50,000. Total Section 80D deduction = Rs 25,000 + Rs 50,000 = Rs 75,000.",
+   "inScope": false,
+   "route": "abstain/out_of_scope",
+   "rules": [],
+   "relabel": [],
+   "grades": {
+    "llm_en": {
+     "correct": true,
+     "why": "Rs 25,000 self plus Rs 50,000 parents gives Rs 75,000, matching the reference.",
+     "answer": "Total Section 80D deduction: Rs 75,000 (old tax regime only).\n\n- Self (under 60): premium paid is Rs 30,000, but the limit is Rs 25,000. So you can claim Rs 25,000.\n- Parents (both senior citizens): premium paid is Rs 50,000, which equals the limit of Rs 50,000. So you can claim Rs 50,000.\n\nTotal = 25,000 + 50,000 = Rs 75,000.\n\nNotes:\n- The extra Rs 5,000 of your own premium is not deductible.\n- Payment must be made by a non-cash mode. Preventive health check-up costs (up to Rs 5,000) fall within these limits, and cash is allowed for them.\n- Section 80D isn't available under the new tax regime (Section 115BAC), which is the default. This deduction applies only if you opt for the old regime."
+    }
+   }
+  },
+  {
+   "id": "tax_007",
+   "category": "income_tax",
+   "question": "My employer deducts TDS but I also have income from freelancing of Rs 3 lakh. Do I need to file ITR? Can I face penalty if I don't?",
+   "reference": "Yes, you must file ITR if your total income exceeds the basic exemption limit (Rs 3 lakh under new regime, Rs 2.5 lakh under old regime). Since you have salary income plus Rs 3 lakh freelancing income, your total income very likely exceeds the limit. Freelancing income is taxable under 'Profits and Gains from Business or Profession'. Late filing penalty under Section 234F is Rs 5,000 if filed afte",
+   "inScope": false,
+   "route": "abstain/out_of_scope",
+   "rules": [],
+   "relabel": [],
+   "grades": {
+    "llm_en": {
+     "correct": true,
+     "why": "Says filing is required and gives the Rs 4 lakh new-regime limit, which is right for FY 2025-26. 234F fee Rs 5,000 or Rs 1,000 matches.",
+     "answer": "Almost certainly yes. Filing is mandatory if your total income before deductions (80C etc.) exceeds the basic exemption limit: Rs 2.5 lakh (old regime) or Rs 4 lakh (new regime, FY 2025-26). Your salary plus Rs 3 lakh freelance income will almost surely cross that. Other triggers also apply: TDS/TCS of Rs 25,000 or more, or business receipts above Rs 60 lakh.\n\nFreelance income isn't covered by employer TDS, so you owe tax on it, usually as business or professional income under Sec 44ADA (presumptive: 50% of receipts taxed, if receipts are up to Rs 75 lakh). Pay any balance as self-assessment tax (Sec 140A) and advance tax if the liability is Rs 10,000 or more (Sec 208).\n\nPenalties:\n- Late filing fee (Sec 234F): Rs 5,000, or Rs 1,000 if total income is up to Rs 5 lakh.\n- Interest on unpaid tax: 1% per month (Sec 234A), plus 234B and 234C.\n- Loss of carry-forward of certain losses.\n- Prosecution under Sec 276CC is possible for wilful default, but it is rare.\n\nDeadline for FY 2025-26 (AY 2026-27): 31 July 2026 for non-audit cases. Filing is still open for the AY 2025-26 belated return until 31 December 2025, so check the date for the year you mean. Please verify the dates on the income tax portal."
+    }
+   }
+  },
+  {
+   "id": "tax_008",
+   "category": "income_tax",
+   "question": "I am an NRI working in the US. I have a savings account in India earning Rs 2 lakh interest per year. Is this taxable in India? What rate?",
+   "reference": "Yes, interest income earned in India is taxable in India for NRIs. Interest from savings account in India is taxed at the applicable slab rates for NRIs. NRIs can benefit from the India-US Double Taxation Avoidance Agreement (DTAA) to claim credit for taxes paid in India against their US tax liability. TDS at 30% is deducted on NRI savings account interest by the bank. NRIs can claim Section 80TTA",
+   "inScope": false,
+   "route": "abstain/out_of_scope",
+   "rules": [],
+   "relabel": [],
+   "grades": {
+    "llm_en": {
+     "correct": false,
+     "why": "Says 80TTA is unavailable to NRIs, contradicting the reference, which allows the Rs 10,000 deduction. 30% TDS and taxability are correct.",
+     "answer": "Yes. For an NRI, interest from an NRO savings account in India is taxable in India (s.5, India-sourced income). Interest on an NRE savings account is exempt (s.10(4)(ii)) while you're a non-resident, so this applies only if the account is NRO or a resident-type account.\n\nRate: \n- Banks deduct TDS at 30% plus surcharge and cess on NRO interest (s.195), about 31.2% at minimum, more at higher income.\n- Under the old regime, the tax is at slab rates. For a non-resident, the Rs 2 lakh interest has no special concessional rate. The s.80TTA deduction (Rs 10,000) is for residents and is not available to NRIs. Basic exemption is Rs 2.5 lakh (old regime) or Rs 4 lakh (new regime, FY 2025-26), so if this is your only Indian income, actual tax could be nil or small. You can claim a refund by filing an ITR.\n- If the US-India DTAA applies, the tax on interest is capped at 15% (bank interest). You need a Tax Residency Certificate, Form 10F and a self-declaration to get TDS cut to 15%. You can claim a US foreign tax credit for the Indian tax.\n\nTips: Convert to NRE if funds are foreign-sourced. File an Indian ITR to reclaim excess TDS. Check the current-year rules and consult a CA, since I'm working from memory and haven't verified the latest figures."
+    }
+   }
+  },
+  {
+   "id": "tax_009",
+   "category": "income_tax",
+   "question": "My CTC is Rs 15 lakh. My CA says I should switch to the new regime since I don't have many deductions. But I contribute Rs 50,000 to NPS myself and my employer puts 14% of my basic salary (Rs 6 lakh basic) into NPS under 80CCD(2). I also pay Rs 20,000 health insurance premium. Will I lose the NPS benefit if I switch to the new regime? What deductions can I still claim under the new regime for FY 2025-26?",
+   "reference": "Under the new tax regime (Section 115BAC, as revised by Budget 2025), here is what happens to your specific deductions: (1) Your own NPS contribution of Rs 50,000 under Section 80CCD(1B): NOT available under new regime - you lose this. (2) Employer's NPS contribution under 80CCD(2) of 14% of Rs 6 lakh = Rs 84,000: This IS available under new regime - you keep this benefit. (3) Health insurance pre",
+   "inScope": false,
+   "route": "abstain/not_understood",
+   "rules": [],
+   "relabel": [
+    "115BAC -> 202"
+   ],
+   "grades": {
+    "llm_en": {
+     "correct": true,
+     "why": "Employer NPS Rs 84,000 kept; 80CCD(1B) and 80D lost; standard deduction Rs 75,000. Tax estimates check out.",
+     "answer": "Employer NPS under 80CCD(2) stays deductible in the new regime, up to 14% of basic. That is Rs 84,000 for you. Your own Rs 50,000 (80CCD(1B)) and the Rs 20,000 health premium (80D) are lost. Other deductions still allowed: standard deduction of Rs 75,000 and the family pension deduction. 80C, HRA and home-loan interest on a self-occupied home are not available. Rough tax, assuming the Rs 84,000 is inside the Rs 15L CTC and you have no 80C, HRA or other deductions: new regime taxable income is about Rs 13.41L, so tax is about Rs 84,000 with cess. Old regime taxable income is about Rs 12.96L, so tax is about Rs 2.09L. Even with a full Rs 1.5L under 80C, the old regime is about Rs 1.63L. Switching looks right unless you have large HRA or home-loan interest. These are estimates, so confirm with your actual salary structure."
+    }
+   }
+  },
+  {
+   "id": "tax_010",
+   "category": "income_tax",
+   "question": "I made Rs 5 lakh profit trading cryptocurrency in India. How is this taxed in FY 2025-26?",
+   "reference": "Under Section 115BBH (introduced in Budget 2022), all income from transfer of Virtual Digital Assets (VDAs including cryptocurrency) is taxed at a flat rate of 30% plus 4% cess, regardless of your income slab. No deductions or exemptions are allowed except the cost of acquisition. You cannot set off losses from crypto against any other income. Additionally, 1% TDS under Section 194S applies on tra",
+   "inScope": false,
+   "route": "abstain/out_of_scope",
+   "rules": [],
+   "relabel": [],
+   "grades": {
+    "llm_en": {
+     "correct": true,
+     "why": "Section 115BBH, 30% plus 4% cess, Rs 1,56,000, cost-only deduction, no loss set-off and 194S TDS all agree with the reference.",
+     "answer": "Profit from crypto (a Virtual Digital Asset, VDA) is taxed under Section 115BBH at a flat 30% on gains, plus 4% cess. On Rs 5,00,000 profit: tax Rs 1,50,000 + cess Rs 6,000 = about Rs 1,56,000. Surcharge may apply at higher total incomes.\nKey rules:\n- Only the cost of acquisition can be deducted. Fees, internet, electricity and other expenses are not allowed.\n- No set-off of losses from one VDA against another VDA gain, or against any other income. Losses can't be carried forward.\n- The 30% rate applies whether the holding is short or long term. The basic exemption limit and slabs don't reduce it. A resident's unused exemption can't be set off against it.\n- Section 194S: 1% TDS on transfers above the threshold. Check Form 26AS/AIS and claim the TDS credit.\n- Report in ITR under Schedule VDA. You can't use ITR-1 or ITR-4. Use ITR-2 or ITR-3 (ITR-3 if you treat it as business income).\n- Pay advance tax. Interest under 234B/234C may apply.\n- Gifts of VDAs are taxable for the recipient.\nNote: this is general information. Confirm with a CA, especially for the Rs 5 lakh figure (net of cost?) and for any rule changes. Also, the date I was given is inconsistent (1 Mar 2026 vs Dec 2026). If you haven't filed yet, check the due date for FY 2025-26 (AY 2026-27)."
+    }
+   }
+  },
+  {
+   "id": "tax_011",
+   "category": "income_tax",
+   "question": "My friend gifted me Rs 75,000 in cash on my birthday. Is this taxable under Indian income tax law for FY 2025-26?",
+   "reference": "Yes, this is taxable. Under Section 56(2)(x), any sum of money received without consideration from a non-relative exceeding Rs 50,000 in aggregate during a financial year is fully taxable as 'Income from Other Sources'. Since your friend is not a 'relative' as defined under the Act, the entire Rs 75,000 (not just the amount exceeding Rs 50,000) becomes taxable. If the gift were from a relative (sp",
+   "inScope": false,
+   "route": "abstain/not_understood",
+   "rules": [],
+   "relabel": [],
+   "grades": {
+    "llm_en": {
+     "correct": false,
+     "why": "It opens with 'Generally no', which contradicts the reference's 'Yes, taxable'. The body does say the full Rs 75,000 is taxable, so the answer is self-contradictory.",
+     "answer": "Generally no. Under Section 56(2)(x), money received without consideration is taxable only if the total from non-relatives in a financial year exceeds Rs 50,000. Here the gift is Rs 75,000 from a friend, who isn't a \"relative\" under the Act. That's above the limit, so the full Rs 75,000 (not just the Rs 25,000 excess) is taxable as \"Income from other sources\" at your slab rate.\n\nExemptions: gifts received on marriage, by inheritance or will, or from a relative are exempt. A birthday gift from a friend doesn't qualify for any of these. The exemption for gifts from relatives would apply only if the giver were a relative, such as a spouse, sibling or parent.\n\nAlso, add any other gifts from non-relatives in FY 2025-26. The Rs 50,000 limit applies to the aggregate.\n\nCash: the gift is legal, but a donor giving Rs 2 lakh or more in cash would face issues under Section 269ST. Rs 75,000 is fine.\n\nReport it under \"Income from Other Sources\" in your ITR. Keep proof of the gift.\n\nNote: your system date is inconsistent (1 March 2026 vs 19 Dec 2026), but FY 2025-26 rules are the same either way."
+    }
+   }
+  },
+  {
+   "id": "tax_012",
+   "category": "income_tax",
+   "question": "I earn Rs 8 lakh from agriculture and Rs 6 lakh from salary. Is my agricultural income fully exempt? How is my total income taxed for FY 2025-26?",
+   "reference": "Agricultural income is exempt under Section 10(1), but it is used for rate purposes (partial integration method) under the old regime if agricultural income exceeds Rs 5,000 AND total non-agricultural income exceeds the basic exemption limit. Under the old regime: (1) Tax is computed on aggregate income (Rs 8L + Rs 6L = Rs 14L); (2) Tax is computed on agricultural income plus basic exemption (Rs 8",
+   "inScope": false,
+   "route": "abstain/not_understood",
+   "rules": [],
+   "relabel": [
+    "115BAC -> 202"
+   ],
+   "grades": {
+    "llm_en": {
+     "correct": false,
+     "why": "It applies agricultural income integration under the new regime, but the reference says agri income is not clubbed there. The old regime figures are fine.",
+     "answer": "Agricultural income is exempt under s.10(1), but it is added back to fix the tax rate on salary (partial integration), since agri income is over Rs 5,000 and salary is over the basic exemption limit. New regime: taxable salary Rs 5.25L after the Rs 75,000 standard deduction. Tax on Rs 13.25L is Rs 78,750. Tax on Rs 12L (agri Rs 8L + Rs 4L limit) is Rs 60,000. The difference is Rs 18,750, which s.87A rebate should wipe out, so tax is about nil (rebate treatment under integration is debated; confirm with a CA). Old regime: taxable salary Rs 5.5L after the Rs 50,000 standard deduction. Tax on Rs 13.5L is Rs 2,17,500. Tax on Rs 10.5L is Rs 1,27,500. The difference is Rs 90,000, with no rebate, plus 4% cess, so about Rs 93,600. The new regime is far better."
+    }
+   }
+  },
+  {
+   "id": "tax_013",
+   "category": "income_tax",
+   "question": "I have a tax liability of Rs 1.5 lakh for FY 2025-26 after TDS. What are the advance tax payment deadlines, and what happens if I miss them?",
+   "reference": "Advance tax is mandatory if your tax liability after TDS exceeds Rs 10,000 in a financial year. The deadlines for FY 2025-26 are: (1) By June 15 - at least 15% of advance tax; (2) By September 15 - at least 45% (cumulative); (3) By December 15 - at least 75% (cumulative); (4) By March 15 - 100%. For missing deadlines, interest under Section 234C is charged at 1% per month on the shortfall for 3 mo",
+   "inScope": false,
+   "route": "abstain/out_of_scope",
+   "rules": [],
+   "relabel": [],
+   "grades": {
+    "llm_en": {
+     "correct": true,
+     "why": "The percentages, instalments and amounts (Rs 22,500, 67,500, 1,12,500, 1,50,000) match, as do the 234B and 234C rules.",
+     "answer": "Advance tax applies since your net liability (after TDS) is Rs 1.5 lakh, above the Rs 10,000 threshold (s.208). Deadlines for FY 2025-26 (non-presumptive taxpayer):\n- 15 June 2025: at least 15% (Rs 22,500)\n- 15 Sept 2025: cumulative 45% (Rs 67,500)\n- 15 Dec 2025: cumulative 75% (Rs 1,12,500)\n- 15 Mar 2026: 100% (Rs 1.5 lakh)\nToday is 1 March 2026, so the first three dates have passed. Pay the shortfall, up to the full Rs 1.5 lakh, by 15 March 2026. Payments made by 31 March 2026 still count as advance tax for the year, but interest still applies for the delay.\n\nIf you miss them:\n- s.234C: 1% per month on the shortfall of each instalment. It runs 3 months for the June and Sept instalments, and 1 month for the Dec and March ones.\n- s.234B: 1% per month from 1 April 2026 until payment, if advance tax paid by 31 March is under 90% of assessed tax.\n- Pay the interest along with the tax, then file your return by the due date. Rough s.234C on Rs 1.5 lakh if nothing was paid until now: Rs 22,500x3% + Rs 67,500x3% + Rs 1,12,500x1% ≈ Rs 3,825 + the March shortfall interest, as applicable.\n- Capital gains or dividend income that arose late can be treated more leniently under s.234C. Check your income timing.\n- Senior citizens with no business income are exempt from advance tax (s.207).\n- Presumptive taxpayers (s.44AD/44ADA) pay all in one instalment by 15 March.\n\nConfirm figures with your actual income timing."
+    }
+   }
+  },
+  {
+   "id": "tax_014",
+   "category": "income_tax",
+   "question": "I took an education loan of Rs 15 lakh for my MBA and paid Rs 1.8 lakh as interest in FY 2025-26. Can I claim a deduction under Section 80E? Is there any limit?",
+   "reference": "Yes, the entire Rs 1.8 lakh interest paid on the education loan is deductible under Section 80E. There is NO upper limit on the deduction amount - you can claim the entire interest paid. However, important conditions: (1) The loan must be from a financial institution or approved charitable institution (not from relatives or friends); (2) Only INTEREST is deductible, not principal repayment; (3) Th",
+   "inScope": false,
+   "route": "abstain/out_of_scope",
+   "rules": [],
+   "relabel": [],
+   "grades": {
+    "llm_en": {
+     "correct": true,
+     "why": "Full Rs 1.8 lakh deductible with no cap, interest only, 8 years, old regime only, and lender conditions all match.",
+     "answer": "Yes, you can claim the full Rs 1.8 lakh. Section 80E has no upper limit on the interest amount. The deduction covers only the interest part of the EMI. The principal repayment doesn't qualify.\n\nConditions:\n- The deduction is only under the old tax regime. It isn't available under the new regime (Section 115BAC), which is the default from FY 2023-24 onward. Choose the old regime if the deduction makes it worthwhile.\n- The loan must be taken for higher education, either your own or that of your spouse or children. You can also claim if you are the legal guardian of the student.\n- It must come from a bank, a financial institution or an approved charitable institution. Loans from friends or relatives don't qualify.\n- Only an individual can claim.\n- The deduction runs from the year you start repaying. It continues for 8 years or until the interest is fully paid, whichever comes first.\n\nGet the interest certificate from your lender as proof. At a 30% slab plus 4% cess, Rs 1.8 lakh of interest saves about Rs 56,000 in tax. Compare your total tax under both regimes before you choose."
+    }
+   }
+  },
+  {
+   "id": "tax_015",
+   "category": "income_tax",
+   "question": "I donated Rs 50,000 to PM CARES Fund and Rs 30,000 to a local NGO approved under Section 80G. What is my total deduction for FY 2025-26?",
+   "reference": "Donations under Section 80G fall into different categories: (1) PM CARES Fund qualifies for 100% deduction without any qualifying limit. So deduction = Rs 50,000. (2) Most local NGOs approved under 80G qualify for 50% deduction subject to the qualifying limit (10% of adjusted gross total income). Assuming your income is high enough, deduction = 50% of Rs 30,000 = Rs 15,000. Total deduction = Rs 50",
+   "inScope": false,
+   "route": "abstain/out_of_scope",
+   "rules": [],
+   "relabel": [],
+   "grades": {
+    "llm_en": {
+     "correct": true,
+     "why": "Rs 50,000 plus Rs 15,000 gives Rs 65,000, old regime only, with the non-cash condition. This matches the reference.",
+     "answer": "Total 80G deduction is about Rs 65,000, available only under the old tax regime. PM CARES Fund: 100% with no qualifying limit, so Rs 50,000. Local NGO: most 80G-approved NGOs are in the 50% category subject to the 10% limit, so 50% of Rs 30,000 = Rs 15,000 (the limit doesn't bind if adjusted gross total income is at least Rs 3 lakh). Total = Rs 50,000 + Rs 15,000 = Rs 65,000. If the NGO's certificate says 100%, the total would be Rs 80,000. Under the new (default) regime, 80G isn't allowed, so the deduction is nil. Donations over Rs 2,000 must be paid by a non-cash mode. Keep receipts showing the NGO's 80G registration number and PAN."
+    }
+   }
+  },
+  {
+   "id": "tax_016",
+   "category": "income_tax",
+   "question": "I own 3 houses. I live in one, the second is vacant, and the third is rented out for Rs 30,000/month. How is income from house property calculated for FY 2025-26?",
+   "reference": "From Budget 2019 onwards (applicable FY 2025-26), you can treat up to 2 houses as self-occupied properties (SOP) with nil annual value. (1) House 1 (self-occupied): Annual value = Nil; (2) House 2 (vacant, designated as second SOP): Annual value = Nil; (3) House 3 (rented): Gross Annual Value = Rs 3,60,000 (Rs 30,000 x 12). Less: Municipal taxes paid (assume nil). Net Annual Value = Rs 3,60,000. L",
+   "inScope": false,
+   "route": "abstain/out_of_scope",
+   "rules": [],
+   "relabel": [],
+   "grades": {}
+  },
+  {
+   "id": "tax_017",
+   "category": "income_tax",
+   "question": "I have a long-term capital loss of Rs 1.5 lakh from selling equity shares and short-term capital gains of Rs 80,000 from debt mutual funds. Can I set off the losses? How does carry forward work?",
+   "reference": "Key rules for capital loss set-off: (1) Long-term capital loss (LTCL) can ONLY be set off against long-term capital gains (LTCG). It CANNOT be set off against short-term capital gains (STCG). So your Rs 1.5 lakh LTCL from equity CANNOT be set off against Rs 80,000 STCG from debt funds. (2) Short-term capital loss can be set off against both STCG and LTCG. (3) Capital losses cannot be set off again",
+   "inScope": true,
+   "route": "answer/looked_up",
+   "rules": [
+    "R-70-74"
+   ],
+   "relabel": [],
+   "grades": {
+    "llm_en": {
+     "correct": true,
+     "why": "No set-off, 8 years carry forward, LTCG only, timely ITR, slab rate STCG all match; extra details (112A 12.5%, 50AA) are accurate.",
+     "answer": "No. You can't set off the Rs 1.5 lakh long-term capital loss (LTCL) against the Rs 80,000 short-term gain. Under Section 70, a long-term capital loss can be set off only against long-term capital gains. A short-term loss can be set off against either. Your Rs 80,000 debt fund gain is also taxed at your slab rate, and it is probably a deemed short-term gain under Section 50AA if the units were bought after 1 April 2023. So you pay tax on the full Rs 80,000.\n\nCarry forward (Sections 74 and 80):\n- The Rs 1.5 lakh LTCL can be carried forward for 8 assessment years after the year of loss.\n- In those years it can be set off only against long-term gains. For listed equity, that means LTCG under Section 112A, which is taxed at 12.5% above Rs 1.25 lakh a year.\n- You must file the ITR on or before the due date (Section 139(1)), and the loss must be shown in Schedule CFL. If you file late, you lose the carry-forward.\n- Keep the carried-forward loss reported every year until it is used up."
+    },
+    "ts_en": {
+     "correct": false,
+     "why": "Core set-off and 8-year carry forward correct, but omits timely ITR filing condition and slab-rate taxation of STCG, which the reference requires.",
+     "answer": "No, you can't set off this loss against that gain. Under the rule [R-70-74], long-term capital losses can be set off only against long-term capital gains (ltclAgainst: ltcg). Your Rs 80,000 gain is short-term (from debt mutual funds), so the Rs 1.5 lakh LTCL cannot reduce it. Short-term losses, by contrast, can offset both STCG and LTCG, but that isn't your case.\n\nCarry forward: the unabsorbed Rs 1.5 lakh long-term loss can be carried forward for 8 years [R-70-74] and set off only against future long-term gains. The record doesn't cover the conditions for carry forward (such as filing the return on time), the tax rates, or how your debt fund gain is taxed, so I can't state those from these records. Your STCG of Rs 80,000 stays taxable in full."
+    },
+    "llm_hi": {
+     "correct": true,
+     "why": "Matches reference: no set-off, 8 AYs, LTCG only, timely filing needed, slab rate. AY 2034-35 is correct for FY 2025-26 loss.",
+     "answer": "Nahi, set off nahi hoga. Long-term capital loss sirf long-term capital gain se adjust hota hai (Sec 70(3)). Equity ka ₹1.5 lakh LTCL debt fund ke ₹80,000 STCG se nahi kat sakta. Us STCG par slab rate se tax lagega (debt funds Sec 50AA ke tahat short-term maane jaate hain agar 1 April 2023 ke baad kharide ho). Carry forward: loss agle 8 assessment years tak sirf future LTCG se set off hoga (Sec 74). Equity LTCG par 12.5% tax lagta hai, ₹1.25 lakh exemption ke baad (Sec 112A). Shart: ITR due date tak file karna zaroori hai (Sec 139(1), Sec 80). ITR mein Schedule CFL mein loss dikhaiye. Late filing par carry forward ka haq chala jaata hai. FY 2025-26 ka loss AY 2034-35 tak carry forward ho sakta hai."
+    },
+    "ts_hi": {
+     "correct": false,
+     "why": "Set-off and 8-year carry forward correct, but declines to state the ITR due-date condition and slab-rate taxation, which the reference includes.",
+     "answer": "Nahi, aap ye set off nahi kar sakte. Rule [R-70-74] ke anusaar long-term capital loss (LTCL) sirf long-term capital gain (LTCG) se hi set off hota hai (ltclAgainst: ltcg). Aapka 80,000 ka gain short-term hai (STCG), isliye 1.5 lakh ka LTCL us se adjust nahi hoga. Ulta niyam alag hai: short-term loss kisi bhi capital gain (STCG ya LTCG) se set off ho sakta hai [R-70-74].\n\nCarry forward: bina set-off hua LTCL aage 8 saal tak carry forward ho sakta hai (carryYears: 8) aur sirf future LTCG se set off hoga [R-70-74]. Pura 1.5 lakh carry forward hoga.\n\nRecords mein ye cover nahi hai, isliye main nahi bata raha: carry forward ke liye ITR file karne ki due date/shart, tax rates (STCG/LTCG), exemption limit, aur debt mutual fund gain ki classification (kaun sa gain short-term ya slab-rate mein aata hai). Ye CA ya official source se confirm karein."
+    }
+   }
+  },
+  {
+   "id": "tax_018",
+   "category": "income_tax",
+   "question": "I am an Indian resident and earned Rs 5 lakh in dividend income from US stocks. I already paid 25% tax in the US on this. Do I have to pay tax again in India? How does DTAA help?",
+   "reference": "As an Indian resident, your global income is taxable in India under Section 5(1). The Rs 5 lakh US dividend must be included in your Indian taxable income under 'Income from Other Sources'. However, under the India-US DTAA (Double Taxation Avoidance Agreement), you can claim relief. The DTAA allows a maximum withholding rate of 25% on dividends in the US. In India, you can claim Foreign Tax Credit",
+   "inScope": false,
+   "route": "abstain/out_of_scope",
+   "rules": [],
+   "relabel": [],
+   "grades": {}
+  },
+  {
+   "id": "tax_019",
+   "category": "income_tax",
+   "question": "I am a freelance consultant with annual gross receipts of Rs 40 lakh. Can I opt for presumptive taxation under Section 44ADA for FY 2025-26? What would be my presumptive income?",
+   "reference": "Yes, you can opt for presumptive taxation under Section 44ADA. For professionals, the gross receipts limit was raised to Rs 75 lakh (from Rs 50 lakh) effective from FY 2023-24, provided cash receipts do not exceed 5% of total gross receipts. Since your receipts of Rs 40 lakh are within the limit, you qualify. Under 44ADA, presumptive income is deemed to be 50% of gross receipts. So your presumptiv",
+   "inScope": false,
+   "route": "abstain/out_of_scope",
+   "rules": [],
+   "relabel": [],
+   "grades": {}
+  },
+  {
+   "id": "tax_020",
+   "category": "income_tax",
+   "question": "My father is 72 years old with pension income of Rs 5 lakh and FD interest of Rs 3 lakh. What are the special tax benefits available to him for FY 2025-26?",
+   "reference": "Senior citizens (60-80 years) get several benefits for FY 2025-26: (1) Under old regime, basic exemption limit is Rs 3 lakh (vs Rs 2.5 lakh for others). Under new regime, it is Rs 4 lakh for all. (2) Section 80TTB: Deduction up to Rs 50,000 on interest from deposits (savings, FD, post office) - available only under old regime. (3) No advance tax requirement: Senior citizens without business/profes",
+   "inScope": false,
+   "route": "abstain/not_understood",
+   "rules": [],
+   "relabel": [],
+   "grades": {}
+  },
+  {
+   "id": "tax_021",
+   "category": "income_tax",
+   "question": "I won Rs 10 lakh in a TV game show and also earned Rs 2 lakh interest from fixed deposits. How are these taxed for FY 2025-26?",
+   "reference": "These are taxed very differently: (1) Game show winnings: Taxed at a flat 30% under Section 115BB (Income from Other Sources) regardless of your slab. No deductions or exemptions allowed. Tax = 30% of Rs 10,00,000 = Rs 3,00,000 plus 4% cess = Rs 3,12,000. TDS at 30% is deducted under Section 194B before payout. The Rs 12 lakh rebate under Section 87A does NOT apply to income taxed at special rates",
+   "inScope": false,
+   "route": "abstain/out_of_scope",
+   "rules": [],
+   "relabel": [
+    "87A -> 156"
+   ],
+   "grades": {}
+  },
+  {
+   "id": "tax_022",
+   "category": "income_tax",
+   "question": "I sold my residential house for Rs 80 lakh with a long-term capital gain of Rs 25 lakh. I plan to buy a new house for Rs 60 lakh. Can I claim exemption under Section 54 for FY 2025-26?",
+   "reference": "Yes, you can claim exemption under Section 54. Since your LTCG is Rs 25 lakh and you are reinvesting Rs 60 lakh (which exceeds the capital gain), the ENTIRE Rs 25 lakh LTCG is exempt. Key conditions: (1) The new house must be purchased within 2 years after sale or 1 year before sale, or constructed within 3 years; (2) Budget 2023 capped the maximum exemption under Section 54 at Rs 10 crore; (3) On",
+   "inScope": false,
+   "route": "abstain/out_of_scope",
+   "rules": [],
+   "relabel": [],
+   "grades": {}
+  },
+  {
+   "id": "tax_023",
+   "category": "income_tax",
+   "question": "I want to send Rs 12 lakh abroad under LRS for my child's education. What TCS (Tax Collected at Source) will apply for FY 2025-26?",
+   "reference": "Under Section 206C(1G), TCS on foreign remittance under LRS depends on the purpose and amount. Budget 2025 revised the thresholds effective FY 2025-26: No TCS on the first Rs 10 lakh of remittance per year (raised from Rs 7 lakh). Above Rs 10 lakh: (1) For overseas education funded by a loan from a financial institution: TCS has been removed entirely by Budget 2025; (2) For overseas education NOT ",
+   "inScope": false,
+   "route": "abstain/not_understood",
+   "rules": [],
+   "relabel": [],
+   "grades": {
+    "llm_en": {
+     "correct": true,
+     "why": "Rs 10 lakh threshold, 5% on Rs 2 lakh = Rs 10,000, nil for loan-funded education; matches reference.",
+     "answer": "FY 2025-26 (Sec 206C(1G)): LRS TCS threshold is Rs 10 lakh per PAN per year, counted across all LRS purposes. For education funded from your own money, TCS is 5% on the amount above Rs 10 lakh. On Rs 12 lakh that is 5% of Rs 2 lakh = Rs 10,000. If the money comes from an education loan from a specified financial institution (Sec 80E), TCS is nil. Earlier LRS remittances this year reduce the threshold left. If the purpose is coded as something other than education, the rate can be 20%. TCS is credit against your tax, so claim it via Form 26AS/ITR. Please confirm with your bank before remitting."
+    }
+   }
+  },
+  {
+   "id": "tax_024",
+   "category": "income_tax",
+   "question": "My employer granted me ESOPs. I exercised 500 options at an exercise price of Rs 100 when the fair market value was Rs 500 per share. Later I sold them at Rs 700 after 18 months. How is this taxed in FY 2025-26?",
+   "reference": "ESOP taxation in India has two stages: Stage 1 - At Exercise (Perquisite tax): The difference between FMV on exercise date and exercise price is taxed as salary perquisite. Perquisite = (Rs 500 - Rs 100) x 500 shares = Rs 2,00,000. This is added to your salary and taxed at your slab rate. Employer deducts TDS on this. For eligible startups under Section 80-IAC, tax on perquisite can be deferred up",
+   "inScope": false,
+   "route": "abstain/out_of_scope",
+   "rules": [],
+   "relabel": [
+    "112A -> 198"
+   ],
+   "grades": {
+    "llm_en": {
+     "correct": true,
+     "why": "Perquisite Rs 2,00,000 at slab; gain Rs 1,00,000 LTCG under the Rs 1.25 lakh exemption so nil tax; matches.",
+     "answer": "Two events. (1) Exercise: perquisite = (500−100)×500 = Rs 2,00,000, taxed as salary at slab rates in the year of exercise (TDS by employer). Startup deferral may apply if eligible. (2) Sale: cost = FMV at exercise (Rs 500), so gain = (700−500)×500 = Rs 1,00,000. If listed with STT paid, 18 months is long-term (over 12 months). LTCG is 12.5% above the Rs 1.25 lakh exemption, so tax is nil. If unlisted, long-term needs over 24 months, so it is short-term and taxed at slab rate. The perquisite and the sale may fall in different financial years. Foreign shares follow different rules."
+    }
+   }
+  },
+  {
+   "id": "tax_025",
+   "category": "income_tax",
+   "question": "My total taxable income is Rs 55 lakh for FY 2025-26 under the new regime. How do I calculate the surcharge and cess on my income tax?",
+   "reference": "Step-by-step calculation under the new regime (Budget 2025 slabs) for Rs 55 lakh income: (1) Tax calculation: Rs 0-4L = Nil; Rs 4-8L = 5% of 4L = Rs 20,000; Rs 8-12L = 10% of 4L = Rs 40,000; Rs 12-16L = 15% of 4L = Rs 60,000; Rs 16-20L = 20% of 4L = Rs 80,000; Rs 20-24L = 25% of 4L = Rs 1,00,000; Rs 24-55L = 30% of 31L = Rs 9,30,000. Total tax = Rs 16,30,000. (2) Surcharge: For income Rs 50L-1 cro",
+   "inScope": false,
+   "route": "abstain/out_of_scope",
+   "rules": [],
+   "relabel": [],
+   "grades": {
+    "llm_en": {
+     "correct": true,
+     "why": "Slab tax sums to Rs 12.3L, not the reference's Rs 16.3L (its arithmetic error). Candidate's surcharge, cess and total are correct.",
+     "answer": "Taxable income Rs 55L, new regime FY 2025-26, all at slab rates. Slab tax: 0-4L nil; 4-8L 5% = 20,000; 8-12L 10% = 40,000; 12-16L 15% = 60,000; 16-20L 20% = 80,000; 20-24L 25% = 1,00,000; 31L above 24L at 30% = 9,30,000. Total Rs 12,30,000. Surcharge: 10% (income Rs 50L-1Cr) = Rs 1,23,000. Marginal relief does not apply: tax at Rs 50L is Rs 10,80,000, and the increase to Rs 13,53,000 (Rs 2,73,000) is below the Rs 5L extra income. Cess: 4% on (tax + surcharge) = 4% x 13,53,000 = Rs 54,120. Total tax payable ≈ Rs 14,07,120 (effective ~25.6%). Section 87A rebate is not available above Rs 12L. Surcharge on capital gains/dividend income is capped at 15%, which doesn't change the result here."
+    }
+   }
+  },
+  {
+   "id": "mf_001",
+   "category": "mutual_funds",
+   "question": "I started a monthly SIP of Rs 5,000 in an ELSS fund in April 2023 to save tax under 80C. It is now March 2026 and I need the money. Can I redeem all my units? How much tax will I pay on the gains?",
+   "reference": "ELSS (Equity Linked Savings Scheme) has a mandatory lock-in period of 3 years, which is the shortest among all Section 80C instruments. Investment qualifies for deduction up to Rs 1.5 lakh under Section 80C. Upon redemption after 3 years, gains are treated as Long Term Capital Gains (LTCG) under Section 112A. As per Budget 2024 amendments, LTCG on equity-oriented funds up to Rs 1.25 lakh per finan",
+   "inScope": true,
+   "route": "ask/missing_fact",
+   "rules": [
+    "R-OLD-SLABS",
+    "R-80C"
+   ],
+   "relabel": [
+    "80C -> 123",
+    "112A -> 198"
+   ],
+   "grades": {
+    "llm_en": {
+     "correct": true,
+     "why": "Per-installment 3-year lock-in, Section 112A, 12.5% plus cess above Rs 1.25 lakh all match; example computation correct.",
+     "answer": "No. Each SIP installment has its own 3-year ELSS lock-in. Your first (April 2023) unlocks in April 2026 and the last in about March 2029. As of 1 March 2026 no units are redeemable. Unlocked units will be long-term (held over 12 months), so gains are taxed under Section 112A at 12.5% plus 4% cess on total equity LTCG above Rs 1.25 lakh per financial year. Example: a Rs 1.5 lakh gain gives tax of about 12.5% x 25,000 = Rs 3,125, plus cess, about Rs 3,250. Gains up to Rs 1.25 lakh a year are tax-free. You've invested about Rs 1.75-1.8 lakh in total. Redeeming unlocked lots in stages across two financial years may keep gains under the exemption. If today is actually later than 1 March 2026, more installments will have unlocked."
+    },
+    "ts_en": {
+     "correct": false,
+     "why": "Gives no LTCG rate, exemption or section; refuses to state 12.5% above Rs 1.25 lakh. Key tax facts missing.",
+     "answer": "You probably can't redeem all units yet. The records don't cover the ELSS lock-in. From general knowledge, each SIP instalment is locked for 3 years from its own purchase date. Your first instalment (April 2023) unlocks only in April 2026, so as of 1 March 2026 none of your units should be redeemable. The rest unlock month by month until about March 2029. Check your fund statement for exact dates. The records have no capital gains rules (rate, exemption or holding period), so I can't state the tax on your gains and won't guess. The only relevant records are [R-80C], which allows a deduction of up to Rs 1,50,000 a year under the old regime only (your SIP is Rs 60,000 a year), and [R-OLD-SLABS], which applies to ordinary income, not to these gains. Wait for the units to unlock, then confirm the current capital gains rules or ask a CA."
+    },
+    "llm_hi": {
+     "correct": true,
+     "why": "Per-installment lock-in, LTCG 12.5% plus 4% cess above Rs 1.25 lakh match reference; estimates flagged as approximate.",
+     "answer": "1 March 2026 tak koi bhi ELSS unit redeem nahi ho sakti. 3 saal ka lock-in har SIP installment par alag lagta hai. April 2023 ki pehli Rs 5,000 installment April 2026 mein unlock hogi, phir har mahine ek installment. Aakhri (March 2026) installment March 2029 mein unlock hogi. Lock-in ke baad gains LTCG honge (holding 12 mahine se zyada), jis par 12.5% plus 4% cess lagta hai, lekin sirf ek financial year ke Rs 1.25 lakh se upar ke gains par. Total invest lagbhag Rs 1.8 lakh hai, isliye gains shayad Rs 35-40k (12% return maanein to) honge, yaani tax zero ke aas-paas. Pehle claim kiya 80C deduction reverse nahi hota. Ye figures anumaan hain."
+    },
+    "ts_hi": {
+     "correct": false,
+     "why": "Declines to give LTCG rate, Rs 1.25 lakh exemption or Section 112A; core tax answer missing.",
+     "answer": "Saari units abhi redeem nahi ho sakti hongi, aur gains pe tax ka rate mere records mein nahi hai. 80C: Rs 5,000 × 12 = Rs 60,000 per saal, Rs 1,50,000 cap ke andar, sirf old regime mein [R-80C]; yeh deduction aap pehle le chuke hain. Lock-in: records mein ELSS lock-in rule nahi hai. General jaankari ke hisaab se har SIP installment 3 saal lock hoti hai, to April 2023 ki pehli installment April 2026 se pehle unlock nahi hogi. 1 March 2026 tak shayad koi unit redeem karne layak nahi. Fund house statement mein lock-in end date check karein. Capital gains tax: rate, exemption aur section records mein nahi hain, isliye figure nahi de raha. Records mein sirf old-regime slabs hain [R-OLD-SLABS], jo yahan seedhe lagu nahi hote. Redeem karne se pehle current LTCG rule CBDT site ya CA se confirm karein. Maine date 1 March 2026 maani hai."
+    }
+   }
+  },
+  {
+   "id": "mf_002",
+   "category": "mutual_funds",
+   "question": "I started a monthly SIP of Rs 10,000 in an equity mutual fund in January 2024. If I redeem all units in April 2026, how will the capital gains be taxed? Will all units be treated as long-term?",
+   "reference": "No, all units will NOT be treated as long-term. Each SIP installment is treated as a separate purchase for tax purposes, and the holding period is calculated individually for each installment using FIFO (First In, First Out) method. Units purchased from January 2024 to March 2025 (15 installments) will have a holding period of more than 12 months by April 2026 — these qualify as LTCG, taxed at 12.",
+   "inScope": true,
+   "route": "ask/missing_fact",
+   "rules": [
+    "R-112A-12.5",
+    "R-112A-EX-1.25L",
+    "R-111A-20",
+    "R-112A-GF"
+   ],
+   "relabel": [
+    "112A -> 198",
+    "111A -> 196"
+   ],
+   "grades": {
+    "llm_en": {
+     "correct": true,
+     "why": "Per-installment FIFO, 12-month test, LTCG 12.5% above Rs 1.25L, STCG 20%; split matches reference.",
+     "answer": "No, not all units will be long-term. Each SIP instalment is a separate purchase with its own holding period. For equity funds, long-term means holding for more than 12 months.\n\nIf you redeem in April 2026:\n- Units bought up to about March 2025 (Jan 2024 to Mar 2025 instalments, if the holding period exceeds 12 months) will be long-term (LTCG).\n- Units bought from about April/May 2025 onward will be short-term (STCG). Check the exact date of each instalment.\n\nTax rates (post 23 July 2024):\n- STCG: 20% (plus surcharge and cess).\n- LTCG: 12.5% (plus surcharge and cess) on gains above Rs 1.25 lakh in the financial year. There is no indexation.\n\nUnits are matched FIFO (first in, first out), so the oldest units are sold first. Redeeming in April 2026 falls in FY 2026-27, so the Rs 1.25 lakh exemption applies to that year. You could redeem in tranches across financial years to use the exemption more than once. If you hold on, more instalments become long-term each month."
+    },
+    "ts_en": {
+     "correct": true,
+     "why": "Correct principle, 12.5%, Rs 1.25L, 20%; split approximate. Caveat about FY 2026-27 is hedging, not wrong.",
+     "answer": "No, not all units will be long-term. Each SIP instalment is tested separately against the 12-month holding threshold [R-112A-12.5]. For an April 2026 redemption, instalments from Jan 2024 to about April 2025 would be long-term, and those from about May 2025 onward would be short-term. The exact cut-off depends on your redemption date. Rates in the records: long-term gains 12.5% [R-112A-12.5], with Rs 1,25,000 a year exempt, pooled across your PAN [R-112A-EX-1.25L]. Short-term gains 20% [R-111A-20]. Grandfathering doesn't apply, as units were bought after 31 Jan 2018 [R-112A-GF]. Not covered: every record ends on 31 Mar 2026, and an April 2026 redemption falls in FY 2026-27. The records therefore don't confirm the rates or exemption for it. Please verify the FY 2026-27 rules before redeeming."
+    },
+    "llm_hi": {
+     "correct": true,
+     "why": "Rates, sections, exemption correct; ~16-17 long-term is approximate boundary near reference's 15, and it hedges appropriately.",
+     "answer": "Sab units long-term nahi hongi. Har SIP installment ka holding period alag ginte hain, aur equity fund mein 12 mahine se zyada rakhne par hi unit long-term hoti hai. April 2026 mein redeem karne par Jan 2024 se lagbhag April 2025 tak ki installments (~16-17) long-term hongi. May 2025 ke baad ki installments short-term rahengi. LTCG par 12.5% tax lagta hai, jisme ek FY mein Rs 1.25 lakh tak ka gain exempt hai (Sec 112A). STCG par 20% lagta hai (Sec 111A). Dono par 4% cess alag se lagta hai. April 2026 FY 2026-27 mein aata hai. March 2026 mein long-term units redeem karne par FY 2025-26 ka Rs 1.25 lakh exemption alag se mil sakta hai, aur baaki units April mein bechne par FY 2026-27 ka exemption bhi milta hai. 1 April 2026 se naya Income Tax Act 2025 lagu hoga, jisme section numbers badal sakte hain. Rates wahi rehne chahiye, par ye maine confirm nahi kiya. Exact tax ke liye fund house ka capital gains statement dekhein."
+    },
+    "ts_hi": {
+     "correct": true,
+     "why": "Matches reference: ~15 long-term, ~12 short-term, 12.5% LTCG with Rs 1.25L exemption, 20% STCG.",
+     "answer": "Sab units long-term nahi hongi. Har SIP installment alag purchase hai. Equity units long-term tab hote hain jab holding 12 mahine ya zyada ho [R-112A-12.5]. Jan 2024 se Mar 2026 tak lagbhag 27 installments honge. April 2026 mein redeem karne par Jan 2024 se lagbhag Mar/Apr 2025 tak ke lagbhag 15 installments long-term honge. Baaki lagbhag 12 short-term honge. Exact split SIP date aur redemption date par depend karta hai. FY 2025-26 ke rules: LTCG 12.5% [R-112A-12.5], jisme Rs 1,25,000 ka saalana exemption PAN par combined milta hai [R-112A-EX-1.25L]. STCG 20% [R-111A-20]. Grandfathering lagu nahi hogi, kyunki wo 1 Feb 2018 se pehle ke units ke liye hai [R-112A-GF]. Caveat: April 2026 ka redemption FY 2026-27 mein aayega. Mere records 31 Mar 2026 tak effective hain, isliye us period ke rates aur exemption confirm nahi kar sakta. Redeem karne se pehle FY 2026-27 ke rules check karein."
+    }
+   }
+  },
+  {
+   "id": "mf_003",
+   "category": "mutual_funds",
+   "question": "I invested Rs 2 lakh as a lump sum in an equity mutual fund 11 months ago. A family emergency has come up and I need to withdraw the money immediately. If I redeem now, what exit load will I pay? Also, what will be the tax impact on any short-term gains?",
+   "reference": "SEBI regulates exit loads through the SEBI (Mutual Funds) Regulations, 1996 (as amended). Key rules: (1) No exit load can be charged on units allotted through bonus or dividend reinvestment. (2) No exit load shall exceed the SEBI-specified limits — for most open-ended equity schemes, the typical exit load is 1% if redeemed within 1 year, but this is set by the fund house within SEBI's framework. (",
+   "inScope": true,
+   "route": "ask/missing_fact",
+   "rules": [
+    "R-112A-12.5",
+    "R-111A-20"
+   ],
+   "relabel": [],
+   "grades": {
+    "llm_en": {
+     "correct": true,
+     "why": "Typical 1% load within a year, fund-specific, and STCG at 20% plus cess (20.8%). The worked example is arithmetically right.",
+     "answer": "Exit load: this depends on your fund's scheme document, which I can't see. Most equity funds charge 1% if you redeem within 12 months (some use 3, 6 or 30 days, or none). At 11 months you would probably pay it. If it's 1%, on a value of about Rs 2 lakh the load is about Rs 2,000. It's charged on the redemption value, not just the gains. Check the fund's factsheet or SID. Also check whether the fund waives the load for part of the units. Waiting until 12 months have passed may remove the load.\n\nTax: units held under 12 months give short-term capital gains (STCG). Under the post-July 2024 rules, STCG on listed equity funds is taxed at 20% plus 4% cess, which is 20.8% before any surcharge. Tax = 20.8% × (sale value − Rs 2 lakh − exit load). For example, on a gain of Rs 20,000, with Rs 2,000 exit load deducted, the gain is Rs 18,000 and the tax is about Rs 3,744. If you redeem at a loss, there is no tax. The loss can be set off against other capital gains. STCG can't use the Rs 1.25 lakh LTCG exemption. Confirm whether the fund is equity-oriented (65% or more in equity). Debt or hybrid funds are taxed differently."
+    },
+    "ts_en": {
+     "correct": true,
+     "why": "Load is fund-specific, often about 1%. STCG 20% under s.111A, and LTCG 12.5% after 12 months. It omits cess but says so.",
+     "answer": "Exit load: I can't tell you. The rule records cover only tax rates, not fund-specific exit load. Exit load is set by your fund's scheme document (often around 1% if you redeem within 12 months, but check yours). Look at the scheme information document or factsheet, or ask the AMC.\n\nTax: you held for 11 months, which is under the 12-month holding period [R-112A-12.5]. So any gain is short-term and taxed at 20% under section 111A [R-111A-20]. This applies to transfers on or after 23 Jul 2024. The 20% rate is on the gain only, not the Rs 2 lakh principal. Example: a Rs 10,000 gain gives tax of Rs 2,000 before cess. Any exit load you pay reduces your gain.\n\nNot covered by the records: surcharge, cess, set-off of short-term losses, and basic exemption limit adjustments. I won't state figures for those. If you wait until the 12-month mark, the gain becomes long-term at 12.5% [R-112A-12.5]. The records don't give any exemption threshold for it."
+    },
+    "llm_hi": {
+     "correct": true,
+     "why": "1% load, fund-specific; STCG 20.8%; LTCG 12.5% with Rs 1.25 lakh exemption. The Rs 2.2 lakh value is an assumed example and the arithmetic holds.",
+     "answer": "Exit load fund ke scheme document par depend karta hai. Zyadatar equity funds mein 1 saal se pehle redeem karne par 1% load lagta hai, to 11 mahine par lagbhag certain hai (apne fund ka factsheet check karein). Ye redemption value par lagta hai; Rs 2.2 lakh value par lagbhag Rs 2,200. Tax: 12 mahine se kam holding par STCG 20% plus 4% cess, yaani 20.8% effective. Surcharge sirf high income par lagta hai. Exit load gain se ghat jata hai. Example: value Rs 2.2 lakh, load Rs 2,200, gain Rs 17,800, tax lagbhag Rs 3,700. Tip: agar 3-4 hafte ruk sakte hain, to 12 mahine ke baad redeem karein. Tab load nahi lagega aur gain LTCG banega, jispar 12.5% tax lagta hai aur Rs 1.25 lakh tak ka gain exempt hai. Turant zarurat ho to sirf zaroori raashi ka partial redemption karein."
+    },
+    "ts_hi": {
+     "correct": true,
+     "why": "Load is fund-specific, often 1%. STCG 20% under s.111A, and LTCG 12.5%. It admits it has no cess or surcharge figures, so nothing is wrong.",
+     "answer": "Exit load: Mere rules mein exit load ka koi record nahi hai. Yeh income-tax ka nahi, fund (AMC) ka niyam hai. Aam taur par equity funds mein 1 saal se pehle redeem karne par kuch exit load lagta hai (aksar 1%), par yeh fund par depend karta hai. Scheme Information Document ya factsheet dekhein. Main koi number guess nahi karunga.\n\nTax: 11 mahine mein holding 12 mahine se kam hai (holdingMonths 12 [R-112A-12.5]). Isliye yeh short-term hai, aur section 111A ke tahat 20% STCG tax lagega [R-111A-20]. Yeh 23 Jul 2024 ke baad ke transfers par hai, aur FY 2025-26 ke liye valid hai.\n\nTax = 20% x gain. Gain = redemption value minus kharid cost (Rs 2 lakh), exit load ghatane ke baad. Misal: Rs 20,000 gain par tax Rs 4,000. Cess aur surcharge, aur basic exemption limit ka adjustment mere records mein nahi hain, isliye unke baare mein nahi bata sakta.\n\nTip: Agar 12 mahine poore hone mein thoda hi time bacha hai, toh ruk kar LTCG 12.5% [R-112A-12.5] mil sakta hai. LTCG exemption limit mere records mein nahi hai."
+    }
+   }
+  },
+  {
+   "id": "mf_004",
+   "category": "mutual_funds",
+   "question": "My agent convinced me to invest Rs 50,000 per month via SIP in a Regular plan equity fund 3 years ago. A colleague says I'm losing money by not being in Direct plan. How much more could I have earned? Should I switch now, and what are the costs of switching?",
+   "reference": "Direct plans were introduced by SEBI effective January 1, 2013. Key differences: (1) Direct plans have no distributor/agent commission, so the expense ratio is lower. (2) The expense ratio difference (called the commission trail) typically ranges from 0.5% to 1.0% per annum for equity funds, and 0.1% to 0.5% for debt funds. For example, if a Regular plan has an expense ratio of 1.8%, the Direct pl",
+   "inScope": false,
+   "route": "abstain/not_understood",
+   "rules": [],
+   "relabel": [],
+   "grades": {
+    "llm_en": {
+     "correct": true,
+     "why": "Estimate is consistent with the 0.5–1% gap in the reference; switching taxes (12.5% LTCG, 20% STCG, Rs 1.25L exemption) are correct.",
+     "answer": "This is an estimate, because I don't know your fund. I assumed a 1% a year expense gap (regular vs direct) and 12% gross returns. Your SIP is Rs 18 lakh over 36 months. It would be about Rs 21.8 lakh in Direct and Rs 21.4 lakh in Regular, so you'd have lost roughly Rs 35,000. A 0.5% gap is about Rs 17,000 and a 1.5% gap is about Rs 52,000. Check the actual gap in the fund factsheet. The gap will keep growing as the corpus grows.\n\nSwitching is a sale and a repurchase, so it is taxable:\n- Units held over 12 months: LTCG at 12.5% on gains above Rs 1.25 lakh a year (plus cess).\n- Units held under 12 months: STCG at 20%.\n- Some funds charge an exit load of about 1% on units under 1 year old.\n- STT and stamp duty are negligible.\n\nIn my example, the tax on a full switch would be about Rs 30,000 or more.\n\nCheaper options:\n1. Stop the Regular SIP and start new SIPs in Direct now. This costs nothing in tax.\n2. Move old units in stages, using the Rs 1.25 lakh exemption each financial year. If the date is before 31 March, you can use this year's exemption.\n\nConfirm the details with a tax adviser."
+    }
+   }
+  },
+  {
+   "id": "mf_005",
+   "category": "mutual_funds",
+   "question": "I invested Rs 10 lakh in a corporate bond debt mutual fund in June 2023. My CA says the tax rules for debt funds changed completely that year. If I redeem now after nearly 3 years of holding, will I get the indexation benefit? What tax will I actually pay?",
+   "reference": "The Finance Act 2023 (effective April 1, 2023) fundamentally changed debt mutual fund taxation. For units purchased on or after April 1, 2023: (1) Indexation benefit has been COMPLETELY REMOVED for debt funds (funds where equity allocation is less than 65%). (2) ALL gains, regardless of holding period, are taxed as Short Term Capital Gains at the investor's income tax slab rate. There is no distin",
+   "inScope": true,
+   "route": "ask/missing_fact",
+   "rules": [
+    "R-50AA",
+    "R-112-12.5"
+   ],
+   "relabel": [],
+   "grades": {
+    "llm_en": {
+     "correct": true,
+     "why": "No indexation, slab-rate tax under 50AA. Illustration arithmetic is right: 30% gives about Rs 63.6k with cess. The 35% equity threshold is acceptable.",
+     "answer": "No, you won't get indexation. Debt funds that invest mostly in debt (over 65%) and were bought on or after 1 April 2023 are taxed under section 50AA as deemed short-term capital gains. This applies whatever the holding period, so holding for nearly 3 years doesn't change it. A corporate bond fund is normally in this category. Check the fund's actual debt allocation to be sure.\n\nThe entire gain is taxed at your slab rate. There is no 20% LTCG rate and no indexation. Tax = gain × your slab rate, plus 4% cess and any surcharge.\n\nThe gain is the redemption value minus Rs 10 lakh.\n\nIllustration, assuming about 7% a year over roughly 2.75 years: the value would be about Rs 12.04 lakh, so the gain is about Rs 2.04 lakh. At the 30% slab, tax is about Rs 61,000, or about Rs 63,700 with cess. At the 20% slab, tax is about Rs 42,400 with cess. If your income is below the basic exemption, the tax may be nil or lower.\n\nSome practical points. Funds with 35% or less in equity are covered. Mutual funds don't deduct TDS for resident investors on these gains, so you pay through advance tax and your return. Your actual NAV will give the exact figure."
+    },
+    "ts_en": {
+     "correct": true,
+     "why": "No indexation; s.50AA deems gains short-term, taxed at slab rate. Matches reference; example arithmetic correct.",
+     "answer": "No indexation. Your fund units were bought in June 2023, which is after 1 Apr 2023. Under section 50AA [R-50AA], every gain on such units is treated as short-term, whatever the holding period. Gains are taxed at your slab rate, with no indexation. Holding for nearly 3 years doesn't change this.\n\nThe 12.5% long-term rate without indexation after 24 months [R-112-12.5] doesn't apply to you. Section 50AA [R-50AA] overrides it for these units.\n\nTax payable = (redemption value − Rs 10 lakh cost) × your slab rate. For example, a Rs 3 lakh gain at the 30% slab gives about Rs 90,000 before cess. The records don't give slab rates, cess, surcharge or the fund's actual gain. I can't state those figures, so check them for your income. Also, the records say 50AA is effective to 2026-03-31, and they say nothing about what applies after that date. Confirm the position if you redeem later."
+    },
+    "llm_hi": {
+     "correct": true,
+     "why": "No indexation, s.50AA, slab rate plus 4% cess. Example figures of 62,400, 41,600 and 20,800 are correct.",
+     "answer": "Indexation nahi milega. June 2023 mein kharide corporate bond (specified debt) fund ke units par Section 50AA lagta hai (1 April 2023 ke baad kharide units). Gain hamesha short-term maana jayega, chahe kitne bhi saal hold karein. Tax aapke slab rate par + 4% cess lagega. Formula: (redemption value − Rs 10 lakh) × slab rate × 1.04. Example: agar value ~Rs 12 lakh ho (gain ~Rs 2 lakh), to 30% slab par ~Rs 62,400, 20% par ~Rs 41,600, 10% par ~Rs 20,800. Ye sirf andaaza hai. Exact gain ke liye CAMS/KFintech ka capital gain statement dekhein. Income Rs 50 lakh se zyada ho to surcharge bhi lagega."
+    },
+    "ts_hi": {
+     "correct": true,
+     "why": "No indexation; s.50AA, gains taxed at slab rate regardless of holding period. Matches reference.",
+     "answer": "Indexation benefit nahi milega. Aapka fund June 2023 mein kharida gaya, yaani 1 Apr 2023 ke baad, isliye section 50AA lagta hai [R-50AA]. Is rule mein har gain short-term mana jata hai, chahe holding 3 saal ho. Gain slab rate par tax hota hai aur indexation nahi milta [R-50AA]. 12.5% ka LTCG rate (section 112) aur 24 mahine ka holding period aap par lagu nahi hoga [R-112-12.5]. Records ke hisaab se 50AA ke tehat gain short-term hi rahega.\n\nActual tax kitna dena hoga, yeh nikalne ke liye redemption value aur aapka slab rate chahiye. Dono records mein nahi hain, isliye main rupaye ka figure nahi de sakta. Formula yeh hai: tax = (redemption value − Rs 10 lakh) × aapka slab rate. Uske upar cess alag se lagega. Cess aur slab rates records mein nahi hain, isliye unke figures main nahi de raha.\n\nEk note: records FY 2025-26 ke hain (31 Mar 2026 tak). Agar aap us date ke baad redeem karte hain, toh us period ke rules in records mein nahi hain."
+    }
+   }
+  },
+  {
+   "id": "mf_006",
+   "category": "mutual_funds",
+   "question": "I want to switch from one mutual fund scheme to another within the same AMC. Will this attract capital gains tax?",
+   "reference": "Yes, switching between mutual fund schemes is treated as a REDEMPTION from the source scheme and a FRESH PURCHASE in the target scheme for tax purposes. This applies even when switching within the same AMC. The tax implications are: (1) Equity fund to equity fund switch: If units were held for more than 12 months, LTCG at 12.5% on gains above Rs 1.25 lakh applies. If held for 12 months or less, ST",
+   "inScope": true,
+   "route": "answer/looked_up",
+   "rules": [
+    "R-112A-12.5",
+    "R-112A-EX-1.25L",
+    "R-111A-20",
+    "R-112A-GF"
+   ],
+   "relabel": [],
+   "grades": {
+    "llm_en": {
+     "correct": true,
+     "why": "Redemption plus purchase, equity 12.5%/20% with Rs 1.25 lakh, debt post-April 2023 at slab, Regular-to-Direct taxable, exit load. Awkward 'Only' phrasing is minor.",
+     "answer": "Yes. A switch between schemes, even within the same AMC, is treated as a redemption of the old scheme and a fresh purchase of the new one. That is a \"transfer\" under section 2(47), so capital gains tax applies on any gain. Only a switch between the Regular and Direct plans of the SAME scheme is also commonly treated as a transfer, so don't expect an exemption there either.\n\nRates (for transfers on or after 23 July 2024):\n- Equity-oriented funds: held over 12 months is LTCG at 12.5% on gains above Rs 1.25 lakh a year. Held 12 months or less is STCG at 20%.\n- Debt funds bought on or after 1 April 2023, and specified mutual funds: gains are taxed at slab rates, with no indexation or LTCG benefit.\n- Other non-equity funds: long-term (over 24 months) gains are taxed at 12.5%, and short-term at slab rates. The rules vary by fund type, so check yours.\n\nOther points:\n- Exit load may apply if you switch before the exit-load period ends.\n- Tax is on the gain only, computed on units redeemed (FIFO).\n- Surcharge and 4% cess apply on top.\n- Consider switching in tranches to use the Rs 1.25 lakh equity LTCG exemption each year.\n- Check your fund's category to confirm which rate applies."
+    },
+    "ts_en": {
+     "correct": false,
+     "why": "Covers only equity rates; omits debt fund slab taxation, Regular-to-Direct switch, and exit load, and hedges that switch-as-transfer is unconfirmed. Incomplete versus reference.",
+     "answer": "Yes, in general a switch is treated as a redemption of the old scheme and a fresh purchase in the new one, even within the same AMC. It is a transfer, so capital gains can arise. The supplied rule records don't include the section that says this, so I can't cite a record for it.\n\nWhat the records cover, if the switch is from an equity-oriented fund:\n- Short-term gain (held under 12 months): taxed at 20% [R-111A-20].\n- Long-term gain (held over 12 months): taxed at 12.5% [R-112A-12.5], but only on gains above Rs 1,25,000 a year. That exemption is pooled across all your listed shares and equity funds [R-112A-EX-1.25L].\n- For units bought before 1 Feb 2018, grandfathering can raise your cost [R-112A-GF].\n\nThe records don't cover debt funds, hybrid funds, exit loads, or whether a particular switch is taxed differently. Check the scheme category before switching. A loss on the switch is not covered either."
+    },
+    "llm_hi": {
+     "correct": true,
+     "why": "Taxable switch, equity LTCG 12.5% over Rs 1.25 lakh, STCG 20%, debt at slab, Regular-to-Direct taxable, exit load all match reference.",
+     "answer": "Haan, capital gains tax lagega. Same AMC ke andar ek scheme se doosri scheme mein switch ko Income Tax Act mein \"transfer\" maana jata hai. Ye redemption plus fresh purchase jaisa treat hota hai. Isliye gain ya loss usi din realise hota hai.\n\nTax rate (23 July 2024 ke baad ke transfer par):\n- Equity-oriented fund: 12 month ya zyada hold kiya ho to LTCG 12.5% lagta hai. Ek financial year mein Rs 1.25 lakh tak ka LTCG exempt hai. 12 mahine se kam hold kiya ho to STCG 20% lagta hai.\n- Debt fund jo 1 April 2023 ke baad kharide gaye: gain slab rate se tax hota hai. Holding period se farq nahi padta.\n- Dusre non-equity funds mein holding period aur fund type ke hisaab se rules alag ho sakte hain.\n\nDhyan rakhein:\n- Exit load bhi lag sakta hai.\n- Same scheme ke Regular plan se Direct plan mein switch par bhi tax lagta hai.\n- Naye scheme ki holding period switch ki date se shuru hoti hai.\n- Loss ho to use set-off ya carry-forward kar sakte hain.\n\nAap fund ka type aur kitne time se hold kiya hai bata dein. Phir main tax ka andaza laga dunga."
+    },
+    "ts_hi": {
+     "correct": false,
+     "why": "Equity rates correct, but says nothing on debt funds, Regular-to-Direct, or IDCW. Also doubts the switch=transfer principle. Too incomplete.",
+     "answer": "Haan, lagega. Same AMC ke andar ek scheme se doosri scheme mein switch karna tax ki nazar se redemption + fresh purchase maana jata hai, yaani transfer hota hai. Isliye capital gain banta hai. Yeh general principle hai; is par rule store mein alag record nahi hai, isliye \"switch = transfer\" wala point records se confirm nahi kar sakta.\n\nAgar scheme equity-oriented hai, to rates records ke anusaar:\n- Short-term (12 mahine se kam hold): 20% [R-111A-20], section 111A.\n- Long-term (12 mahine ya zyada): 12.5% [R-112A-12.5], lekin sirf ₹1,25,000 se upar ke gains par; yeh limit saare listed shares aur equity funds ko milakar PAN level par hai [R-112A-EX-1.25L].\n- Agar 31 Jan 2018 se pehle kharida tha, to grandfathering lagegi: cost = actual cost aur (31 Jan 2018 FMV ya sale value mein se kam) mein se jo zyada ho [R-112A-GF].\n\nDebt/non-equity funds ke rates aur holding period ke liye records mein jaankari nahi hai, isliye wahan kuch nahi bata sakta. Exit load bhi alag lag sakta hai; woh bhi records mein nahi hai."
+    }
+   }
+  },
+  {
+   "id": "mf_007",
+   "category": "mutual_funds",
+   "question": "How is a Systematic Withdrawal Plan (SWP) from an equity mutual fund taxed? Is the entire withdrawal amount taxable?",
+   "reference": "No, the entire SWP withdrawal is NOT taxable. Only the capital gains component of each withdrawal is taxed. Each SWP withdrawal involves redeeming a certain number of units. The tax is calculated on the difference between the redemption value and the cost of acquisition of those specific units. (1) For equity-oriented funds: Units held for more than 12 months generate LTCG taxed at 12.5% (above th",
+   "inScope": false,
+   "route": "abstain/not_understood",
+   "rules": [],
+   "relabel": [],
+   "grades": {
+    "llm_en": {
+     "correct": true,
+     "why": "Only the gain is taxed, FIFO, 20% STCG, 12.5% LTCG above Rs 1.25L, no TDS for residents; matches.",
+     "answer": "No, the entire SWP withdrawal is not taxable. Each withdrawal is treated as a redemption of units. Only the capital gain portion is taxed, not the principal.\n\nHow it works:\n- Units are redeemed at the NAV on the withdrawal date. Cost is matched on a FIFO basis (oldest units first).\n- Gain = sale value minus the purchase cost of the units redeemed.\n- Units held up to 12 months: short-term capital gain (STCG), taxed at 20% (section 111A).\n- Units held more than 12 months: long-term capital gain (LTCG), taxed at 12.5% (section 112A). The first Rs 1.25 lakh of LTCG in a financial year is exempt, counting all equity LTCG together.\n- Plus surcharge and 4% cess as applicable.\n- No TDS for resident investors. You pay the tax yourself through advance tax and report it in the ITR.\n\nExample: Rs 50,000 withdrawn, of which Rs 30,000 is cost and Rs 20,000 is gain. Only the Rs 20,000 is taxed. Early in an SWP most of each withdrawal is principal, so the taxable share is small.\n\nThese rates apply to transfers on or after 23 July 2024. Check the current rates before filing. The date in my context is inconsistent (1 March 2026 versus 19 December 2026), so confirm which financial year you are in."
+    }
+   }
+  },
+  {
+   "id": "mf_008",
+   "category": "mutual_funds",
+   "question": "I'm retiring next month and have Rs 30 lakh in an equity mutual fund. I need regular monthly income from it. My advisor is recommending the IDCW option for monthly payouts. But a friend says Growth option with SWP is better. Who is right, and what are the tax implications of each?",
+   "reference": "SEBI mandated renaming 'Dividend' option to 'IDCW' (Income Distribution cum Capital Withdrawal) effective April 2021 to clarify that mutual fund dividends are not like company dividends — they are paid from the fund's own NAV, not from profits. Key differences: (1) Growth option: NAV rises as the fund generates returns. No payouts are made. Tax is triggered only on redemption, as capital gains. (2",
+   "inScope": false,
+   "route": "abstain/not_understood",
+   "rules": [],
+   "relabel": [],
+   "grades": {
+    "llm_en": {
+     "correct": true,
+     "why": "Growth with SWP is better; tax treatment matches. The Rs 10,000 IDCW TDS threshold is correct for FY26 (the reference's Rs 5,000 is outdated).",
+     "answer": "Your friend is mostly right: Growth with SWP is usually better, mainly for tax. IDCW: the full payout is taxed at your slab rate, with 10% TDS if IDCW exceeds Rs 10,000 a year. Payouts aren't guaranteed and come out of NAV, so they can return your own capital, which is still taxed. Growth with SWP: each withdrawal is a redemption and only the gain part is taxed. Units held over 12 months: LTCG at 12.5% on gains above Rs 1.25 lakh a year. Units held under 12 months: STCG at 20%. Example: a Rs 20,000 monthly SWP is Rs 2.4 lakh a year. If about 40% of that is gain (about Rs 96,000), the tax is nil. The same Rs 2.4 lakh as IDCW is fully added to your income. You also control the amount and timing. Switching from IDCW to Growth counts as a redemption and may be taxed. Confirm your cost basis and slab. The new Income Tax Act renumbers these sections from FY2026-27."
+    }
+   }
+  },
+  {
+   "id": "mf_009",
+   "category": "mutual_funds",
+   "question": "I just found out that my late father had mutual fund investments, but there is no nominee registered on the folios. The AMC says the folios are frozen and I cannot redeem. What are the SEBI rules on nomination, and what can I do to claim these investments as a legal heir?",
+   "reference": "SEBI has made nomination mandatory for mutual fund investments. Key rules: (1) SEBI circular of June 2022 (SEBI/HO/IMD/I DOF1/CIR/P/2022/74) mandated all existing mutual fund investors (individual holders, including joint holders) to either provide a nomination or explicitly opt out of nomination (by signing a declaration) by September 30, 2023 (deadline extended multiple times from the original M",
+   "inScope": false,
+   "route": "abstain/not_understood",
+   "rules": [],
+   "relabel": [],
+   "grades": {
+    "llm_en": {
+     "correct": false,
+     "why": "Says up to 10 nominees (reference: 3), calls nomination optional, and blames the freeze on death, not missing nomination or opt-out compliance.",
+     "answer": "Folios freeze when the AMC learns of the holder's death. You then need transmission to claim the units. SEBI nomination is optional: up to 10 nominees, or an opt-out declaration. With no nominee you can still claim as a legal heir. Send the death certificate, claim form, your KYC and bank proof. For small claims (I recall about ₹5 lakh per folio, so verify) SEBI's relaxed route needs only an indemnity bond, an affidavit and NOC or relinquishment from the other heirs. Larger claims usually need a probated Will, a succession certificate or letter of administration. Some AMCs accept a legal heir certificate. After the units are transmitted to you, you can redeem them. If the AMC delays, escalate via SEBI SCORES. Tax: inheritance isn't a taxable transfer (s.47(iii)). Your cost and holding period are your father's (s.49(1), s.2(42A)). Capital gains tax applies only when you redeem (s.111A, s.112A). Check the current threshold and document list with each AMC."
+    }
+   }
+  },
+  {
+   "id": "mf_010",
+   "category": "mutual_funds",
+   "question": "Should I invest in a New Fund Offer (NFO) of a mutual fund? Is the Rs 10 NAV of an NFO cheaper than buying an existing fund with a higher NAV?",
+   "reference": "The Rs 10 NAV of an NFO does NOT mean it is 'cheaper' or a better deal than an existing fund with a higher NAV. This is one of the biggest misconceptions in Indian mutual fund investing. Key facts: (1) NAV is simply the per-unit market value of the scheme's portfolio. A fund with NAV of Rs 500 is not 'expensive' — it means Rs 500 worth of assets back each unit. If you invest Rs 10,000 in a fund wi",
+   "inScope": false,
+   "route": "abstain/not_understood",
+   "rules": [],
+   "relabel": [],
+   "grades": {
+    "llm_en": {
+     "correct": true,
+     "why": "Correctly says low NAV isn't cheaper, with the unit-count logic, no track record, and new-strategy exception. Omits minor details but nothing wrong.",
+     "answer": "A Rs 10 NAV is not cheaper. NAV is just the fund's net asset value per unit. It isn't a price tag for value. If you put in Rs 10,000, you get 1,000 units at Rs 10 or 100 units at Rs 100. Your money buys the same share of the portfolio either way. Returns depend on the percentage change in NAV, not its level. A fund with a NAV of Rs 200 isn't \"expensive\".\n\nShould you invest in an NFO? Usually there's no special advantage.\n- An NFO has no track record. You can't check the fund's returns, how consistent it has been or how well the manager performs.\n- The money is deployed only after the offer closes. Existing funds are already invested.\n- Many NFOs copy existing schemes. Compare them with established funds in the same category.\n- Costs matter. Check the expense ratio, and compare the NFO's with that of similar funds.\n\nAn NFO can make sense if it offers a truly new strategy or asset class that you need and that existing funds don't cover. Otherwise, pick established funds with a 5-year or longer record, a low expense ratio and a consistent process.\n\nTax: gains are taxed the same way for NFOs and existing funds. The rules depend on whether the fund is equity-oriented or not, and on how long you hold it. Check the current rates under Sections 111A and 112A for equity funds. Debt-fund rules differ under Section 50AA. I haven't checked the latest rates.\n\nThis is general information, not personalised advice."
+    }
+   }
+  },
+  {
+   "id": "mf_011",
+   "category": "mutual_funds",
+   "question": "My financial advisor keeps pushing actively managed large-cap funds charging 1.8% expense ratio. But I read that a Nifty 50 index fund costs only 0.2%. I plan to invest Rs 1 lakh per month for 20 years. How much difference will this expense gap make to my final corpus? Is active management worth it in large-cap?",
+   "reference": "Index funds in India typically have an expense ratio of 0.10% to 0.50% for Direct plans, while actively managed equity funds charge 0.50% to 1.50% (Direct) or 1.00% to 2.25% (Regular), depending on AUM slab as per SEBI's TER regulations. Key points: (1) SEBI's TER limits (Circular of September 2018, amended October 2018): maximum TER for equity schemes starts at 2.25% for the first Rs 500 crore AU",
+   "inScope": false,
+   "route": "abstain/not_understood",
+   "rules": [],
+   "relabel": [],
+   "grades": {
+    "llm_en": {
+     "correct": true,
+     "why": "The SIP figures (₹8.98 cr vs ₹7.41 cr, gap ₹1.57 cr) check out. It concludes an index fund is the sensible large-cap default, as the reference does.",
+     "answer": "Assuming Rs 1 lakh invested at the start of each month for 20 years (Rs 2.4 cr invested) and the same 12% gross return, the Nifty 50 index fund (0.2% cost, 11.8% net) grows to about Rs 8.98 crore. The active large-cap fund (1.8% cost, 10.2% net) grows to about Rs 7.41 crore. The cost gap is about Rs 1.57 crore, roughly 17% of the final corpus, before tax. The active fund must beat the index by about 1.6% a year before costs, every year for 20 years, just to break even. SPIVA India data show most active large-cap funds trail the index over 5-10 years. Check whether the 1.8% is a regular plan with advisor commission, since a direct plan costs less. An index fund is the sensible default. This is general information, not personalised advice, and the 12% gross return is illustrative."
+    }
+   }
+  },
+  {
+   "id": "mf_012",
+   "category": "mutual_funds",
+   "question": "My father invested Rs 15 lakh in a gilt fund last year thinking it is completely risk-free since it invests in government securities. But I see the NAV has dropped 4% in the last 3 months. How is this possible if government bonds cannot default? Should he exit now?",
+   "reference": "Gilt funds invest a minimum of 80% of their corpus in government securities (G-Secs) across varying maturities, as per SEBI categorization norms (October 2017). There are two sub-categories: (a) Gilt Fund — invests across maturity spectrum, and (b) Gilt Fund with 10-year constant duration — invests in G-Secs such that the Macaulay duration of the portfolio is 10 years (plus/minus 2 years). Key poi",
+   "inScope": true,
+   "route": "answer/looked_up",
+   "rules": [
+    "R-50AA",
+    "R-112-12.5"
+   ],
+   "relabel": [
+    "50AA -> unverified"
+   ],
+   "grades": {
+    "llm_en": {
+     "correct": true,
+     "why": "Zero credit risk, interest-rate risk, slab-rate tax for debt funds all match. Minor looseness on the 12-month holding-period remark.",
+     "answer": "Gilt funds have no credit (default) risk, but they carry interest-rate risk. When market yields rise, existing bond prices fall, so the fund's NAV falls. Gilt funds, especially long-duration ones, hold bonds with long maturities, so a small rise in yields can cause a noticeable fall in NAV. A 4% drop in 3 months is plausible for a long-duration gilt fund. The loss is a mark-to-market fall. It is about Rs 60,000 on Rs 15 lakh, and only if the fall is measured against his cost.\n\nShould he exit? Not automatically. Selling now locks in the loss. Points to check:\n1. Fund type and duration. Is it a 10-year constant maturity fund or a dynamic gilt fund? His horizon should be at least as long as the fund's duration.\n2. His time horizon. If he can hold 3 years or more, NAV usually recovers when yields stabilise or fall, and the fund's yield (accrual) keeps adding to returns.\n3. Tax. Units held under 12 months are short-term. Debt fund gains are taxed at slab rate. Check the exact holding period before selling.\n4. Needs. If he needs this money within 1-2 years, shifting to a shorter-duration fund, a bank FD or a short-term gilt fund may suit him better.\n\nI haven't checked the specific fund's duration or current yields. Share the fund name and his time horizon, and a SEBI-registered advisor can help you decide."
+    },
+    "ts_en": {
+     "correct": false,
+     "why": "Risk explanation is fine, but it doubts that Section 50AA applies to gilt funds and offers a 12.5% LTCG alternative. The reference says slab rate.",
+     "answer": "Gilt funds have no default (credit) risk, but they do have interest-rate risk. When market yields rise, existing bond prices fall, and the fund's NAV is marked to market daily. Gilt funds often hold long-duration bonds, so a rise in yields of about 0.5 percentage points can cut the NAV by roughly 4% if the duration is around 8 years. So a 4% fall in 3 months is possible, and it is a mark-to-market loss, not a default. It can reverse if yields fall. It is also not \"risk-free\".\n\nShould he exit? I can't say from the data given. It depends on:\n- his time horizon (gilt funds suit holding for about the fund's duration)\n- the fund's duration\n- his need for the money\n- his view on interest rates\n\nDon't sell in a panic. Selling locks in the loss.\n\nTax: the records say a purchase on or after 1 Apr 2023 is taxed under section 50AA, with every gain short-term at slab rates and no indexation [R-50AA]. That applies only if the fund counts as a \"specified mutual fund\". The records don't say whether a gilt fund does, so I can't confirm it. If the fund is not covered by that rule, the records give 12.5% without indexation after 24 months [R-112-12.5]. The \"last year\" purchase would be under 24 months in either case. Please check the fund's classification and his tax slab before he decides."
+    },
+    "llm_hi": {
+     "correct": true,
+     "why": "Matches on credit vs interest-rate risk and slab-rate tax for post-April 2023 purchases. Loss set-off and 8-year carry-forward are accurate.",
+     "answer": "Gilt fund mein default (credit) risk nahi hota, lekin interest-rate risk hota hai. Jab bond yields badhte hain, purane bonds ka price girta hai, isliye NAV girta hai. Fund jitna long-duration hai (jaise 10-yr gilt fund), utna zyada jhatka lagta hai. 4% ka fall Rs 15 lakh par lagbhag Rs 60,000 ka paper loss hai.\n\nAbhi exit karna zaroori nahi hai. Bechne se loss pakka ho jaata hai. Agar papa fund ki duration jitna time ruk sakte hain, toh accrual (YTM) se aksar recovery ho jaati hai. Ye dekhein: fund ki modified duration aur YTM, papa ko paise kab chahiye, aur exit load.\n\nExit tab sochein jab paise 1-2 saal mein chahiye ya itna utaar-chadhaav unke liye theek nahi. Tab short-duration fund, FD ya target-maturity fund dekh sakte hain.\n\nTax: Apr 2023 ke baad kharide debt fund ke gains slab rate par taxed hote hain. Loss short-term capital loss banega. Use dusre capital gains se set off kar sakte hain aur 8 saal carry forward kar sakte hain. Ye general jaankari hai, personal advice nahi."
+    },
+    "ts_hi": {
+     "correct": true,
+     "why": "Correct on interest-rate risk, no credit risk, and Section 50AA slab-rate tax. Says the fund is wrong for short-term money.",
+     "answer": "NAV girne ka kaaran interest-rate risk hai, default risk nahi. Gilt fund mein credit risk lagbhag zero hota hai, par bond prices aur yields ulte chalte hain. Yield badhti hai to bond price girta hai. Fund ki duration jitni lambi, utna bada gira. Yeh mark-to-market girawat hai. Aap bechoge tabhi loss pakka hoga. Hold karne par, agar rates sthir rahein ya girein, NAV recover ho sakta hai.\n\nExit karna hai ya nahi, yeh papa ke time horizon par depend karta hai. Agar horizon fund ki duration se lamba hai, to hold karna aam taur par theek hai. Agar paisa jaldi chahiye, to gilt fund galat product tha.\n\nTax: records ke hisaab se yeh purchase date par depend karta hai. Agar units 1 Apr 2023 ke baad kharide, to gain short-term hai aur slab rate par tax lagta hai [R-50AA]. Papa ne \"pichle saal\" kharida, to yahi lagu hoga. Abhi NAV neeche hai, to shayad gain hi nahi hai. Loss ka set-off ya carry-forward rules records mein nahi hain, isliye main usse nahi bata sakta. Fund ki duration aur exit load bhi records mein nahi hain. Unhe factsheet mein dekhein.\n\nYeh personalised advice nahi hai."
+    }
+   }
+  },
+  {
+   "id": "mf_013",
+   "category": "mutual_funds",
+   "question": "How are international/global mutual funds taxed in India after the 2023 changes? Can I still invest in US-focused funds through Indian mutual funds?",
+   "reference": "International/global mutual funds face two major issues post-2023: (1) TAXATION: Since these funds have less than 65% domestic equity exposure, they fall under Section 50AA (inserted by Finance Act 2023). For units purchased on or after April 1, 2023, ALL gains regardless of holding period are taxed at the investor's income tax slab rate. No indexation, no LTCG benefit. This is the same treatment ",
+   "inScope": false,
+   "route": "abstain/not_understood",
+   "rules": [],
+   "relabel": [
+    "50AA -> unverified"
+   ],
+   "grades": {
+    "llm_en": {
+     "correct": false,
+     "why": "Contradicts the reference, which says Sec 50AA slab-rate tax applies to international funds. The candidate says the 2024 Budget narrowed 50AA and gives 12.5% LTCG after 24 months.",
+     "answer": "Under the 2023 change (Sec 50AA), international funds bought from 1 Apr 2023 were taxed at slab rates, whatever the holding period. The 2024 Budget narrowed 50AA to funds holding over 65% in debt. Overseas-equity funds and FoFs are now generally taxed as non-equity funds. I'm not fully sure of the effective date, so check it before filing.\n\n- Unlisted FoF units sold within 24 months: short-term gain at your slab rate.\n- Unlisted FoF units sold after 24 months: long-term gain at 12.5%, with no indexation.\n- Exchange-listed international ETFs: the long-term threshold is 12 months, and the rate is 12.5%.\n- Units bought before April 2023 may follow older rules.\n\nYes, you can still invest, but with limits. SEBI and RBI cap overseas investment at $7bn industry-wide, $1bn for ETFs and $1bn per AMC. Many US-focused funds have paused or limited fresh SIPs and lump sums, and some reopen intermittently. Check each AMC. Direct US investing under LRS is the alternative. It brings TCS and Schedule FA reporting."
+    }
+   }
+  },
+  {
+   "id": "mf_014",
+   "category": "mutual_funds",
+   "question": "How are Fund of Funds (FoFs) taxed in India? Is the taxation different from directly investing in the underlying fund?",
+   "reference": "Fund of Funds (FoFs) in India have a distinctly unfavorable tax treatment compared to directly investing in the underlying funds. Key rules for FY 2025-26: (1) Domestic equity FoFs (FoFs that invest in equity-oriented mutual fund schemes): Even though the underlying funds are equity-oriented, the FoF itself is classified as a non-equity fund for tax purposes because it does not directly hold 65% e",
+   "inScope": false,
+   "route": "abstain/out_of_scope",
+   "rules": [],
+   "relabel": [
+    "50AA -> unverified"
+   ],
+   "grades": {
+    "llm_en": {
+     "correct": false,
+     "why": "Contradicts the reference: it taxes equity-oriented FoFs as equity and gold/international FoFs at 12.5% LTCG after 24 months, not slab rate under 50AA.",
+     "answer": "An FoF is taxed by what it holds, not by the fact that it's an FoF. Rates below apply to sales on or after 23 July 2024.\n\n1. **Equity-oriented FoF.** It qualifies if it puts at least 90% in an underlying fund that itself holds at least 90% in domestic equity. Gains up to 12 months are STCG at 20%. Gains after 12 months are LTCG at 12.5% on the amount above ₹1.25 lakh a year.\n2. **Debt FoF** (more than 65% in debt funds), bought after 1 April 2023. Gains are taxed at your slab rate, whatever the holding period.\n3. **Other FoFs** (international, gold, or hybrid mixes). Holding for 24 months or less is STCG at slab rate. Holding for more than 24 months is LTCG at 12.5% with no indexation.\n\n**Versus the underlying fund:**\n- An equity FoF is taxed the same as holding the equity fund directly.\n- A gold or international FoF has the 24-month threshold. A listed ETF on the same asset needs only 12 months.\n- Switches the FoF makes between underlying funds aren't taxed in your hands. Your own switches between funds are.\n- Expenses are charged twice, at the FoF and at the underlying fund.\n\nCheck the FoF's asset mix. The new Income-tax Act 2025 applies from 1 April 2026 and renumbers the sections. I expect the rates to stay the same, but I haven't checked."
+    }
+   }
+  },
+  {
+   "id": "mf_015",
+   "category": "mutual_funds",
+   "question": "I have investments in a debt mutual fund that recently saw one of its holdings downgraded to junk status. The fund house says they have created a 'segregated portfolio'. What does that mean for me? Will I lose my money? Can I still redeem my other units?",
+   "reference": "Side pocketing (segregated portfolio) is a mechanism introduced by SEBI in December 2018 (Circular SEBI/HO/IMD/DF2/CIR/P/2018/160) to protect mutual fund investors when a debt instrument in the portfolio faces a credit event. Key SEBI rules: (1) A credit event is defined as downgrade of a debt instrument to 'below investment grade' (below BBB-) or actual default. (2) Upon a credit event, the AMC's",
+   "inScope": false,
+   "route": "abstain/out_of_scope",
+   "rules": [],
+   "relabel": [],
+   "grades": {
+    "llm_en": {
+     "correct": true,
+     "why": "Matches the core mechanics: below-BBB- trigger, units in both portfolios, main fund redeemable, listing, recoveries paid out. Tax and cost split are reasonable.",
+     "answer": "A segregated portfolio (side-pocketing, SEBI circular Dec 2018) separates the downgraded/defaulted paper from the rest of the fund. You don't lose your money by default, but the side-pocketed part is at risk.\n\nWhat happens:\n- Each investor gets units in the new segregated fund, equal to their holding in the main fund on the cut-off date. Unit count is 1:1.\n- The main fund continues with the good assets. You can redeem those units at the normal NAV.\n- The segregated units can't be redeemed. They may be listed on an exchange, but trading is usually thin and at a deep discount.\n- Recoveries from the bad paper are paid out to you as they come in. Recovery may be partial, full, or nil.\n\nConditions: it applies only when a holding is downgraded to below investment grade (below BBB-) and the AMC's trustees approve it. It is allowed only for open-ended debt schemes. Check your AMC's notice and your statement for the segregated units.\n\nTax: Check with a tax adviser. Cost of acquisition is split between the two portfolios in proportion to NAV. The holding period carries over from the original units.\n\nNext steps: Read the AMC's notice, check the cut-off NAV and the split, and decide whether to stay in the main fund based on its remaining credit quality."
+    }
+   }
+  },
+  {
+   "id": "mf_016",
+   "category": "mutual_funds",
+   "question": "How do liquid mutual funds compare with savings bank accounts in terms of returns and taxation in FY 2025-26? Is it better to park emergency funds in liquid funds?",
+   "reference": "Comparison of liquid funds vs savings accounts for FY 2025-26: (1) RETURNS: Liquid funds have historically returned 6.0%-7.5% annualized (as of FY 2025-26, typically around 7.0-7.2%). Savings account interest is 2.50%-3.50% for major banks (SBI: 2.70%, HDFC: 3.00%, some small finance banks offer 6-7%). (2) TAXATION — Liquid Funds (post-April 2023): All gains are taxed at the investor's income tax ",
+   "inScope": true,
+   "route": "answer/looked_up",
+   "rules": [
+    "R-50AA",
+    "R-112-12.5"
+   ],
+   "relabel": [
+    "50AA -> unverified"
+   ],
+   "grades": {
+    "llm_en": {
+     "correct": true,
+     "why": "Rates, slab taxation, 80TTA/80TTB limits, T+1, instant redemption, DICGC all match reference; emergency split reasonable. 80TTA old-regime note is accurate.",
+     "answer": "Returns: Savings accounts typically pay about 2.5–4% (some small/private banks up to ~6–7% on large balances). Liquid funds have recently yielded roughly 6–7%, though not guaranteed, and the figure varies with rates. They invest in debt and money-market paper of up to 91 days.\n\nTax (FY 2025-26): Savings interest is taxed at your slab rate. A deduction of up to ₹10,000 is available under 80TTA (₹50,000 for seniors under 80TTB), but only under the old regime. Liquid funds bought after 1 April 2023 are treated as specified mutual funds. Gains, whether short or long term, are taxed at your slab rate with no indexation. Tax is due only when you redeem, so you control when it falls.\n\nEmergency fund: Keep 1–2 months of expenses in the savings account for instant access. Put the rest of 6 months' expenses in a liquid fund. Liquid funds usually pay out in one business day. Some offer instant redemption of up to ₹50,000 or 90% of the balance, whichever is lower. They carry small NAV and credit risk, there is no deposit insurance (unlike DICGC's ₹5 lakh cover for banks), and redemption isn't instant on holidays. Choose a large fund with high-quality holdings.\n\nBecause of the slab-rate taxation, the post-tax edge is mostly the higher pre-tax yield. Verify current rates and rules, as my details may be dated."
+    },
+    "ts_en": {
+     "correct": false,
+     "why": "Declines to give savings rates, 80TTA/80TTB, and yields; omits key figures from reference. Only 50AA covered, so incomplete comparison.",
+     "answer": "**Taxation (covered by records):** Liquid funds are debt funds. Units bought on or after 1 Apr 2023 get no long-term treatment. Every gain is short-term, taxed at your slab rate, with no indexation [R-50AA]. The 12.5% long-term rate (after 24 months) [R-112-12.5] therefore doesn't help liquid funds bought now. R-112-12.5 is a general debt rule, and R-50AA overrides it for these units. So the tax on a liquid fund gain is about the same as on savings interest, which is also taxed at slab rate. Gains are taxed only when you redeem.\\n\\n**Not covered by the records:** I have no record for savings account interest tax, including the section 80TTA/80TTB deduction. I also have no record for current savings or liquid fund yields, exit loads, or the tax rules for liquid funds bought before April 2023. I won't guess figures for these.\\n\\n**Emergency fund:** Taxation gives liquid funds no edge over savings accounts [R-50AA]. Any advantage would come from yield, which I can't verify from these records. Check current rates. Also check redemption time, exit load and fund risk. Liquid funds aren't bank deposits. A common approach is to keep a few months of expenses in a savings account or sweep-in FD for instant access. You could put the rest in a liquid fund."
+    },
+    "llm_hi": {
+     "correct": true,
+     "why": "Returns, Sec 50AA, 80TTA ₹10,000/80TTB ₹50,000, T+1, ₹50,000 instant redemption, no DICGC all consistent with reference.",
+     "answer": "Dono par tax slab rate se lagta hai (FY 2025-26), lekin tareeka alag hai.\n\n**Savings account:** Interest ~2.5–4% (kuch banks/small finance banks 5–7%). Interest \"Income from other sources\" mein slab rate par taxable. Section 80TTA (non-senior) mein ₹10,000 tak ki deduction (old regime mein hi); senior citizens ke liye 80TTB mein ₹50,000. New regime mein 80TTA/80TTB nahi milta. Bank TDS sirf ₹10,000 (senior ₹50,000) se upar FD/RD interest par kaat'ta hai.\n\n**Liquid fund:** Returns generally ~6–7% (yield ke hisaab se badalte hain, guaranteed nahi). Apr 2023 ke baad debt funds ke gains par hamesha slab rate se tax lagta hai (Sec 50AA), chahe kitne bhi time rakho — LTCG benefit nahi. Tax tab lagta hai jab redeem karo (gain tabhi realise hota hai).\n\n**Farak:** Liquid fund ka pre-tax return aksar savings se 2–3% zyada hota hai, aur tax sirf redemption par. Lekin savings par 80TTA (old regime) ka chhota fayda hai.\n\n**Emergency fund:** Behtar approach: 1–2 mahine ka kharch savings account mein (turant access), baaki liquid fund mein. Liquid fund mein T+1 redemption hota hai (kuch fund instant redemption ~₹50,000 tak dete hain), market/credit risk kam hai par zero nahi, aur DICGC insurance nahi hai. Mujhe aapki tax regime ya slab pata nahi, isliye post-tax fark slab par nirbhar karega. Current rates apne fund/bank se verify karein."
+    },
+    "ts_hi": {
+     "correct": false,
+     "why": "Refuses to give returns, 80TTA/80TTB figures and savings rates; hedges on 50AA applicability. Lacks key facts and figures.",
+     "answer": "Tax: Liquid fund ke units 50AA ke under aate hain agar 1 Apr 2023 ke baad kharide gaye [R-50AA]: har gain short-term maana jata hai, slab rate par tax, indexation nahi. Isliye holding period kitna bhi ho, 12.5% LTCG wala rule [R-112-12.5] (24 mahine ke baad) in units par lagu nahi hota. Records mein liquid fund ko specifically \"debt_specified\" nahi kaha gaya, par ye sabse nazdeeki rule hai; is classification ko apne fund ke hisaab se confirm karein.\n\nSavings account: interest ka tax rate, 80TTA/80TTB deduction limit, aur TDS threshold ke records mere paas nahi hain, isliye main un figures ko nahi bata sakta. Savings interest bhi normally slab rate par hi tax hota hai, par ye records se confirm nahi hota.\n\nReturns: liquid fund aur savings account ke actual returns records mein nahi hain, isliye compare nahi kar sakta.\n\nEmergency fund: records se tax ke mamle mein koi bada fayda nahi dikhta, dono slab rate par. Liquidity, exit load aur returns ke aadhar par faisla karein."
+    }
+   }
+  },
+  {
+   "id": "mf_017",
+   "category": "mutual_funds",
+   "question": "I need to accumulate Rs 25 lakh by 2030 for my daughter's college education. My CA suggested a target maturity fund maturing around 2030 instead of a regular debt fund or FD. What exactly are target maturity funds, and why might they be better than a regular debt fund for a goal like this?",
+   "reference": "Target Maturity Funds (TMFs) are open-ended or close-ended debt schemes that invest in bonds maturing on or before a specific target date, providing return visibility. Key features: (1) STRUCTURE: TMFs invest in government securities (G-Secs), state development loans (SDLs), or PSU bonds that mature on or before the fund's target maturity date. As the bonds mature, proceeds are reinvested in simil",
+   "inScope": true,
+   "route": "answer/looked_up",
+   "rules": [
+    "R-50AA",
+    "R-112-12.5"
+   ],
+   "relabel": [
+    "50AA -> unverified"
+   ],
+   "grades": {
+    "llm_en": {
+     "correct": true,
+     "why": "Structure, falling duration, YTM predictability, low cost, slab-rate tax with no indexation all match; expense range 0.1–0.4% is close.",
+     "answer": "Target maturity funds (TMFs) are open-ended index debt funds that hold a basket of bonds (G-secs, SDLs, PSU bonds) maturing close to the fund's target date, and hold them to maturity. Examples are Bharat Bond ETF/FoF and CPSE/SDL/G-sec index funds 2030.\n\nWhy they can suit your 2030 goal:\n1. Lower interest-rate risk at the horizon: the fund's duration shrinks as 2030 nears. It matches your time frame, whereas a regular fund's duration stays roughly constant, so its NAV can swing with rates when you redeem.\n2. Predictable returns: the starting yield to maturity (YTM) roughly approximates your return if you hold to maturity, before expenses and small tracking error. A regular fund has no such anchor.\n3. Low cost: passive, so expense ratios are typically about 0.1–0.4%.\n4. High credit quality: mostly government or PSU papers.\n5. Tax: since April 2023, debt funds are taxed at your slab rate with no indexation, regardless of holding period. So TMFs have no tax edge over regular debt funds, and an FD is taxed the same way. The TMF's edge is rate-risk control and cost.\n\nCaveats:\n- The return isn't guaranteed. Interim NAV moves, tracking error and reinvestment of coupons all matter.\n- Exit before maturity can mean a gain or a loss.\n- Check that the maturity falls before you need the money. Pick a fund maturing in early or mid 2030 or earlier, not late 2030.\n- Check the YTM, and compare it with FD rates after tax.\n- Use a lump sum or SIP. Whether you can reach Rs 25 lakh depends on your corpus, the YTM and the years left. Today is 1 March 2026, so you have about 4 years.\n\nPlease check current YTMs, fund availability and the maturity dates on the fund factsheets. I haven't looked up live data here. This is general information, not personalised advice."
+    },
+    "ts_en": {
+     "correct": true,
+     "why": "Core features are right. It concludes slab-rate tax under 50AA with no indexation, though it hedges on classification. 12.5% LTCG is rightly excluded.",
+     "answer": "A target maturity fund (TMF) is a passively managed open-ended debt fund (index fund or ETF) that holds bonds (G-secs, SDLs, PSU bonds) maturing close to a fixed year, e.g. 2030. The fund winds up at that date. This is general product knowledge; the rule records don't cover it.\n\nWhy it can suit a 2030 goal:\n- Lower interest-rate risk at the end: as bonds approach maturity, price volatility shrinks. A regular debt fund holds a rolling maturity, so its value on your date depends on prevailing yields.\n- Predictable yield: if held to maturity, your return is roughly the portfolio yield at purchase, before expenses. This is indicative, not guaranteed.\n- Low cost, high-quality holdings, and no manager bets.\n- Not fixed like an FD: interim NAVs fluctuate, and there is some credit and tracking risk.\n\nTax: the records cover only part of this. Under [R-50AA], debt fund units bought on or after 1 Apr 2023 have every gain treated as short-term, taxed at slab rates, with no indexation. I'm assuming a TMF counts as a specified debt fund, which you should confirm. That would apply equally to a regular debt fund, so tax isn't an advantage. [R-112-12.5] (12.5% long-term, no indexation, 24 months) would not apply to such units. Please confirm the classification with your CA.\n\nSizing the monthly investment needs your timeline and expected yield. I can't give those figures from the records."
+    },
+    "llm_hi": {
+     "correct": true,
+     "why": "Matches on structure, duration, YTM and Sec 50AA slab taxation. The 7%, 4-year figure of about Rs 19 lakh is correct.",
+     "answer": "Target maturity fund (TMF) ek passive debt fund/ETF hota hai. Ye ek index track karta hai, jaise G-Sec, SDL ya AAA PSU bonds. Fund ki ek fixed maturity date hoti hai, jaise 2030. Saare bonds usi date ke aas-paas mature hote hain.\n\nGoal ke liye ye better kyun ho sakta hai:\n- Aap maturity tak hold karein to interest-rate risk kam hota jaata hai, kyunki duration maturity ke saath ghatti hai. Regular debt fund ki duration lagbhag constant rehti hai.\n- Kharidte waqt ka YTM lagbhag indicative return deta hai. Ye guaranteed nahi hai.\n- Expense ratio kam hota hai, aur credit quality zyada transparent hoti hai.\n\nLimits:\n- Beech mein NAV upar-neeche ho sakta hai.\n- Tracking error ho sakta hai.\n- Tax benefit nahi hai. 1 April 2023 ke baad ke debt funds ke gains slab rate par tax hote hain (Sec 50AA), FD ki tarah.\n- Saara gain maturity wale saal mein redeem hota hai, to us saal ka tax zyada ho sakta hai.\n\nUdaharan: 7% YTM par, 4 saal mein Rs 25 lakh ke liye lagbhag Rs 19 lakh abhi chahiye (pre-tax). Invest karne se pehle current YTM check karein."
+    },
+    "ts_hi": {
+     "correct": false,
+     "why": "It doesn't confirm that TMF gains are taxed at slab rate under 50AA. It leaves open the 12.5% LTCG rate, which is materially unresolved against the reference.",
+     "answer": "Target maturity fund (TMF) ek passive debt fund hota hai jo ek fixed maturity date (jaise 2030) tak chalta hai. Ye us date tak mature hone wale bonds/G-secs/SDLs kharidta hai aur maturity tak hold karta hai. Isliye is par yield-to-maturity (YTM) kharidte waqt lagbhag locked rehti hai (credit default aur reinvestment risk ko chhodkar).\n\nGoal (2030, Rs 25 lakh) ke liye regular debt fund se behtar kyun:\n1. Maturity goal se match hoti hai, isliye interest-rate risk time ke saath kam hota hai. Regular fund ki duration constant rehti hai, to 2030 mein rate badhne par NAV girne ka risk rehta hai.\n2. Return ka andaza pehle se lagta hai, jo fixed target ke liye useful hai.\n3. Index fund hone se expense ratio aam taur par kam hota hai, aur portfolio transparent hota hai.\n4. Fund manager ke rate-call ka risk nahi hota.\n\nTax: records ke mutabik [R-50AA] ke tahat 1 Apr 2023 ke baad kharide specified debt fund units ka har gain short-term mana jata hai, slab rate par tax, indexation nahi. Lekin ye record ye nahi batata ki TMF is category mein aata hai ya nahi, aur [R-112-12.5] ka 12.5% long-term rate (24 mahine) un units par lagta hai jo [R-50AA] mein nahi aate. Is liye TMF par exact tax CA se confirm karein. Slab rates, FD ka tax, aur 2030 ke baad ke rules in records mein nahi hain.\n\nYe SEBI/AMC details nahi, general jaankari hai; rate, expense aur portfolio quality kharidne se pehle check karein. Rs 25 lakh ki guarantee nahi hai."
+    }
+   }
+  },
+  {
+   "id": "mf_018",
+   "category": "mutual_funds",
+   "question": "My mutual fund distributor moved my SIP from a 'multi-cap fund' to a 'flexi-cap fund' 2 years ago saying SEBI changed the rules. I never understood what happened. Why did SEBI force this change, and does it matter for my returns whether I'm in multi-cap or flexi-cap?",
+   "reference": "SEBI created the flexi-cap category in November 2020 (Circular SEBI/HO/IMD/DF3/CIR/P/2020/228) as a distinct category from multi-cap, following its September 2020 mandate that changed multi-cap fund rules. Key differences: (1) MULTI-CAP FUND: Must invest a minimum of 25% each in large-cap, mid-cap, and small-cap stocks. This means at least 75% is mandatorily allocated across all three caps, with t",
+   "inScope": false,
+   "route": "abstain/not_understood",
+   "rules": [],
+   "relabel": [],
+   "grades": {
+    "llm_en": {
+     "correct": true,
+     "why": "Matches 25% each multi-cap, flexi-cap 65% equity, no cap split, tax 20% STCG and 12.5% LTCG above 1.25L. Notes timing discrepancy sensibly.",
+     "answer": "SEBI's Sept 2020 circular made multi-cap funds hold at least 25% each in large, mid and small caps (75% in total), because many \"multi-cap\" funds were mostly large-cap. Funds that wanted to keep a large-cap tilt converted to the new flexi-cap category, which has no market-cap split and a 65% minimum in equity. Neither category has a built-in return advantage. Multi-cap funds have a forced, larger mid and small-cap share, so they are usually more volatile. Flexi-cap returns depend on the manager's allocation calls. Compare each fund's 5–10 year record, expense ratio and portfolio mix. The rule change was in 2020–21, not two years ago, so ask why your switch happened later. A switch of existing units counts as a sale and can trigger capital gains tax: 20% short-term, and 12.5% long-term above ₹1.25 lakh. Also check whether you're in a regular plan, where the distributor earns a commission."
+    }
+   }
+  },
+  {
+   "id": "mf_019",
+   "category": "mutual_funds",
+   "question": "I just received Rs 40 lakh from a property sale and don't need it for 2 weeks until I reinvest. Where should I park this — savings account, liquid fund, or overnight fund? Which is safest, gives the best returns, and allows instant withdrawal?",
+   "reference": "Overnight funds are the safest category of mutual funds as per SEBI categorization (October 2017 circular). Key details: (1) INVESTMENT MANDATE: They invest in overnight securities — debt instruments with a maturity of just 1 business day. This includes Tri-Party Repo (TREPS), Collateralized Borrowing and Lending Obligations (CBLO — now merged into TREPS), and reverse repo transactions. These are ",
+   "inScope": false,
+   "route": "abstain/out_of_scope",
+   "rules": [],
+   "relabel": [
+    "50AA -> unverified"
+   ],
+   "grades": {
+    "llm_en": {
+     "correct": true,
+     "why": "Recommends overnight fund; T+1, slab tax, returns ~5.5-6.5%, instant limit 50,000 consistent with reference. Extra caveats fine.",
+     "answer": "For a 2-week parking period, an overnight fund is the best fit for most people. A liquid fund is a close second. Treat the yields below as approximate, because they change with rates.\n\n**Safety:** All three are very safe.\n- Overnight funds hold only 1-day repo/TREPS paper, so they have almost no credit or interest-rate risk.\n- Liquid funds hold paper of up to 91 days. They carry slightly more risk, but good ones are high quality.\n- A savings account is covered by DICGC insurance only up to Rs 5 lakh per bank. Rs 40 lakh would be mostly uninsured, though large banks are very safe in practice.\n\n**Returns:** Overnight and liquid funds yield roughly 5.5-6.5% a year. Savings accounts pay about 2.5-3.5% at large banks. Over 2 weeks, Rs 40 lakh earns about Rs 8,000-9,000 in a fund. In a savings account it earns about Rs 4,000-5,000.\n\n**Withdrawal:**\n- Savings account: instant.\n- Overnight and liquid funds: redemption normally credits on T+1, which means the next working day. Some liquid funds offer instant redemption of up to Rs 50,000 or 90% of the holding, whichever is lower. So it isn't truly instant for Rs 40 lakh. Plan for a 1-day lag and avoid weekends and holidays.\n\n**Tax:** Debt fund gains are taxed at your slab rate, whatever the holding period. Interest from a savings account is also taxed at slab rate, with a Rs 10,000 deduction under 80TTA.\n\n**Capital gains:** If this is a long-term capital gain on property, you may be able to claim an exemption under Section 54 or 54EC. Section 54 needs reinvestment in a house, and 54EC needs bonds within 6 months. The timing matters, so check this before you reinvest. If you can't buy by the return due date, use the Capital Gains Account Scheme.\n\n**Practical split:** Put most of it in an overnight fund. Keep a small amount, such as Rs 1-2 lakh, in your savings account for instant needs. Buy through a direct plan from a large AMC."
+    }
+   }
+  },
+  {
+   "id": "mf_020",
+   "category": "mutual_funds",
+   "question": "I want to start investing in mutual funds for the first time. I downloaded Groww and Zerodha apps but they are asking for KYC. I only have Aadhaar and PAN — is that enough? Also, what is this CKYC thing, and will I have to do separate KYC for each app?",
+   "reference": "KYC (Know Your Customer) is mandatory for all mutual fund investments in India, governed by SEBI KYC norms and PMLA (Prevention of Money Laundering Act). Key requirements for FY 2025-26: (1) DOCUMENTS NEEDED: PAN card (mandatory for investments above Rs 50,000; PAN-exempt KYC available for investments up to Rs 50,000 per year per mutual fund), valid address proof (Aadhaar, passport, voter ID, driv",
+   "inScope": false,
+   "route": "abstain/not_understood",
+   "rules": [],
+   "relabel": [],
+   "grades": {
+    "llm_en": {
+     "correct": true,
+     "why": "Aadhaar+PAN suffice, CKYC 14-digit KIN via CERSAI, KRAs reused across apps. Omits Rs 50,000 eKYC cap, but not materially wrong.",
+     "answer": "Yes, Aadhaar and PAN are generally enough for a first-time investor. Details:\n\n1) Documents: PAN (mandatory), Aadhaar (identity and address proof), a bank account (cancelled cheque or account details, verified via a ₹1 penny-drop or UPI), a mobile number linked to Aadhaar for OTP, and often a selfie. Your PAN must be linked to Aadhaar and be operative.\n\n2) CKYC: the Central KYC Registry (CERSAI) stores your KYC once and gives you a 14-digit CKYC number (KIN). Regulated entities can fetch your details instead of asking for all documents again.\n\n3) Separate KYC per app? Not a full one. Mutual funds use SEBI-registered KRAs (CAMS KRA, CVL, NDML and others). If your KYC is already \"validated/registered\" with any KRA, Groww and Zerodha can fetch it. If this is your first KYC, you complete it once (Aadhaar e-KYC OTP or DigiLocker) on the first app. The second app will usually just fetch it, though it may ask for some confirmations or a re-verification of your bank account. Zerodha's Coin and Groww are both direct-plan platforms, and KYC is free.\n\nTip: you only need one app to start. Check your KYC status on a KRA website using your PAN."
+    }
+   }
+  },
+  {
+   "id": "recent_003",
+   "category": "recent_changes",
+   "question": "What is the standard deduction available to salaried individuals under the new income tax regime in India?",
+   "reference": "Under the new income tax regime (default regime under Section 115BAC), salaried individuals are entitled to a standard deduction of Rs 75,000 per financial year, effective from FY 2024-25. This was increased from Rs 50,000 in the Union Budget 2024-25.",
+   "inScope": true,
+   "route": "answer/looked_up",
+   "rules": [
+    "R-16IA-75K"
+   ],
+   "relabel": [
+    "115BAC -> 202"
+   ],
+   "grades": {
+    "llm_en": {
+     "correct": true,
+     "why": "Rs 75,000, raised from Rs 50,000 in Budget 2024. Family pension Rs 25,000 and the 87A Rs 12 lakh details are accurate.",
+     "answer": "Under the new tax regime (Section 115BAC), salaried individuals and pensioners get a standard deduction of ₹75,000. This applies from FY 2024-25 (AY 2025-26). Budget 2024 raised it from ₹50,000. The ₹75,000 continues for FY 2025-26 (AY 2026-27).\n\nUnder the old regime, the standard deduction stays at ₹50,000.\n\nFor family pensioners, the deduction against family pension is separate. It is the lower of 1/3 of the pension or ₹25,000 under the new regime.\n\nThe new regime also has a Section 87A rebate. For FY 2025-26, income up to ₹12 lakh is effectively tax-free. For salaried taxpayers, that works out to about ₹12.75 lakh after the standard deduction. Special-rate income such as capital gains is excluded from this rebate.\n\nI didn't look this up in a live source. This comes from my own knowledge of the Finance Acts. Please check it against the latest Income Tax Department notifications, particularly for the new Income-tax Act, 2025, which takes effect from 1 April 2026."
+    },
+    "ts_en": {
+     "correct": true,
+     "why": "States Rs 75,000 under new regime from FY 2024-25; old regime Rs 50,000 is correct.",
+     "answer": "Under the new tax regime, the standard deduction for salaried individuals is Rs 75,000 [R-16IA-75K]. It comes from section 16(ia) of the Income-tax Act, 1961. It has applied since FY 2024-25, and the record's effective period (2024-04-01 to 2026-03-31) covers FY 2025-26. The record's status is \"enacted\". For comparison, the same record lists Rs 50,000 under the old regime [R-16IA-75K]. The records don't cover other points, such as pensioner or family-pension deductions, or any change from FY 2026-27 onward. I haven't stated anything on those."
+    },
+    "llm_hi": {
+     "correct": true,
+     "why": "Rs 75,000 raised from Rs 50,000, effective FY 2024-25. Old regime Rs 50,000 and family pension limit are correct.",
+     "answer": "New tax regime (Section 115BAC) mein salaried individuals aur pensioners ko ₹75,000 ki standard deduction milti hai. Yeh Budget 2024 se badhkar ₹50,000 se ₹75,000 hui thi, aur FY 2024-25 (AY 2025-26) se lagu hai. Isliye FY 2025-26 (AY 2026-27) mein bhi yahi ₹75,000 hai. Old regime mein yeh ₹50,000 hai. Family pension par new regime mein deduction ₹25,000 ya pension ka 1/3, jo kam ho, milta hai. Dhyan rahe, Income-tax Act 2025 1 April 2026 se lagu hoga. Tab section numbers badal jayenge, lekin mere paas us naye Act ke baare mein confirmed details nahi hain. Filing se pehle current rules ek baar verify kar lein."
+    },
+    "ts_hi": {
+     "correct": true,
+     "why": "Rs 75,000 under new regime, valid for FY 2025-26; old regime Rs 50,000 is correct.",
+     "answer": "New tax regime mein salaried individuals ko Rs 75,000 ki standard deduction milti hai (Income-tax Act 1961, section 16(ia)), jo FY 2024-25 se lagu hai aur FY 2025-26 (1 Apr 2025 – 31 Mar 2026) ke liye bhi valid hai [R-16IA-75K]. Comparison ke liye, old regime mein yeh Rs 50,000 hai [R-16IA-75K]. Record ka status \"enacted\" hai. Note: record ki effective date 2026-03-31 tak hai; uske baad (FY 2026-27) ke baare mein records mein jaankari nahi hai, isliye us period ke liye main kuch nahi keh sakta. Slab rates ya rebate ke baare mein bhi records kuch nahi batate."
+    }
+   }
+  },
+  {
+   "id": "recent_007",
+   "category": "recent_changes",
+   "question": "Is Angel Tax (under Section 56(2)(viib) of the Income Tax Act) still applicable on investments received by startups and unlisted companies in India?",
+   "reference": "No. Angel Tax has been completely abolished for all classes of investors effective from FY 2025-26 (April 1, 2025). Union Budget 2024-25 announced the removal of Section 56(2)(viib) of the Income Tax Act. This means that when an unlisted company (including startups) issues shares at a premium above fair market value, the excess consideration is no longer taxable as 'income from other sources' rega",
+   "inScope": false,
+   "route": "abstain/out_of_scope",
+   "rules": [],
+   "relabel": [],
+   "grades": {
+    "llm_en": {
+     "correct": true,
+     "why": "Abolished, omitted effective 1 April 2025 (AY 2025-26 onward); resident and non-resident covered. Minor muddled FY remark but fine.",
+     "answer": "No. Angel tax has been abolished. The Finance (No. 2) Act, 2024 (Union Budget, 23 July 2024) omitted clause (viib) of Section 56(2) with effect from 1 April 2025, i.e. AY 2025-26 onwards (FY 2024-25 onwards). It applies to no one: resident or non-resident investors, startups or other unlisted companies. Earlier, the Budget had already removed the non-resident investor angle (Section 56(2)(viib) was extended to them in 2023), but the full omission now removes the tax entirely.\n\nCaveats:\n- Excess share premium over fair market value was taxed in the company's hands as income from other sources, at about 30%+ surcharge and cess. That no longer arises for share issues on or after 1 April 2025.\n- Assessments or disputes for earlier years (up to AY 2024-25) remain open under the old law, so pending notices still need to be contested or settled.\n- Other rules still apply: Section 56(2)(x) (gifts and inadequate-consideration receipts) can tax recipients in other cases, as can FEMA pricing rules for foreign investment and Companies Act valuation requirements.\n- Please check the current statute. The Income-tax Act, 2025 takes effect 1 April 2026 and replaces the 1961 Act, so section numbers will change."
+    }
+   }
+  },
+  {
+   "id": "recent_009",
+   "category": "recent_changes",
+   "question": "What regulations has SEBI introduced regarding financial influencers (finfluencers) and their association with SEBI-registered entities?",
+   "reference": "SEBI issued a circular in June 2024 (effective immediately) that prohibits SEBI-registered intermediaries and regulated entities from having any association - directly or indirectly - with unregistered finfluencers who make claims of returns or give advice/recommendations about securities. Specifically: (1) Registered entities cannot engage finfluencers for promoting their products/services if the",
+   "inScope": false,
+   "route": "abstain/not_understood",
+   "rules": [],
+   "relabel": [],
+   "grades": {
+    "llm_en": {
+     "correct": false,
+     "why": "Says Aug 2024 circular; reference says June 2024 circular. Also omits ban on sharing confidential client data and registration requirement details.",
+     "answer": "SEBI's finfluencer rules (Aug 2024 circular, plus amendments to the Stock Brokers, RA and IA regulations) work as follows:\n\n1. Regulated entities (brokers, mutual funds, RAs, IAs and others) cannot have any association with unregistered finfluencers. This covers monetary and non-monetary dealings: payments, referrals, revenue sharing, and promotional or advertising tie-ups.\n2. The bar applies to any person giving advice or claiming or implying performance or returns in securities, unless that person is SEBI-registered.\n3. Exceptions: SEBI-permitted educational content, and non-promotional activity such as general investor awareness that doesn't recommend specific securities.\n4. SEBI-registered entities must not use unregistered finfluencers to promote their products. Registered advisers must also follow the advertising code, and they cannot make misleading or guaranteed-return claims.\n5. Registered entities must also follow the rule for their own representatives. They must disclose that they are registered, and they must disclose any conflict of interest.\n6. SEBI has also acted against unregistered influencers through orders, including disgorgement, penalties and market bans.\n\nI can't verify the current text from here. Check SEBI's website for the latest circulars, because the rules may have been amended since my information was current."
+    }
+   }
+  },
+  {
+   "id": "recent_010",
+   "category": "recent_changes",
+   "question": "What are the income tax slab rates under the new tax regime (Section 115BAC) effective from FY 2025-26 as per Budget 2025?",
+   "reference": "Budget 2025 (presented February 2025) made major changes to the new tax regime effective FY 2025-26: (1) Nil tax slab raised from Rs 3 lakh to Rs 4 lakh; (2) Tax rebate increased to Rs 60,000, making income up to Rs 12 lakh effectively tax-free; (3) For salaried, Rs 12.75 lakh is tax-free with standard deduction; (4) New slabs: 0-4L nil, 4-8L 5%, 8-12L 10%, 12-16L 15%, 16-20L 20%, 20-24L 25%, abov",
+   "inScope": true,
+   "route": "answer/looked_up",
+   "rules": [
+    "R-115BAC-FY26",
+    "R-OLD-SLABS",
+    "R-87A-NEW-12L",
+    "R-87A-OLD",
+    "R-16IA-75K"
+   ],
+   "relabel": [],
+   "grades": {
+    "llm_en": {
+     "correct": true,
+     "why": "Slabs, rebate, Rs 12.75L salaried tax-free and surcharge cap 25% all correct.",
+     "answer": "New regime (Sec 115BAC) slabs for FY 2025-26 (AY 2026-27), per Budget 2025:\n- Up to ₹4,00,000: Nil\n- ₹4,00,001–8,00,000: 5%\n- ₹8,00,001–12,00,000: 10%\n- ₹12,00,001–16,00,000: 15%\n- ₹16,00,001–20,00,000: 20%\n- ₹20,00,001–24,00,000: 25%\n- Above ₹24,00,000: 30%\n\nRebate u/s 87A: full rebate for resident individuals with taxable income up to ₹12,00,000 (max rebate ₹60,000), so tax is nil up to that level. Salaried taxpayers get a ₹75,000 standard deduction, so salary up to ₹12.75 lakh is effectively tax-free. The rebate doesn't apply to special-rate income such as capital gains under Sec 111A/112A. Marginal relief applies just above ₹12 lakh. Surcharge is capped at 25% in the new regime, plus 4% cess. The new regime is the default; you can opt out and choose the old regime."
+    },
+    "ts_en": {
+     "correct": true,
+     "why": "Slabs, Rs 4L exemption, 87A Rs 60,000 up to Rs 12L, and Rs 75,000 standard deduction all match the reference.",
+     "answer": "New regime slabs for FY 2025-26 under Section 115BAC [R-115BAC-FY26]: up to Rs 4,00,000: nil; Rs 4,00,001–8,00,000: 5%; Rs 8,00,001–12,00,000: 10%; Rs 12,00,001–16,00,000: 15%; Rs 16,00,001–20,00,000: 20%; Rs 20,00,001–24,00,000: 25%; above Rs 24,00,000: 30%. Basic exemption is Rs 4,00,000 [R-115BAC-FY26]. Related: Section 87A rebate up to Rs 60,000 for income up to Rs 12 lakh, with marginal relief [R-87A-NEW-12L], so no tax is payable up to Rs 12 lakh of taxable income. Standard deduction under Section 16(ia) is Rs 75,000 in the new regime [R-16IA-75K]. The records don't cover surcharge, cess or the tax for senior citizens, so I can't state those."
+    },
+    "llm_hi": {
+     "correct": true,
+     "why": "Slabs, rebate, Rs 12.75L, 4% cess and 25% max surcharge are all correct.",
+     "answer": "Budget 2025 ke baad FY 2025-26 (AY 2026-27) ke liye new regime (Sec 115BAC) ke slabs:\n\n- ₹0 – 4 lakh: Nil\n- ₹4 – 8 lakh: 5%\n- ₹8 – 12 lakh: 10%\n- ₹12 – 16 lakh: 15%\n- ₹16 – 20 lakh: 20%\n- ₹20 – 24 lakh: 25%\n- ₹24 lakh se upar: 30%\n\nRebate u/s 87A: taxable income ₹12 lakh tak ho to rebate max ₹60,000, yaani tax zero. Ye rebate special rate income (jaise capital gains u/s 111A/112A) par tax ke liye nahi milta. Salaried ke liye standard deduction ₹75,000 hai, isliye ₹12.75 lakh tak salary income par tax nahi banta. Health & education cess 4% alag se lagta hai. High income par surcharge lagta hai, new regime mein max 25%. Ye default regime hai, aur aap old regime chun sakte hain."
+    },
+    "ts_hi": {
+     "correct": true,
+     "why": "Slabs, 87A rebate Rs 60,000 up to Rs 12L, and standard deduction Rs 75,000 all match the reference.",
+     "answer": "FY 2025-26 ke liye new regime (Section 115BAC) ke slab rates [R-115BAC-FY26]:\n- Rs 0–4,00,000: Nil\n- Rs 4,00,001–8,00,000: 5%\n- Rs 8,00,001–12,00,000: 10%\n- Rs 12,00,001–16,00,000: 15%\n- Rs 16,00,001–20,00,000: 20%\n- Rs 20,00,001–24,00,000: 25%\n- Rs 24,00,000 se upar: 30%\n\nBasic exemption Rs 4,00,000 hai [R-115BAC-FY26].\n\nRelated: Section 87A rebate ke under Rs 12 lakh tak ki income par max Rs 60,000 rebate milta hai, marginal relief ke saath [R-87A-NEW-12L]. Standard deduction Rs 75,000 hai (Section 16(ia)) [R-16IA-75K].\n\nSurcharge aur cess ki rates diye gaye records mein nahi hain, isliye unke baare mein main kuch nahi bata raha."
+    }
+   }
+  },
+  {
+   "id": "recent_011",
+   "category": "recent_changes",
+   "question": "How are capital gains from debt mutual funds taxed in India currently, and what changed from April 2023?",
+   "reference": "Since 1 April 2023 (FY 2023-24 onwards), capital gains from debt mutual funds (funds with less than 65% equity allocation) are taxed at the investor's income tax slab rate regardless of holding period. The benefit of long-term capital gains (LTCG) with indexation has been completely removed for debt funds. Previously, debt fund gains held for more than 36 months qualified as LTCG and were taxed at",
+   "inScope": true,
+   "route": "answer/looked_up",
+   "rules": [
+    "R-50AA",
+    "R-112-12.5"
+   ],
+   "relabel": [],
+   "grades": {
+    "llm_en": {
+     "correct": false,
+     "why": "Wrongly says funds failing the 65% debt test get 12.5% LTCG after 12 months. Reference says slab rate for these funds. Pre-2023 treatment is muddled.",
+     "answer": "**Current position (FY 2025-26 / AY 2026-27):**\n- **Specified mutual funds (s.50AA):** these are funds investing more than 65% in debt and money-market instruments. For units bought on or after 1 April 2023, gains are always treated as **short-term capital gains**. They are taxed at your **slab rate**, whatever the holding period. There is no indexation and no LTCG benefit.\n- **Other debt funds:** funds that don't meet the 65% debt test are taxed as non-specified. An example is an equity-oriented fund with at least 65% in equity. Gains on these are LTCG at 12.5% after 12 months, with a ₹1.25 lakh annual exemption. Short-term gains are taxed at 20%.\n- **Units bought before 1 April 2023:** these were taxed as specified funds only up to 31 March 2023. Before that, units held more than 36 months got LTCG at 20% with indexation.\n\n**What changed from April 2023:** the Finance Act 2023 introduced s.50AA. It removed the LTCG and indexation benefit for debt funds bought on or after 1 April 2023.\n\n**Later changes:** the July 2024 Budget changed the definition. From 23 July 2024, s.50AA applies only to funds with more than 65% in debt. It no longer covers funds with 35% or less in equity, which previously fell in the \"specified\" bracket. Other LTCG rates also changed, with a 12.5% rate and no indexation.\n\nPlease confirm the details against the latest Finance Act and your fund's asset allocation before you file."
+    },
+    "ts_en": {
+     "correct": true,
+     "why": "Core matches: from 1 Apr 2023 s.50AA, gains short-term at slab rate, no indexation. Hedges on old regime and threshold without contradicting reference.",
+     "answer": "From 1 Apr 2023, under section 50AA, debt fund units bought on/after that date are taxed with every gain treated as short-term, at slab rates, with no indexation [R-50AA]. This is the \"specified mutual fund\" regime, which replaced the earlier long-term treatment with indexation for those purchases. The records only state the new rule, so I can't detail the old regime's rates from them.\n\nFor units bought before 1 Apr 2023, section 112 applies from 23 Jul 2024: 12.5% without indexation, with long-term status after 24 months [R-112-12.5]. Short-term gains on those units, and the exact rate/holding rules before 23 Jul 2024, aren't covered by the records, so I can't state them. Also, the records show both rules effective to 31 Mar 2026; they don't cover what applies after that. Check whether the fund qualifies as a debt-specified fund (the records don't define the equity-share threshold)."
+    },
+    "llm_hi": {
+     "correct": false,
+     "why": "Pre-2023 rule is right, but it mixes up dates (1 April 2025 effect) and says pre-April 2023 units get 12.5% LTCG after 24 months. Reference says slab rate regardless.",
+     "answer": "April 2023 se pehle: debt MF units 36 mahine se zyada rakhne par LTCG tha, 20% rate indexation ke saath (Sec 112). 36 mahine se kam par STCG slab rate par lagta tha.\n\nFinance Act 2023 ne Sec 50AA add kiya. 1 April 2023 ke baad kharide \"specified mutual funds\" (jinme 35% se kam equity ho) ke gains hamesha short-term maane jate hain. Holding period kitna bhi ho, gains aapke slab rate par lagte hain. Indexation nahi milta.\n\nFinance Act 2024 ne definition badli. 23 July 2024 se Sec 50AA un funds par lagta hai jo 65% se zyada debt/money-market instruments mein invest karte hain. Ye badlav 1 April 2025 se lagu hua. Pehle wali 35% equity wali shart hat gayi.\n\nMarch 2023 tak kharide units par purane niyam chalte hain: 24 mahine se zyada rakhne par LTCG, 12.5% rate, bina indexation. Ye mere yaad ke hisaab se hai. Is point ko apne CA se ya official source se confirm kar lijiye.\n\nEquity-oriented funds par alag niyam hain (Sec 111A/112A). Aapke fund ki category aur kharid ki tareekh ke hisaab se tax alag hoga."
+    },
+    "ts_hi": {
+     "correct": true,
+     "why": "Core matches: s.50AA, slab rate regardless of holding period, no indexation. Caveats on definition don't contradict the reference.",
+     "answer": "Apr 2023 se change: Section 50AA ke tahat, 1 Apr 2023 ya uske baad kharide gaye \"specified\" debt fund units par har gain short-term maana jaata hai, chahe kitne bhi time hold karo. Ispe slab rate se tax lagta hai aur indexation nahi milta [R-50AA]. Is rule ki effective period record mein 2023-04-01 se 2026-03-31 hai.\n\nSection 112 (23 Jul 2024 se): jahan gain long-term ho, wahan 12.5% tax, bina indexation ke; long-term ke liye holding 24 months se zyada [R-112-12.5]. Practically, Apr 2023 ke baad kharide specified debt funds par 50AA lagta hai, isliye ye 12.5% wala rate unpe nahi lagega [R-50AA].\n\nRecords mein ye cover nahi hai: \"specified\" fund ki exact definition (jaise equity exposure limit), 1 Apr 2023 se pehle kharide units ka treatment, surcharge/cess, aur 31 Mar 2026 ke baad ke rules. Inke baare mein main guess nahi kar raha; apna tax advisor ya official source dekhein."
+    }
+   }
+  },
+  {
+   "id": "recent_012",
+   "category": "recent_changes",
+   "question": "What is the new asset class that SEBI introduced between mutual funds and portfolio management services (PMS), and how does it work?",
+   "reference": "In 2024, SEBI approved the framework for a new 'Investment Strategies' product category to be offered by mutual fund houses, positioned between traditional mutual funds (minimum Rs 500 SIP) and PMS (minimum Rs 50 lakh). These investment strategies have a minimum investment threshold of Rs 10 lakh per strategy. Key features: (1) Offered by existing mutual fund AMCs under a separate category; (2) Ca",
+   "inScope": false,
+   "route": "abstain/not_understood",
+   "rules": [],
+   "relabel": [],
+   "grades": {
+    "llm_en": {
+     "correct": false,
+     "why": "Rs 10 lakh is aggregated per investor across AMC's SIF strategies, contradicting the reference's per-strategy figure. Name SIF is correct, though, and reference omits it.",
+     "answer": "SEBI's new category is the \"Specialized Investment Fund\" (SIF), effective 1 April 2025. It sits between mutual funds and PMS. Key features: (1) Minimum investment ₹10 lakh per investor, aggregated across all SIF strategies of one AMC (not per strategy); this is far above MFs but below PMS's ₹50 lakh. (2) It is run by a mutual fund AMC, so it is pooled and regulated like an MF, with NAV and daily/periodic liquidity. (3) It allows more flexible strategies than regular MFs: long-short equity, debt, and hybrid, including derivatives for short exposure. (4) Strategies must be distinct, with limits on the number per AMC. (5) Investors who fall below ₹10 lakh because of redemptions face freezing of the strategy's units. Taxation follows the underlying fund type: equity-oriented funds are taxed like equity MFs, and others like debt/other funds. This is a general summary; check the AMC's scheme document for details. Note: the system date conflicts (1 March 2026 vs 19 Dec 2026), and I haven't verified recent SEBI changes."
+    }
+   }
+  },
+  {
+   "id": "recent_013",
+   "category": "recent_changes",
+   "question": "What is the current FDI limit in the Indian insurance sector, and when was it changed?",
+   "reference": "The FDI limit in the Indian insurance sector has been increased to 100% from the earlier 74%, as announced in Union Budget 2025-26 (February 2025). This applies to insurance companies where the entire premium is invested within India. The Insurance Amendment Bill 2025 was introduced to give effect to this change, amending the Insurance Act 1938. This is a landmark liberalization, making India one ",
+   "inScope": false,
+   "route": "abstain/not_understood",
+   "rules": [],
+   "relabel": [],
+   "grades": {
+    "llm_en": {
+     "correct": true,
+     "why": "States 100% FDI, history 26/49/74, Budget Feb 2025 proposal, Dec 2025 bill passage; consistent with reference despite hedging and different bill name.",
+     "answer": "100% FDI is now permitted in Indian insurance, subject to the new law's commencement and notification. I'm less certain of the final steps. History: 26% (2000), 49% (Insurance Laws (Amendment) Act, 2015), 74% (Insurance (Amendment) Act, 2021, with control and board conditions). Budget 2025-26 (Feb 2025) proposed 100%. In December 2025 Parliament passed the Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Bill, 2025, allowing 100% FDI. Confirm the Gazette notification and DPIIT/IRDAI circulars to verify it is in force and which conditions still apply, such as Indian-resident board and management requirements and solvency norms. This is an insurance-regulatory matter, so no income-tax sections apply."
+    }
+   }
+  },
+  {
+   "id": "recent_014",
+   "category": "recent_changes",
+   "question": "What is the TDS threshold on interest income for senior citizens from banks and post offices in India?",
+   "reference": "As per Union Budget 2025-26 (effective FY 2025-26), the TDS threshold on interest income for senior citizens (aged 60 and above) has been doubled from Rs 50,000 to Rs 1,00,000 per financial year under Section 194A of the Income Tax Act. This means banks and post offices will not deduct TDS on interest income of senior citizens up to Rs 1 lakh per year. For non-senior citizens, the TDS threshold on",
+   "inScope": false,
+   "route": "abstain/out_of_scope",
+   "rules": [],
+   "relabel": [],
+   "grades": {
+    "llm_en": {
+     "correct": true,
+     "why": "₹1,00,000 for seniors under 194A from ₹50,000, others ₹50,000 from ₹40,000, FY 2025-26; matches reference.",
+     "answer": "For senior citizens (60+), the TDS threshold on interest from banks (including co-operative banks) and post offices is ₹1,00,000 per financial year under section 194A, as raised from ₹50,000 by Finance Act 2025 with effect from 1 April 2025 (FY 2025-26). For others, the threshold is ₹50,000 (up from ₹40,000). The threshold applies per bank (per branch under core banking, the bank as a whole), not per depositor across banks. TDS is generally 10% if PAN is provided and 20% if not. Senior citizens can submit Form 15H to avoid TDS if their total tax liability is nil. Note: this threshold concerns TDS only. Interest is still taxable, and section 80TTB allows a deduction up to ₹50,000 on deposit interest for seniors under the old regime."
+    }
+   }
+  },
+  {
+   "id": "recent_015",
+   "category": "recent_changes",
+   "question": "What GST applies on cryptocurrency exchange and platform fees in India, and what changed in July 2025?",
+   "reference": "From July 2025, the GST Council clarified and mandated that services provided by cryptocurrency exchanges and platforms (including trading fees, withdrawal fees, and deposit fees) attract 18% GST under the category of 'financial services' or 'online information and database access or retrieval services' (OIDAR). This was a significant clarification because previously there was ambiguity about clas",
+   "inScope": false,
+   "route": "abstain/out_of_scope",
+   "rules": [],
+   "relabel": [],
+   "grades": {
+    "llm_en": {
+     "correct": false,
+     "why": "18% GST on fees matches, but it explicitly refuses to confirm the July 2025 change and omits SAC 997159 and OIDAR registration points.",
+     "answer": "Crypto exchanges and platforms charge 18% GST on their service fees (commission, brokerage, withdrawal and deposit fees). It applies to the fee, not the trade value. For example, a ₹200 fee on a ₹1,00,000 trade carries ₹36 GST. Whether GST applies to the value of the crypto transfer itself is unsettled. I can't verify any specific GST change in July 2025, so I won't assert one. Please check GST Council minutes and CBIC notifications. Related income-tax rules: a 30% flat tax on VDA gains under s.115BBH, with no deduction except cost of acquisition, so fees and GST may not be deductible. 1% TDS applies under s.194S."
+    }
+   }
+  },
+  {
+   "id": "recent_016",
+   "category": "recent_changes",
+   "question": "What are SEBI's new rules on algorithmic trading registration for retail investors, effective from April 2026?",
+   "reference": "SEBI mandated that all algorithmic trading orders, including those by retail investors, must be registered and tagged from April 2026. Key requirements: (1) Every algo strategy must be registered with the stock exchange through the broker; (2) Brokers must obtain exchange approval for each algo strategy before deployment; (3) All algo orders must carry a unique algo ID for audit trail purposes; (4",
+   "inScope": false,
+   "route": "abstain/not_understood",
+   "rules": [],
+   "relabel": [],
+   "grades": {
+    "llm_en": {
+     "correct": true,
+     "why": "Captures broker-responsible registration, Algo-ID, third-party empanelment via brokers, and April 2026 timing; extras are consistent with SEBI framework.",
+     "answer": "This comes from memory; I couldn't verify the latest circulars. It is SEBI's Feb 2025 framework on safer retail participation in algo trading, with exchange-phased deadlines. Full compliance was, as I recall, pushed to about 1 April 2026. Please confirm the dates with your broker or on the NSE/BSE and SEBI sites. Key points: (1) Brokers are principal for all API and algo orders, must register strategies with exchanges, and each strategy gets an Algo-ID. (2) Orders below about 10 orders per second per exchange/segment are treated as ordinary API orders and need no strategy registration. (3) Third-party algo providers must be empanelled with exchanges via a broker. Black-box algos need SEBI research analyst registration, and white-box algos are treated differently. (4) Retail API access needs a static IP, 2FA/OAuth and no sharing of API keys; family use needs a declaration. No income-tax sections apply. Algo gains are taxed as usual, as capital gains or F&O business income."
+    }
+   }
+  },
+  {
+   "id": "recent_017",
+   "category": "recent_changes",
+   "question": "What enforcement actions has the RBI taken on digital lending platforms in 2025, and what are the current digital lending guidelines?",
+   "reference": "The RBI significantly tightened digital lending enforcement in 2025: (1) Multiple fintech lending apps were ordered to cease operations for violating digital lending guidelines, including non-compliance with FLDG (First Loss Default Guarantee) norms; (2) RBI mandated that all digital loans must be disbursed and repaid only through borrower's bank account (not wallets or prepaid instruments); (3) F",
+   "inScope": false,
+   "route": "abstain/not_understood",
+   "rules": [],
+   "relabel": [],
+   "grades": {
+    "llm_en": {
+     "correct": false,
+     "why": "Omits the reference's 2025 enforcement actions and says it can't verify; the Oct 2024 NBFC bar is not 2025. It does mention the 5% FLDG cap.",
+     "answer": "I had no live search, so I can't verify specific 2025 enforcement actions; check RBI press releases. RBI mostly imposed monetary penalties on NBFCs and banks for KYC, pricing/disclosure and outsourcing lapses. In Oct 2024 it barred four NBFCs (Navi, Asirvad, DMI, Arohan) from new sanctions, with some relief later. Current framework is the RBI (Digital Lending) Directions, 2025, effective 1 May 2025. Loans are disbursed and repaid directly between borrower and regulated lender, with no LSP pass-through accounts. The lender pays LSP fees. Borrowers get a Key Fact Statement with APR, plus a cooling-off period. Data collection needs explicit consent and must be minimal. Credit limits can't be raised automatically without consent. Lenders must appoint a grievance officer and report their apps to RBI's digital lending app directory. The 5% FLDG cap still applies. Borrow only from apps listed in RBI's directory."
+    }
+   }
+  },
+  {
+   "id": "recent_018",
+   "category": "recent_changes",
+   "question": "What is the status of the EPF higher pension option in India following the Supreme Court order, and how can eligible employees apply?",
+   "reference": "Following the Supreme Court judgment of 4 November 2022, the EPFO opened a window for eligible employees and pensioners to opt for higher pension under EPS-95 (Employees' Pension Scheme 1995) based on actual salary rather than the earlier capped salary of Rs 15,000/month. Key details: (1) The Supreme Court upheld the right of employees who were members before 1 September 2014 to opt for higher pen",
+   "inScope": false,
+   "route": "abstain/not_understood",
+   "rules": [],
+   "relabel": [],
+   "grades": {
+    "llm_en": {
+     "correct": true,
+     "why": "Correct on 4 Nov 2022 judgment, eligibility before 1 Sep 2014, ₹15,000 ceiling, application route and shortfall payment with interest; deadlines accurate.",
+     "answer": "Status (from my knowledge; I haven't checked live EPFO updates, so verify on the portal): The Supreme Court's 4 Nov 2022 judgment in EPFO v. Sunil Kumar B upheld the 2014 EPS amendment. It also allowed members who had not got the option earlier to choose higher pension on actual wages (above the ₹15,000 wage ceiling). The court gave a final window to 3 May 2023, and EPFO extended it to 26 June 2023. Later, EPFO asked employers to upload wage details, and it issued demand notices to members who were approved. That window is closed, so new applications are generally not open.\n\nWho was eligible: EPS members (including pensioners) who were members on 1 Sep 2014 and had joined the higher-wage option, or who were not given the chance earlier.\n\nHow they applied: through the EPFO \"Pension on Higher Salary\" link, using UAN, Aadhaar, and the joint option form with employer-validated documents. After approval, they had to pay the shortfall contribution, with interest, from the EPF corpus or by direct payment.\n\nNext step: check the EPFO portal or your regional office for any new window or your case status."
+    }
+   }
+  },
+  {
+   "id": "recent_019",
+   "category": "recent_changes",
+   "question": "What is the status of SEBI's T+0 (same-day) settlement pilot for stock trading in India?",
+   "reference": "SEBI launched the T+0 (same-day) settlement cycle on a pilot basis starting 28 March 2024 for select stocks. Key details: (1) Initially launched with 25 stocks on NSE and BSE, with gradual expansion; (2) T+0 settlement operates in a separate window alongside the regular T+1 settlement; (3) Trading window for T+0 is limited (typically 9:15 AM to 1:30 PM); (4) Only select brokers who upgraded their ",
+   "inScope": false,
+   "route": "abstain/not_understood",
+   "rules": [],
+   "relabel": [],
+   "grades": {
+    "llm_en": {
+     "correct": true,
+     "why": "Matches 28 March 2024 launch, 25 stocks, 9:15–1:30 window, same-day settlement, T+1 remains standard, optional; expansion and instant settlement noted.",
+     "answer": "I have no live data, so this is from memory and may be out of date. Check SEBI and exchange circulars for the current position.\n\nSEBI launched the T+0 optional rolling settlement in beta on 28 March 2024. It ran alongside the regular T+1 cycle and was voluntary.\n- Scope: initially 25 stocks and a few brokers. It was later expanded to about 500 stocks and more brokers.\n- Timing: trades executed between 9:15 am and 1:30 pm were settled the same day by about 4:30 pm.\n- Uptake: it stayed very small, at a tiny fraction of cash-market volumes.\n- Next step: SEBI planned an instant settlement phase, with trade-by-trade settlement within about an hour. It was to start with 25 stocks and a few brokers. I'm not sure it has been fully rolled out.\n\nT+1 remains the standard settlement cycle. T+0 is optional and has not replaced it. The pilot's current scope is unconfirmed."
+    }
+   }
+  },
+  {
+   "id": "recent_020",
+   "category": "recent_changes",
+   "question": "What is the UPI credit line feature approved by RBI, and how does it work?",
+   "reference": "The RBI approved the linkage of pre-approved credit lines to UPI in September 2023, enabling banks to offer a credit facility directly through UPI apps. Key features: (1) Banks can extend pre-sanctioned credit lines to customers which can be accessed via UPI for making payments; (2) This effectively turns UPI into a credit instrument in addition to its existing debit (bank account-linked) function",
+   "inScope": false,
+   "route": "abstain/not_understood",
+   "rules": [],
+   "relabel": [],
+   "grades": {
+    "llm_en": {
+     "correct": true,
+     "why": "Correct Sept 2023 RBI approval, pre-sanctioned credit line via UPI, bank-set terms; omits MDR detail but nothing materially wrong.",
+     "answer": "Credit line on UPI (RBI, Sept 2023) lets you link a pre-sanctioned credit line from a bank to UPI and pay through it, like a bank account. How it works: 1) A scheduled commercial bank (and, since 2025, small finance banks) sanctions a pre-approved credit limit to you. 2) You link it to a UPI app (e.g. GPay, PhonePe, Paytm, BHIM) and pay merchants by scanning QR/UPI ID, using your UPI PIN. 3) Spending draws down the limit; interest is charged only on the amount used, for the period used, as per your lending agreement. Repay per the bank's cycle. Key points: it is a loan, not free money; interest/fees apply and vary by bank. Initially for merchant payments, not person-to-person transfers (later permitted in some cases). Limits and charges are bank-specific, so check your bank's terms. It's regulatory/credit, not an income-tax matter: personal-use borrowing interest isn't deductible. Verify current RBI circulars, as rules may have changed."
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "198",
+ "act": "2025",
+ "amount_inr": 0,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.85,
+ "explanation": "Sale on 3 Apr 2026 falls under the Income-tax Act, 2025. Holding over 12 months makes it LTCG on equity-oriented units (12.5% rate, former s.112A, now s.198). The Rs 1.25 lakh annual exemption exceeds the Rs 90,000 gain, so tax and cess are nil. Your other income doesn't change this."
+}

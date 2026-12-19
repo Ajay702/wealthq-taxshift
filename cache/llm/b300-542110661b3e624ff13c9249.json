@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "198",
+ "act": "2025",
+ "amount_inr": 0,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.8,
+ "explanation": "Held about 19 months, so it's long-term. The gain is ₹90,000 (₹2.8L − ₹1.9L), below the ₹1.25 lakh exempt limit for equity LTCG (12.5% above it; old section 112A, now section 198 of the 2025 Act). Tax is nil. Your 28 Dec 2026 sale date is in the future, so I assumed it's planned."
+}

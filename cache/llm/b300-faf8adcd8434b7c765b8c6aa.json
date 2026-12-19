@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 18720,
+ "rate": 0.1,
+ "ask_for": null,
+ "confidence": 0.9,
+ "explanation": "Sale on 18 July 2024 was before the 23 July 2024 rate change, so the old 10% LTCG rate applies (equity fund held over 12 months). Taxable gain is 2,80,000 less 1,00,000 exemption, which is 1,80,000. Tax is 18,000 plus 4% cess of 720, so 18,720. Total income is under 50 lakh, so no surcharge applies."
+}

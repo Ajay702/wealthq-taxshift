@@ -1,0 +1,8 @@
+{
+ "answer": "Target maturity fund (TMF) ek passive debt fund hota hai jo ek fixed maturity date (jaise 2030) tak chalta hai. Ye us date tak mature hone wale bonds/G-secs/SDLs kharidta hai aur maturity tak hold karta hai. Isliye is par yield-to-maturity (YTM) kharidte waqt lagbhag locked rehti hai (credit default aur reinvestment risk ko chhodkar).\n\nGoal (2030, Rs 25 lakh) ke liye regular debt fund se behtar kyun:\n1. Maturity goal se match hoti hai, isliye interest-rate risk time ke saath kam hota hai. Regular fund ki duration constant rehti hai, to 2030 mein rate badhne par NAV girne ka risk rehta hai.\n2. Return ka andaza pehle se lagta hai, jo fixed target ke liye useful hai.\n3. Index fund hone se expense ratio aam taur par kam hota hai, aur portfolio transparent hota hai.\n4. Fund manager ke rate-call ka risk nahi hota.\n\nTax: records ke mutabik [R-50AA] ke tahat 1 Apr 2023 ke baad kharide specified debt fund units ka har gain short-term mana jata hai, slab rate par tax, indexation nahi. Lekin ye record ye nahi batata ki TMF is category mein aata hai ya nahi, aur [R-112-12.5] ka 12.5% long-term rate (24 mahine) un units par lagta hai jo [R-50AA] mein nahi aate. Is liye TMF par exact tax CA se confirm karein. Slab rates, FD ka tax, aur 2030 ke baad ke rules in records mein nahi hain.\n\nYe SEBI/AMC details nahi, general jaankari hai; rate, expense aur portfolio quality kharidne se pehle check karein. Rs 25 lakh ki guarantee nahi hai.",
+ "sections": [
+  "50AA",
+  "112"
+ ],
+ "confidence": 0.6
+}

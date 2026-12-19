@@ -1,0 +1,12 @@
+{
+ "answer": "Nahi, set off nahi hoga. Long-term capital loss sirf long-term capital gain se adjust hota hai (Sec 70(3)). Equity ka ₹1.5 lakh LTCL debt fund ke ₹80,000 STCG se nahi kat sakta. Us STCG par slab rate se tax lagega (debt funds Sec 50AA ke tahat short-term maane jaate hain agar 1 April 2023 ke baad kharide ho). Carry forward: loss agle 8 assessment years tak sirf future LTCG se set off hoga (Sec 74). Equity LTCG par 12.5% tax lagta hai, ₹1.25 lakh exemption ke baad (Sec 112A). Shart: ITR due date tak file karna zaroori hai (Sec 139(1), Sec 80). ITR mein Schedule CFL mein loss dikhaiye. Late filing par carry forward ka haq chala jaata hai. FY 2025-26 ka loss AY 2034-35 tak carry forward ho sakta hai.",
+ "sections": [
+  "70(3)",
+  "74",
+  "80",
+  "139(1)",
+  "112A",
+  "50AA"
+ ],
+ "confidence": 0.93
+}

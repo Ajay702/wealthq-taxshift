@@ -1,0 +1,10 @@
+{
+ "action": "abstain",
+ "section": null,
+ "act": null,
+ "amount_inr": null,
+ "rate": null,
+ "ask_for": null,
+ "confidence": 0.6,
+ "explanation": "The sale date, 9-Jul-2027, is in FY 2027-28 and still in the future. The Finance Act 2027, due in the February 2027 Budget, could change capital gains rates. On current law, this would be a short-term gain taxed at 20% plus 4% cess, about Rs 70,720, if STT was paid. That figure isn't reliable yet."
+}

@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 0,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.85,
+ "explanation": "LTCG is Rs 2,00,000. After the Rs 1,25,000 exemption, Rs 75,000 is taxed at 12.5%, which is Rs 9,375. Total income is Rs 3,75,000, which is within the old-regime Rs 5 lakh limit. Section 87A rebate (up to Rs 12,500) wipes out the whole tax of Rs 11,875. The extra tax is nil."
+}

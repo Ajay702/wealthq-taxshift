@@ -1,0 +1,10 @@
+{
+ "action": "abstain",
+ "section": null,
+ "act": null,
+ "amount_inr": null,
+ "rate": null,
+ "ask_for": null,
+ "confidence": 0.7,
+ "explanation": "The sale date, 21 Aug 2027, is in the future (today is 19 Dec 2026). The Budget 2027 and Finance Act 2027 could change rates. Under current rules it would be short-term, at 20% plus 4% cess, which is about Rs 56,160 with no surcharge. That is only indicative, not reliable."
+}

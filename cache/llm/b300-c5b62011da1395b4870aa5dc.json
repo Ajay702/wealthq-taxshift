@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": null,
+ "act": "2025",
+ "amount_inr": 0,
+ "rate": 0,
+ "ask_for": null,
+ "confidence": 0.85,
+ "explanation": "For an individual, capital gain on redemption of an SGB at maturity (RBI redeeming) is exempt. The old Act's s.47(vii)(b) exemption carries into the 2025 Act, which applies from 1 April 2026. Sale on an exchange before maturity is taxable. The 2.5% annual interest is taxable. I couldn't confirm the new section number."
+}

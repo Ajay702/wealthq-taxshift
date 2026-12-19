@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "50AA",
+ "act": "1961",
+ "amount_inr": 10400,
+ "rate": 0.15,
+ "ask_for": null,
+ "confidence": 0.8,
+ "explanation": "Units bought after 1 Apr 2023 are deemed short-term gains under s.50AA, taxed at slab rates. The gain is Rs 20,000, so income becomes Rs 12,10,000. Without the sale, tax is nil after the s.87A rebate. With it, marginal relief caps tax at Rs 10,000. Adding 4% cess gives Rs 10,400."
+}

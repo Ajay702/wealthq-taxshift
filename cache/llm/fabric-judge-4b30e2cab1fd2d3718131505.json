@@ -1,0 +1,24 @@
+{
+ "grades": [
+  {
+   "key": "mf_016#A",
+   "correct": true,
+   "why": "Rates, slab taxation, 80TTA/80TTB limits, T+1, instant redemption, DICGC all match reference; emergency split reasonable. 80TTA old-regime note is accurate."
+  },
+  {
+   "key": "mf_016#B",
+   "correct": true,
+   "why": "Returns, Sec 50AA, 80TTA ₹10,000/80TTB ₹50,000, T+1, ₹50,000 instant redemption, no DICGC all consistent with reference."
+  },
+  {
+   "key": "mf_016#C",
+   "correct": false,
+   "why": "Declines to give savings rates, 80TTA/80TTB, and yields; omits key figures from reference. Only 50AA covered, so incomplete comparison."
+  },
+  {
+   "key": "mf_016#D",
+   "correct": false,
+   "why": "Refuses to give returns, 80TTA/80TTB figures and savings rates; hedges on 50AA applicability. Lacks key facts and figures."
+  }
+ ]
+}

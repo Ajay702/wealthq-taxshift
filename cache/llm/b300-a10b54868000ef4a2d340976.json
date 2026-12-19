@@ -1,0 +1,10 @@
+{
+ "action": "ask",
+ "section": "112",
+ "act": "1961",
+ "amount_inr": null,
+ "rate": null,
+ "ask_for": "Purchase date of the units (holding period), and your income tax slab rate if held 24 months or less.",
+ "confidence": 0.85,
+ "explanation": "Sale on 3 Mar 2026 falls under the 1961 Act. An international FoF is not equity-oriented or a specified mutual fund. If held over 24 months, LTCG is taxed at 12.5% plus cess (Rs 13,000). If held 24 months or less, it is taxed at slab rate. The holding period decides which applies."
+}

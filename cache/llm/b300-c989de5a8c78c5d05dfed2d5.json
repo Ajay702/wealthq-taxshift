@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 7150,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.85,
+ "explanation": "Held over 12 months, so LTCG under s.112A (FY 2024-25, 1961 Act). Gain 1,80,000 (no grandfathering; bought after Jan 2018). Less 1.25 lakh exemption = 55,000, taxed at 12.5% = 6,875, plus 4% cess = 7,150. Assumes STT paid; ignores any unused basic exemption."
+}

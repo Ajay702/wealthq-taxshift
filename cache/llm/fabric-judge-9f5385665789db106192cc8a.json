@@ -1,0 +1,24 @@
+{
+ "grades": [
+  {
+   "key": "tax_004#A",
+   "correct": true,
+   "why": "STCG under 111A at 20%, Rs 10,000 plus cess Rs 400 = Rs 10,400; extra details are accurate and consistent."
+  },
+  {
+   "key": "tax_004#B",
+   "correct": true,
+   "why": "Correctly STCG, 20% under 111A, Rs 10,000 plus 4% cess Rs 400, about Rs 10,400."
+  },
+  {
+   "key": "tax_004#C",
+   "correct": false,
+   "why": "Gets STCG and 20% but omits cess rate and the final Rs 10,400 total."
+  },
+  {
+   "key": "tax_004#D",
+   "correct": false,
+   "why": "Gives Rs 10,000 but declines to state 4% cess and the Rs 10,400 total."
+  }
+ ]
+}

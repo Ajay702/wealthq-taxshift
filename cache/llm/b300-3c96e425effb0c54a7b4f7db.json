@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 18850,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.8,
+ "explanation": "Sale was in FY 2025-26, so the 1961 Act applies. The holding was over 12 months, so the gain is long-term: ₹1,50,000. I assumed the earlier ₹1.2L gain was in the same FY, which leaves ₹5,000 of the ₹1.25L exemption. Taxable: ₹1,45,000 × 12.5% = ₹18,125, plus 4% cess = ₹18,850. No surcharge, as income is under ₹50L."
+}

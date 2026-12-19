@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 35360,
+ "rate": 0.1,
+ "ask_for": null,
+ "confidence": 0.9,
+ "explanation": "Sale on 1 Oct 2023 (FY 2023-24) after over 12 months is LTCG under 112A at 10%. The gain is 3,40,000, with no grandfathering because the purchase was after Jan 2018. The Rs 1 lakh exemption was already used by the earlier Rs 1.4 lakh. Tax is 34,000 plus 4% cess, which is 35,360. No surcharge applies."
+}

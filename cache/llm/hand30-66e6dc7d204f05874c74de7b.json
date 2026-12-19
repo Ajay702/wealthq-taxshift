@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "197",
+ "act": "2025",
+ "amount_inr": 6942,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.8,
+ "explanation": "Units bought before 1 April 2023, so the deemed short-term rule doesn't apply. Held over 24 months, so the gain is long-term: 6000×8.9 = 53,400. Tax is 12.5% with no indexation, which is 6,675. Adding 4% cess gives 6,942. Income of Rs 24 lakh is under the surcharge threshold. Section 197 of the 2025 Act corresponds to section 112 of the 1961 Act."
+}

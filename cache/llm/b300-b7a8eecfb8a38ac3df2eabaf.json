@@ -1,0 +1,10 @@
+{
+ "action": "ask",
+ "section": "50AA",
+ "act": "1961",
+ "amount_inr": null,
+ "rate": null,
+ "ask_for": "Did you file FY 2024-25 under the new tax regime or the old regime? Is the fund's debt allocation above 65%?",
+ "confidence": 0.8,
+ "explanation": "Sale in FY 2024-25. Under s.50AA, the ₹1,80,000 gain on a debt fund bought after 1 April 2023 is deemed short-term and taxed at slab rates. The extra tax depends on your regime. New regime: about ₹22,880 with cess. Old regime: about ₹45,760. Which regime applies?"
+}

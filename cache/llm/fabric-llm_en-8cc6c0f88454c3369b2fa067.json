@@ -1,0 +1,11 @@
+{
+ "answer": "Agricultural income is exempt under s.10(1), but it is added back to fix the tax rate on salary (partial integration), since agri income is over Rs 5,000 and salary is over the basic exemption limit. New regime: taxable salary Rs 5.25L after the Rs 75,000 standard deduction. Tax on Rs 13.25L is Rs 78,750. Tax on Rs 12L (agri Rs 8L + Rs 4L limit) is Rs 60,000. The difference is Rs 18,750, which s.87A rebate should wipe out, so tax is about nil (rebate treatment under integration is debated; confirm with a CA). Old regime: taxable salary Rs 5.5L after the Rs 50,000 standard deduction. Tax on Rs 13.5L is Rs 2,17,500. Tax on Rs 10.5L is Rs 1,27,500. The difference is Rs 90,000, with no rebate, plus 4% cess, so about Rs 93,600. The new regime is far better.",
+ "sections": [
+  "10(1)",
+  "2(1A)",
+  "87A",
+  "115BAC",
+  "16(ia)"
+ ],
+ "confidence": 0.8
+}

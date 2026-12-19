@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "196",
+ "act": "2025",
+ "amount_inr": 18720,
+ "rate": 0.2,
+ "ask_for": null,
+ "confidence": 0.72,
+ "explanation": "Held about 5 months, so it's short-term equity gain (old s.111A, now s.196 of the 2025 Act, which governs FY 2027-28). Rate 20% on ₹90,000 = ₹18,000. Total income is under ₹50 lakh, so no surcharge. Add 4% cess: ₹18,720. This assumes current law stays unchanged."
+}

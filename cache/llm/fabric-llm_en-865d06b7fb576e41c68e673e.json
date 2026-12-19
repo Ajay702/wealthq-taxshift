@@ -1,0 +1,9 @@
+{
+ "answer": "New regime (Sec 115BAC) slabs for FY 2025-26 (AY 2026-27), per Budget 2025:\n- Up to ₹4,00,000: Nil\n- ₹4,00,001–8,00,000: 5%\n- ₹8,00,001–12,00,000: 10%\n- ₹12,00,001–16,00,000: 15%\n- ₹16,00,001–20,00,000: 20%\n- ₹20,00,001–24,00,000: 25%\n- Above ₹24,00,000: 30%\n\nRebate u/s 87A: full rebate for resident individuals with taxable income up to ₹12,00,000 (max rebate ₹60,000), so tax is nil up to that level. Salaried taxpayers get a ₹75,000 standard deduction, so salary up to ₹12.75 lakh is effectively tax-free. The rebate doesn't apply to special-rate income such as capital gains under Sec 111A/112A. Marginal relief applies just above ₹12 lakh. Surcharge is capped at 25% in the new regime, plus 4% cess. The new regime is the default; you can opt out and choose the old regime.",
+ "sections": [
+  "115BAC",
+  "87A",
+  "194"
+ ],
+ "confidence": 0.93
+}

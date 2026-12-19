@@ -1,0 +1,8 @@
+{
+ "answer": "This is an estimate, because I don't know your fund. I assumed a 1% a year expense gap (regular vs direct) and 12% gross returns. Your SIP is Rs 18 lakh over 36 months. It would be about Rs 21.8 lakh in Direct and Rs 21.4 lakh in Regular, so you'd have lost roughly Rs 35,000. A 0.5% gap is about Rs 17,000 and a 1.5% gap is about Rs 52,000. Check the actual gap in the fund factsheet. The gap will keep growing as the corpus grows.\n\nSwitching is a sale and a repurchase, so it is taxable:\n- Units held over 12 months: LTCG at 12.5% on gains above Rs 1.25 lakh a year (plus cess).\n- Units held under 12 months: STCG at 20%.\n- Some funds charge an exit load of about 1% on units under 1 year old.\n- STT and stamp duty are negligible.\n\nIn my example, the tax on a full switch would be about Rs 30,000 or more.\n\nCheaper options:\n1. Stop the Regular SIP and start new SIPs in Direct now. This costs nothing in tax.\n2. Move old units in stages, using the Rs 1.25 lakh exemption each financial year. If the date is before 31 March, you can use this year's exemption.\n\nConfirm the details with a tax adviser.",
+ "sections": [
+  "112A",
+  "111A"
+ ],
+ "confidence": 0.7
+}

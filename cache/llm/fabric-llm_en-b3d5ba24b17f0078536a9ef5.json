@@ -1,0 +1,10 @@
+{
+ "answer": "No. Angel tax has been abolished. The Finance (No. 2) Act, 2024 (Union Budget, 23 July 2024) omitted clause (viib) of Section 56(2) with effect from 1 April 2025, i.e. AY 2025-26 onwards (FY 2024-25 onwards). It applies to no one: resident or non-resident investors, startups or other unlisted companies. Earlier, the Budget had already removed the non-resident investor angle (Section 56(2)(viib) was extended to them in 2023), but the full omission now removes the tax entirely.\n\nCaveats:\n- Excess share premium over fair market value was taxed in the company's hands as income from other sources, at about 30%+ surcharge and cess. That no longer arises for share issues on or after 1 April 2025.\n- Assessments or disputes for earlier years (up to AY 2024-25) remain open under the old law, so pending notices still need to be contested or settled.\n- Other rules still apply: Section 56(2)(x) (gifts and inadequate-consideration receipts) can tax recipients in other cases, as can FEMA pricing rules for foreign investment and Companies Act valuation requirements.\n- Please check the current statute. The Income-tax Act, 2025 takes effect 1 April 2026 and replaces the 1961 Act, so section numbers will change.",
+ "sections": [
+  "Section 56(2)(viib)",
+  "Section 56(2)(x)",
+  "Finance (No. 2) Act, 2024",
+  "Income-tax Act, 2025"
+ ],
+ "confidence": 0.88
+}

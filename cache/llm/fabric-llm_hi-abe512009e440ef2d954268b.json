@@ -1,0 +1,9 @@
+{
+ "answer": "Assuming these are listed equity shares (or equity MF) sold on a recognised exchange with STT paid, 14 months holding makes this a long-term capital gain (LTCG, held >12 months). For FY 2025-26 (sold on or after 23 July 2024), LTCG is taxed at 12.5% under Section 112A, on gains above the Rs 1.25 lakh annual exemption.\n\nCalculation:\n- LTCG: Rs 2,00,000\n- Less exemption: Rs 1,25,000 (assuming no other LTCG this year)\n- Taxable LTCG: Rs 75,000\n- Tax @12.5%: Rs 9,375\n- Plus 4% cess: Rs 375\n- Total: about Rs 9,750\n\nNotes: If you have other LTCG in FY 2025-26, the Rs 1.25 lakh exemption is shared. Capital losses can be set off. If your total income is low, the unused basic exemption limit can be adjusted for resident individuals. Surcharge may apply at high incomes. If the shares were unlisted or STT was not paid, the rules differ. If you bought before 31 Jan 2018, grandfathering applies to the cost.",
+ "sections": [
+  "112A",
+  "2(29AA)",
+  "2(42A)"
+ ],
+ "confidence": 0.9
+}

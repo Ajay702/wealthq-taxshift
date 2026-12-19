@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "198",
+ "act": "2025",
+ "amount_inr": 13650,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.85,
+ "explanation": "Equity fund held over 12 months, so it's LTCG (old 112A, which I believe is section 198 of the 2025 Act). The first Rs 1.25 lakh is exempt, so Rs 1,05,000 is taxed at 12.5%, which is Rs 13,125. Add 4% cess for Rs 13,650. No surcharge applies, since income is under Rs 50 lakh."
+}

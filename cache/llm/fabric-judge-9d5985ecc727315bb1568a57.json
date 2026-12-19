@@ -1,0 +1,24 @@
+{
+ "grades": [
+  {
+   "key": "tax_003#A",
+   "correct": false,
+   "why": "Uses 12% rate instead of 12.5%; tax Rs 9,360 instead of Rs 9,750."
+  },
+  {
+   "key": "tax_003#B",
+   "correct": true,
+   "why": "12.5% on Rs 75,000 = Rs 9,375, plus cess Rs 375 gives about Rs 9,750; matches reference."
+  },
+  {
+   "key": "tax_003#C",
+   "correct": false,
+   "why": "Tax before cess Rs 9,375 is right, but it omits cess and final Rs 9,750 total."
+  },
+  {
+   "key": "tax_003#D",
+   "correct": false,
+   "why": "Gives total about Rs 9,375, excluding the 4% cess; reference final is Rs 9,750."
+  }
+ ]
+}

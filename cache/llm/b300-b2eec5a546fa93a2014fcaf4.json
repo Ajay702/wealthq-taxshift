@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 125000,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.93,
+ "explanation": "For FY 2024-25 under the Income-tax Act 1961, section 112A exempts equity LTCG up to ₹1.25 lakh for the year. Budget 2024 raised it from ₹1 lakh, effective for transfers on or after 23 July 2024. Gains above the limit are taxed at 12.5% (10% before 23 July 2024), plus cess."
+}

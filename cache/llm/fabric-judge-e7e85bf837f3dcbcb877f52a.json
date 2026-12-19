@@ -1,0 +1,24 @@
+{
+ "grades": [
+  {
+   "key": "mf_002#A",
+   "correct": true,
+   "why": "Per-installment FIFO, 12-month test, LTCG 12.5% above Rs 1.25L, STCG 20%; split matches reference."
+  },
+  {
+   "key": "mf_002#B",
+   "correct": true,
+   "why": "Rates, sections, exemption correct; ~16-17 long-term is approximate boundary near reference's 15, and it hedges appropriately."
+  },
+  {
+   "key": "mf_002#C",
+   "correct": true,
+   "why": "Correct principle, 12.5%, Rs 1.25L, 20%; split approximate. Caveat about FY 2026-27 is hedging, not wrong."
+  },
+  {
+   "key": "mf_002#D",
+   "correct": true,
+   "why": "Matches reference: ~15 long-term, ~12 short-term, 12.5% LTCG with Rs 1.25L exemption, 20% STCG."
+  }
+ ]
+}

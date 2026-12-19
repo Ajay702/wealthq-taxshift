@@ -1,0 +1,10 @@
+{
+ "answer": "Gilt fund mein default (credit) risk nahi hota, lekin interest-rate risk hota hai. Jab bond yields badhte hain, purane bonds ka price girta hai, isliye NAV girta hai. Fund jitna long-duration hai (jaise 10-yr gilt fund), utna zyada jhatka lagta hai. 4% ka fall Rs 15 lakh par lagbhag Rs 60,000 ka paper loss hai.\n\nAbhi exit karna zaroori nahi hai. Bechne se loss pakka ho jaata hai. Agar papa fund ki duration jitna time ruk sakte hain, toh accrual (YTM) se aksar recovery ho jaati hai. Ye dekhein: fund ki modified duration aur YTM, papa ko paise kab chahiye, aur exit load.\n\nExit tab sochein jab paise 1-2 saal mein chahiye ya itna utaar-chadhaav unke liye theek nahi. Tab short-duration fund, FD ya target-maturity fund dekh sakte hain.\n\nTax: Apr 2023 ke baad kharide debt fund ke gains slab rate par taxed hote hain. Loss short-term capital loss banega. Use dusre capital gains se set off kar sakte hain aur 8 saal carry forward kar sakte hain. Ye general jaankari hai, personal advice nahi.",
+ "sections": [
+  "50AA",
+  "2(42A)",
+  "70",
+  "74"
+ ],
+ "confidence": 0.8
+}

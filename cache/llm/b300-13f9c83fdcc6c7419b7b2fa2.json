@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 19760,
+ "rate": 0.1,
+ "ask_for": null,
+ "confidence": 0.9,
+ "explanation": "Held over 12 months, so LTCG under section 112A. The sale was before 23 July 2024, so the rate is 10%. Taxable gain is 2.9 lakh minus the 1 lakh exemption, which is 1.9 lakh. Tax is 19,000 plus 4% cess of 760, so 19,760. No surcharge applies. Assumes a resident with STT paid."
+}

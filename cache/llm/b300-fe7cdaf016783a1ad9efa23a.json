@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 0,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.95,
+ "explanation": "Sale was in FY 2024-25 under the 1961 Act. Units held over 12 months are long-term, so section 112A applies. The rate is 12.5% on gains above ₹1.25 lakh. Your ₹1 lakh gain is within that exemption, so tax is nil, including cess. Your other income and regime don't change this."
+}

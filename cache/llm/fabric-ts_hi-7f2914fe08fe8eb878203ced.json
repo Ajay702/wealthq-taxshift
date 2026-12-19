@@ -1,0 +1,8 @@
+{
+ "answer": "NAV girne ka kaaran interest-rate risk hai, default risk nahi. Gilt fund mein credit risk lagbhag zero hota hai, par bond prices aur yields ulte chalte hain. Yield badhti hai to bond price girta hai. Fund ki duration jitni lambi, utna bada gira. Yeh mark-to-market girawat hai. Aap bechoge tabhi loss pakka hoga. Hold karne par, agar rates sthir rahein ya girein, NAV recover ho sakta hai.\n\nExit karna hai ya nahi, yeh papa ke time horizon par depend karta hai. Agar horizon fund ki duration se lamba hai, to hold karna aam taur par theek hai. Agar paisa jaldi chahiye, to gilt fund galat product tha.\n\nTax: records ke hisaab se yeh purchase date par depend karta hai. Agar units 1 Apr 2023 ke baad kharide, to gain short-term hai aur slab rate par tax lagta hai [R-50AA]. Papa ne \"pichle saal\" kharida, to yahi lagu hoga. Abhi NAV neeche hai, to shayad gain hi nahi hai. Loss ka set-off ya carry-forward rules records mein nahi hain, isliye main usse nahi bata sakta. Fund ki duration aur exit load bhi records mein nahi hain. Unhe factsheet mein dekhein.\n\nYeh personalised advice nahi hai.",
+ "sections": [
+  "50AA",
+  "112"
+ ],
+ "confidence": 0.6
+}

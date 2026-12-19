@@ -1,0 +1,13 @@
+{
+ "answer": "Two events. (1) Exercise: perquisite = (500−100)×500 = Rs 2,00,000, taxed as salary at slab rates in the year of exercise (TDS by employer). Startup deferral may apply if eligible. (2) Sale: cost = FMV at exercise (Rs 500), so gain = (700−500)×500 = Rs 1,00,000. If listed with STT paid, 18 months is long-term (over 12 months). LTCG is 12.5% above the Rs 1.25 lakh exemption, so tax is nil. If unlisted, long-term needs over 24 months, so it is short-term and taxed at slab rate. The perquisite and the sale may fall in different financial years. Foreign shares follow different rules.",
+ "sections": [
+  "17(2)(vi)",
+  "192",
+  "49(2AA)",
+  "2(42A)",
+  "112A",
+  "111A",
+  "112"
+ ],
+ "confidence": 0.85
+}

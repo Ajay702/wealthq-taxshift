@@ -1,0 +1,10 @@
+{
+ "action": "ask",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": null,
+ "rate": 0.125,
+ "ask_for": "The highest trading price (FMV) of these shares on 31 January 2018, and confirmation that STT was paid on purchase and sale.",
+ "confidence": 0.9,
+ "explanation": "The sale falls in FY 2025-26, so the 1961 Act applies. The shares were held over 12 months, so s.112A LTCG applies at 12.5% above Rs 1.25 lakh. Because you bought before 31 Jan 2018, the grandfathered cost depends on the 31-Jan-2018 FMV. Without it, the gain could be anywhere from Rs 0 to Rs 4 lakh."
+}

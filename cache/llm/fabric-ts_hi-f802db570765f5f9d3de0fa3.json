@@ -1,0 +1,8 @@
+{
+ "answer": "Exit load: Mere rules mein exit load ka koi record nahi hai. Yeh income-tax ka nahi, fund (AMC) ka niyam hai. Aam taur par equity funds mein 1 saal se pehle redeem karne par kuch exit load lagta hai (aksar 1%), par yeh fund par depend karta hai. Scheme Information Document ya factsheet dekhein. Main koi number guess nahi karunga.\n\nTax: 11 mahine mein holding 12 mahine se kam hai (holdingMonths 12 [R-112A-12.5]). Isliye yeh short-term hai, aur section 111A ke tahat 20% STCG tax lagega [R-111A-20]. Yeh 23 Jul 2024 ke baad ke transfers par hai, aur FY 2025-26 ke liye valid hai.\n\nTax = 20% x gain. Gain = redemption value minus kharid cost (Rs 2 lakh), exit load ghatane ke baad. Misal: Rs 20,000 gain par tax Rs 4,000. Cess aur surcharge, aur basic exemption limit ka adjustment mere records mein nahi hain, isliye unke baare mein nahi bata sakta.\n\nTip: Agar 12 mahine poore hone mein thoda hi time bacha hai, toh ruk kar LTCG 12.5% [R-112A-12.5] mil sakta hai. LTCG exemption limit mere records mein nahi hai.",
+ "sections": [
+  "111A",
+  "112A"
+ ],
+ "confidence": 0.8
+}

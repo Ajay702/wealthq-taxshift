@@ -1,0 +1,10 @@
+{
+ "answer": "Taxable income Rs 55L, new regime FY 2025-26, all at slab rates. Slab tax: 0-4L nil; 4-8L 5% = 20,000; 8-12L 10% = 40,000; 12-16L 15% = 60,000; 16-20L 20% = 80,000; 20-24L 25% = 1,00,000; 31L above 24L at 30% = 9,30,000. Total Rs 12,30,000. Surcharge: 10% (income Rs 50L-1Cr) = Rs 1,23,000. Marginal relief does not apply: tax at Rs 50L is Rs 10,80,000, and the increase to Rs 13,53,000 (Rs 2,73,000) is below the Rs 5L extra income. Cess: 4% on (tax + surcharge) = 4% x 13,53,000 = Rs 54,120. Total tax payable ≈ Rs 14,07,120 (effective ~25.6%). Section 87A rebate is not available above Rs 12L. Surcharge on capital gains/dividend income is capped at 15%, which doesn't change the result here.",
+ "sections": [
+  "Section 115BAC",
+  "Section 87A",
+  "Finance Act First Schedule (surcharge and marginal relief)",
+  "Health and Education Cess (4%)"
+ ],
+ "confidence": 0.9
+}

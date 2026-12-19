@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "196",
+ "act": "2025",
+ "amount_inr": 35360,
+ "rate": 0.2,
+ "ask_for": null,
+ "confidence": 0.8,
+ "explanation": "Held 6 months, so short-term. Assuming STT was paid, the gain is taxed at 20% (old section 111A, which I believe is section 196 of the 2025 Act; I'm not certain of that number). 1,70,000 × 20% = 34,000. Total income is under Rs 50 lakh, so no surcharge. Add 4% cess (1,360) for a total of Rs 35,360."
+}

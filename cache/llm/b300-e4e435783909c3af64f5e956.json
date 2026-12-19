@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 30550,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.93,
+ "explanation": "Flexi cap is equity-oriented and was held over 12 months, so the gain is LTCG under s.112A. The sale was after 23-Jul-2024, so the rate is 12.5%. After the Rs 1.25 lakh exemption, Rs 2,35,000 is taxable. Tax is Rs 29,375, plus 4% cess of Rs 1,175. Total income is below Rs 50 lakh, so there's no surcharge."
+}

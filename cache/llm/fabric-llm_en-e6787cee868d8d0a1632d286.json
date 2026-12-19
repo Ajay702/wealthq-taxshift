@@ -1,0 +1,10 @@
+{
+ "answer": "No, you won't get indexation. Debt funds that invest mostly in debt (over 65%) and were bought on or after 1 April 2023 are taxed under section 50AA as deemed short-term capital gains. This applies whatever the holding period, so holding for nearly 3 years doesn't change it. A corporate bond fund is normally in this category. Check the fund's actual debt allocation to be sure.\n\nThe entire gain is taxed at your slab rate. There is no 20% LTCG rate and no indexation. Tax = gain × your slab rate, plus 4% cess and any surcharge.\n\nThe gain is the redemption value minus Rs 10 lakh.\n\nIllustration, assuming about 7% a year over roughly 2.75 years: the value would be about Rs 12.04 lakh, so the gain is about Rs 2.04 lakh. At the 30% slab, tax is about Rs 61,000, or about Rs 63,700 with cess. At the 20% slab, tax is about Rs 42,400 with cess. If your income is below the basic exemption, the tax may be nil or lower.\n\nSome practical points. Funds with 35% or less in equity are covered. Mutual funds don't deduct TDS for resident investors on these gains, so you pay through advance tax and your return. Your actual NAV will give the exact figure.",
+ "sections": [
+  "50AA",
+  "2(42A)",
+  "112A (not applicable)",
+  "111A (not applicable)"
+ ],
+ "confidence": 0.85
+}

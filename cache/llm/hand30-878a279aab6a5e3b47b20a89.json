@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "198",
+ "act": "2025",
+ "amount_inr": 9750,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.8,
+ "explanation": "Held over 12 months, so LTCG is Rs 100,000. Earlier LTCG used Rs 100,000 of the Rs 125,000 exemption, leaving Rs 25,000. Taxable gain is Rs 75,000 at 12.5%, or Rs 9,375. Total income is under Rs 50 lakh, so no surcharge. Adding 4% cess gives Rs 9,750. The Income-tax Act 2025 applies for FY 2026-27; I believe the section is 198 (old 112A)."
+}

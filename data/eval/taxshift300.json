@@ -1,0 +1,5175 @@
+[
+ {
+  "id": "ts-001",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I sold Nifty 50 index fund units on 2026-02-10 that I had bought on 2-May-2024, with a profit of Rs 3,90,000. My taxable income apart from this is Rs 29 lakh. I am on the new tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 34450,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-002",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I sold equity fund units on 2025-07-25 after holding them for 47 months and made a profit of Rs 1.4 lakh. My taxable income apart from this is ₹23,00,000. I am on the old tax regime. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 1950,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-003",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I sold Nifty 50 index fund units on 5-Nov-2024 that I had bought on August 5, 2020, with a profit of Rs 3.2 lakh. My taxable income apart from this is Rs 23,00,000. I am on the old tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 25350,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-004",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I sold equity mutual fund units on April 3, 2026 after holding them for 30 months and made a profit of Rs 90,000. My taxable income apart from this is Rs 33 lakh. I am on the old tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "198",
+   "amount": 0,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-005",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I bought flexi cap fund units on 2022-05-05 for ₹60,000 and sold them on 20 June 2026 for Rs 1.1 lakh. My taxable income apart from this is Rs 22 lakh. I am on the old tax regime. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "answer",
+   "section": "198",
+   "amount": 0,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-006",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I bought Nifty 50 index fund units on 3 March 2024 for Rs 0.8 lakh and sold them on 23-Jun-2026 for Rs 1,10,000. My taxable income apart from this is Rs 29,00,000. I am on the old tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "answer",
+   "section": "198",
+   "amount": 0,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-007",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I bought flexi cap fund units on 2025-05-28 for Rs 1.9 lakh and sold them on 2026-12-28 for ₹2,80,000. My taxable income apart from this is Rs 36 lakh. I am on the old tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "198",
+   "amount": 0,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-008",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I sold Nifty 50 index fund units on 9-Jan-2024 that I had bought on February 19, 2021, with a profit of Rs 2.1 lakh. My taxable income apart from this is Rs 24 lakh. I am on the new tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 11440,
+   "rate": 0.1
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-009",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I sold equity fund units on 3-Apr-2026 after holding them for 14 months and made a profit of Rs 3,90,000. My taxable income apart from this is Rs 31 lakh. I am on the new tax regime. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "answer",
+   "section": "198",
+   "amount": 34450,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-010",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I bought Nifty 50 index fund units on 11-Jan-2020 for Rs 20,000 and sold them on 18-Feb-2024 for Rs 3,10,000. My taxable income apart from this is Rs 15 lakh. I am on the old tax regime. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 19760,
+   "rate": 0.1
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-011",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I sold flexi cap fund units on 31 December 2024 after holding them for 19 months and made a profit of ₹1,90,000. My taxable income apart from this is ₹29,00,000. I am on the old tax regime. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 8450,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-012",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I sold flexi cap fund units on 1-Nov-2023 that I had bought on 31 March 2022, with a profit of Rs 1,30,000. My taxable income apart from this is ₹24,00,000. I am on the old tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 3120,
+   "rate": 0.1
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-013",
+  "category": "eq_lt",
+  "lang": "hinglish",
+  "question": "2023-04-20 ko listed shares beche, 2021-03-10 ko kharide the, Rs 4,00,000 ka munafa hua. Meri salary Rs 15,00,000 hai. Purana regime hai. Koi aur gain nahi hai. Tax kitna hoga?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 31200,
+   "rate": 0.1
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-014",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I bought equity mutual fund units on 23-Mar-2022 for Rs 2.2 lakh and sold them on 24/05/2025 for ₹4,20,000. My taxable income apart from this is Rs 27 lakh. I am on the new tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 9750,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-015",
+  "category": "eq_lt",
+  "lang": "hinglish",
+  "question": "8 May 2023 ko listed shares beche, 2 October 2021 ko kharide the, Rs 70,000 ka munafa hua. Meri salary Rs 40,00,000 hai. Naya regime hai. Is saal pehle hi Rs 80,000 LTCG booked hai. Kitna tax lagega?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 5200,
+   "rate": 0.1
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-016",
+  "category": "eq_lt",
+  "lang": "hinglish",
+  "question": "Maine 14 September 2021 ko listed shares Rs 1.1 lakh mein kharide aur June 18, 2023 ko Rs 2,00,000 mein beche. Meri salary Rs 38 lakh hai. Purana regime hai. Koi aur gain nahi hai. Kitna tax lagega?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 0,
+   "rate": 0.1
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-017",
+  "category": "eq_lt",
+  "lang": "hinglish",
+  "question": "Maine 21/12/2021 ko listed shares Rs 3,00,000 mein kharide aur 27-Mar-2024 ko ₹5,20,000 mein beche. Meri salary Rs 15,00,000 hai. Purana regime hai. Koi aur gain nahi hai. Kitna tax lagega?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 12480,
+   "rate": 0.1
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-018",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I bought listed equity shares on 16/11/2024 for Rs 2,30,000 and sold them on 2026-07-19 for Rs 2.6 lakh. My taxable income apart from this is Rs 19 lakh. I am on the old tax regime. I already booked Rs 0.3 lakh of equity LTCG earlier this year. How much tax will I pay?",
+  "gold": {
+   "action": "answer",
+   "section": "198",
+   "amount": 0,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-019",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I sold flexi cap fund units on 22 November 2026 that I had bought on 20/07/2024, with a profit of Rs 2,30,000. My taxable income apart from this is Rs 24 lakh. I am on the new tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "198",
+   "amount": 13650,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-020",
+  "category": "eq_lt",
+  "lang": "hinglish",
+  "question": "January 15, 2027 ko listed shares beche, February 3, 2023 ko kharide the, Rs 3.5 lakh ka munafa hua. Meri salary ₹22,00,000 hai. Naya regime hai. Koi aur gain nahi hai. Tax kitna hoga?",
+  "gold": {
+   "action": "answer",
+   "section": "198",
+   "amount": 29250,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-021",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I sold flexi cap fund units on 11-May-2026 that I had bought on 3-Jan-2023, with a profit of Rs 3,80,000. My taxable income apart from this is Rs 37 lakh. I am on the old tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "198",
+   "amount": 33150,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-022",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I sold equity fund units on 27-Sep-2026 after holding them for 30 months and made a profit of ₹1,00,000. My taxable income apart from this is Rs 34 lakh. I am on the new tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "198",
+   "amount": 0,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-023",
+  "category": "eq_lt",
+  "lang": "hinglish",
+  "question": "Maine July 31, 2021 ko flexi cap fund units Rs 1,30,000 mein kharide aur July 20, 2023 ko Rs 2 lakh mein beche. Meri salary Rs 33 lakh hai. Purana regime hai. Koi aur gain nahi hai. Tax kitna hoga?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 0,
+   "rate": 0.1
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-024",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I sold listed shares on 18 January 2027 after holding them for 26 months and made a profit of Rs 1,40,000. My taxable income apart from this is Rs 40 lakh. I am on the old tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "answer",
+   "section": "198",
+   "amount": 1950,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-025",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I sold listed shares on 26-Feb-2026 that I had bought on 13/11/2023, with a profit of ₹1,70,000. My taxable income apart from this is Rs 16 lakh. I am on the old tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 5850,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-026",
+  "category": "eq_lt",
+  "lang": "hinglish",
+  "question": "28/03/2025 ko flexi cap fund units beche, 11 December 2020 ko kharide the, Rs 1.2 lakh ka munafa hua. Meri salary Rs 26 lakh hai. Naya regime hai. Koi aur gain nahi hai. Tax kitna hoga?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 0,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-027",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I sold Nifty 50 index fund units on 2024-01-10 that I had bought on August 1, 2021, with a profit of Rs 3,90,000. My taxable income apart from this is Rs 39 lakh. I am on the old tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 30160,
+   "rate": 0.1
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-028",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I bought flexi cap fund units on 2023-06-01 for Rs 1,90,000 and sold them on 9-Feb-2025 for Rs 3.8 lakh. My taxable income apart from this is Rs 16 lakh. I am on the old tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 8450,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-029",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I sold equity mutual fund units on 2024-10-31 that I had bought on 12-Feb-2022, with a profit of Rs 2,50,000. My taxable income apart from this is Rs 35,00,000. I am on the new tax regime. I already booked Rs 1,20,000 of equity LTCG earlier this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "ask",
+   "askFor": "ltcgSoFarPreCutover"
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-030",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I sold flexi cap fund units on 29 October 2025 after holding them for 53 months and made a profit of Rs 0.9 lakh. My taxable income apart from this is Rs 20,00,000. I am on the new tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 0,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-031",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I bought listed shares on 4-May-2023 for ₹40,000 and sold them on 2025-11-04 for ₹3,70,000. My taxable income apart from this is ₹30,00,000. I am on the old tax regime. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 26650,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-032",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I sold equity fund units on 9-Jun-2025 after holding them for 39 months and made a profit of Rs 70,000. My taxable income apart from this is Rs 26,00,000. I am on the new tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 0,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-033",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I sold equity fund units on October 11, 2025 after holding them for 27 months and made a profit of ₹3,50,000. My taxable income apart from this is Rs 22 lakh. I am on the old tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 29250,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-034",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I sold flexi cap fund units on 5-Aug-2024 that I had bought on 29/05/2021, with a profit of Rs 3,60,000. My taxable income apart from this is Rs 33 lakh. I am on the old tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 30550,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-035",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I sold listed shares on 5-Nov-2026 that I had bought on 20 March 2025, with a profit of Rs 2.1 lakh. My taxable income apart from this is Rs 24,00,000. I am on the old tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "answer",
+   "section": "198",
+   "amount": 11050,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-036",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I bought equity fund units on 1-Jun-2024 for Rs 1,00,000 and sold them on 2026-11-13 for Rs 2.1 lakh. My taxable income apart from this is Rs 40,00,000. I am on the old tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "198",
+   "amount": 0,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-037",
+  "category": "eq_lt",
+  "lang": "hinglish",
+  "question": "19-May-2024 ko flexi cap fund units beche, 2-Feb-2021 ko kharide the, Rs 90,000 ka munafa hua. Meri salary Rs 25 lakh hai. Naya regime hai. Koi aur gain nahi hai. Kitna tax lagega?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 0,
+   "rate": 0.1
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-038",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I sold listed equity shares on 21 July 2024 after holding them for 17 months and made a profit of Rs 1,40,000. My taxable income apart from this is ₹20,00,000. I am on the old tax regime. I already booked Rs 1.5 lakh of equity LTCG earlier this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "ask",
+   "askFor": "ltcgSoFarPreCutover"
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-039",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I sold equity mutual fund units on November 16, 2026 that I had bought on September 5, 2025, with a profit of Rs 3.2 lakh. My taxable income apart from this is Rs 25 lakh. I am on the old tax regime. I already booked Rs 1.4 lakh of equity LTCG earlier this year. How much tax will I pay?",
+  "gold": {
+   "action": "answer",
+   "section": "198",
+   "amount": 41600,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-040",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I sold listed shares on 2023-07-06 that I had bought on 2021-09-16, with a profit of Rs 1.6 lakh. My taxable income apart from this is Rs 23 lakh. I am on the old tax regime. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 6240,
+   "rate": 0.1
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-041",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I sold equity mutual fund units on 28/12/2024 that I had bought on 2020-05-16, with a profit of Rs 3,30,000. My taxable income apart from this is ₹36,00,000. I am on the old tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 26650,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-042",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I sold Nifty 50 index fund units on 26 August 2025 that I had bought on 7 September 2022, with a profit of Rs 2.8 lakh. My taxable income apart from this is ₹19,00,000. I am on the new tax regime. I already booked Rs 40,000 of equity LTCG earlier this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 25350,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-043",
+  "category": "eq_lt",
+  "lang": "hinglish",
+  "question": "May 26, 2024 ko listed equity shares beche, 21 May 2022 ko kharide the, Rs 2.9 lakh ka munafa hua. Meri salary ₹19,00,000 hai. Purana regime hai. Koi aur gain nahi hai. Kitna tax lagega?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 17160,
+   "rate": 0.1
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-044",
+  "category": "eq_lt",
+  "lang": "hinglish",
+  "question": "4 August 2023 ko listed shares beche, 3-Feb-2022 ko kharide the, Rs 2.1 lakh ka munafa hua. Meri salary ₹27,00,000 hai. Purana regime hai. Is saal pehle hi Rs 1.5 lakh LTCG booked hai. Kitna tax lagega?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 21840,
+   "rate": 0.1
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-045",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I bought listed equity shares on 20/05/2024 for Rs 70,000 and sold them on July 27, 2025 for Rs 4,50,000. My taxable income apart from this is Rs 38,00,000. I am on the old tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 33150,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-046",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I sold listed equity shares on 30-Jul-2023 that I had bought on 28 September 2019, with a profit of Rs 2 lakh. My taxable income apart from this is Rs 20 lakh. I am on the old tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 10400,
+   "rate": 0.1
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-047",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I bought equity fund units on 28/06/2024 for Rs 0.3 lakh and sold them on June 11, 2026 for ₹1,80,000. My taxable income apart from this is ₹36,00,000. I am on the new tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "answer",
+   "section": "198",
+   "amount": 3250,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-048",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I sold flexi cap fund units on 15-Jul-2024 that I had bought on December 29, 2019, with a profit of Rs 90,000. My taxable income apart from this is Rs 26,00,000. I am on the old tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 0,
+   "rate": 0.1
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-049",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I bought flexi cap fund units on 22/10/2019 for Rs 2,50,000 and sold them on 1-Oct-2023 for Rs 5,90,000. My taxable income apart from this is Rs 24 lakh. I am on the new tax regime. I already booked Rs 1,40,000 of equity LTCG earlier this year. How much tax will I pay?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 35360,
+   "rate": 0.1
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-050",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I bought equity fund units on June 12, 2018 for Rs 1.3 lakh and sold them on 15-May-2023 for ₹1,80,000. My taxable income apart from this is Rs 29,00,000. I am on the old tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 0,
+   "rate": 0.1
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-051",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I bought listed equity shares on 16 May 2020 for Rs 2,60,000 and sold them on 5 March 2024 for Rs 5.5 lakh. My taxable income apart from this is ₹40,00,000. I am on the new tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 19760,
+   "rate": 0.1
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-052",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I sold Nifty 50 index fund units on 2-Oct-2023 after holding them for 28 months and made a profit of Rs 1.7 lakh. My taxable income apart from this is Rs 15 lakh. I am on the new tax regime. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 7280,
+   "rate": 0.1
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-053",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I bought listed shares on 9 September 2023 for Rs 2.9 lakh and sold them on 14-Aug-2026 for ₹5,80,000. My taxable income apart from this is Rs 28,00,000. I am on the new tax regime. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "answer",
+   "section": "198",
+   "amount": 21450,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-054",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I bought listed shares on 4-Feb-2022 for Rs 3 lakh and sold them on 7-Apr-2025 for Rs 3.6 lakh. My taxable income apart from this is ₹26,00,000. I am on the new tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 0,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-055",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I bought equity mutual fund units on 6-May-2021 for ₹2,20,000 and sold them on 13/02/2026 for Rs 3,70,000. My taxable income apart from this is Rs 38 lakh. I am on the new tax regime. I already booked Rs 1,20,000 of equity LTCG earlier this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 18850,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-056",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I sold listed shares on 2026-05-24 after holding them for 27 months and made a profit of Rs 2 lakh. My taxable income apart from this is Rs 29 lakh. I am on the old tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "198",
+   "amount": 9750,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-057",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I sold listed equity shares on 2026-08-31 that I had bought on September 12, 2021, with a profit of Rs 1.7 lakh. My taxable income apart from this is Rs 21,00,000. I am on the old tax regime. I already booked Rs 1,30,000 of equity LTCG earlier this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "198",
+   "amount": 22100,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-058",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I sold flexi cap fund units on August 4, 2024 after holding them for 54 months and made a profit of Rs 3.2 lakh. My taxable income apart from this is Rs 15 lakh. I am on the old tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 25350,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-059",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I bought listed equity shares on January 15, 2023 for Rs 40,000 and sold them on 30-Mar-2025 for Rs 2.9 lakh. My taxable income apart from this is Rs 22 lakh. I am on the new tax regime. I already booked Rs 1,30,000 of equity LTCG earlier this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "ask",
+   "askFor": "ltcgSoFarPreCutover"
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-060",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I sold equity mutual fund units on 8-Jan-2024 after holding them for 45 months and made a profit of Rs 1 lakh. My taxable income apart from this is ₹19,00,000. I am on the old tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 0,
+   "rate": 0.1
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-061",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I sold listed equity shares on 2025-08-02 after holding them for 32 months and made a profit of Rs 1.1 lakh. My taxable income apart from this is Rs 28,00,000. I am on the old tax regime. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 0,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-062",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I sold equity fund units on 16 December 2026 that I had bought on August 5, 2024, with a profit of Rs 2.2 lakh. My taxable income apart from this is Rs 24 lakh. I am on the old tax regime. I already booked ₹80,000 of equity LTCG earlier this year. How much tax will I pay?",
+  "gold": {
+   "action": "answer",
+   "section": "198",
+   "amount": 22750,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-063",
+  "category": "eq_lt",
+  "lang": "hinglish",
+  "question": "Maine 30-Sep-2024 ko flexi cap fund units Rs 80,000 mein kharide aur 20 May 2026 ko Rs 2,40,000 mein beche. Meri salary Rs 19 lakh hai. Naya regime hai. Koi aur gain nahi hai. Tax kitna hoga?",
+  "gold": {
+   "action": "answer",
+   "section": "198",
+   "amount": 4550,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-064",
+  "category": "eq_lt",
+  "lang": "en",
+  "question": "I sold equity fund units on 1-Dec-2023 that I had bought on 2021-04-20, with a profit of Rs 1,40,000. My taxable income apart from this is Rs 25 lakh. I am on the old tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 4160,
+   "rate": 0.1
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-065",
+  "category": "eq_st",
+  "lang": "en",
+  "question": "I sold flexi cap fund units on 31-Jan-2026 that I had bought on 8-Feb-2025, with a profit of Rs 3.8 lakh. My taxable income apart from this is Rs 35 lakh. I am on the old tax regime. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "amount": 79040,
+   "rate": 0.2
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-066",
+  "category": "eq_st",
+  "lang": "en",
+  "question": "I sold listed shares on 2-Jun-2025 that I had bought on 21/11/2024, with a profit of ₹70,000. My taxable income apart from this is Rs 25 lakh. I am on the new tax regime. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "amount": 14560,
+   "rate": 0.2
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-067",
+  "category": "eq_st",
+  "lang": "hinglish",
+  "question": "26 November 2025 ko listed shares beche, April 21, 2025 ko kharide the, ₹3,80,000 ka munafa hua. Meri salary Rs 22,00,000 hai. Naya regime hai. Koi aur gain nahi hai. Kitna tax lagega?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "amount": 79040,
+   "rate": 0.2
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-068",
+  "category": "eq_st",
+  "lang": "hinglish",
+  "question": "April 28, 2023 ko equity mutual fund units beche, 2023-02-18 ko kharide the, Rs 3.3 lakh ka munafa hua. Meri salary Rs 40,00,000 hai. Naya regime hai. Koi aur gain nahi hai. Kitna tax lagega?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "amount": 51480,
+   "rate": 0.15
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-069",
+  "category": "eq_st",
+  "lang": "en",
+  "question": "I sold equity mutual fund units on March 22, 2025 after holding them for 6 months and made a profit of Rs 3.3 lakh. My taxable income apart from this is Rs 27 lakh. I am on the new tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "amount": 68640,
+   "rate": 0.2
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-070",
+  "category": "eq_st",
+  "lang": "en",
+  "question": "I sold Nifty 50 index fund units on December 28, 2026 that I had bought on 28/08/2026, with a profit of Rs 0.7 lakh. My taxable income apart from this is ₹30,00,000. I am on the new tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "196",
+   "amount": 14560,
+   "rate": 0.2
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-071",
+  "category": "eq_st",
+  "lang": "en",
+  "question": "I sold Nifty 50 index fund units on 21/03/2025 that I had bought on July 5, 2024, with a profit of ₹60,000. My taxable income apart from this is Rs 36 lakh. I am on the old tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "amount": 12480,
+   "rate": 0.2
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-072",
+  "category": "eq_st",
+  "lang": "en",
+  "question": "I sold equity fund units on 9 June 2024 that I had bought on 2024-04-04, with a profit of Rs 2,00,000. My taxable income apart from this is ₹15,00,000. I am on the new tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "amount": 31200,
+   "rate": 0.15
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-073",
+  "category": "eq_st",
+  "lang": "en",
+  "question": "I sold Nifty 50 index fund units on 28 October 2025 that I had bought on 2024-12-15, with a profit of ₹3,30,000. My taxable income apart from this is ₹33,00,000. I am on the new tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "amount": 68640,
+   "rate": 0.2
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-074",
+  "category": "eq_st",
+  "lang": "en",
+  "question": "I bought listed shares on 25/07/2025 for Rs 2,90,000 and sold them on 11 March 2026 for Rs 6,80,000. My taxable income apart from this is Rs 26 lakh. I am on the old tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "amount": 81120,
+   "rate": 0.2
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-075",
+  "category": "eq_st",
+  "lang": "en",
+  "question": "I sold equity fund units on 27 May 2024 after holding them for 3 months and made a profit of ₹30,000. My taxable income apart from this is Rs 20 lakh. I am on the new tax regime. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "amount": 4680,
+   "rate": 0.15
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-076",
+  "category": "eq_st",
+  "lang": "en",
+  "question": "I sold equity mutual fund units on August 4, 2024 that I had bought on 22 May 2024, with a profit of Rs 1.9 lakh. My taxable income apart from this is Rs 34 lakh. I am on the new tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "amount": 39520,
+   "rate": 0.2
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-077",
+  "category": "eq_st",
+  "lang": "en",
+  "question": "I sold listed equity shares on November 1, 2025 after holding them for 2 months and made a profit of Rs 1.2 lakh. My taxable income apart from this is Rs 27 lakh. I am on the old tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "amount": 24960,
+   "rate": 0.2
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-078",
+  "category": "eq_st",
+  "lang": "hinglish",
+  "question": "30/03/2024 ko Nifty 50 index fund units beche, 12-May-2023 ko kharide the, ₹80,000 ka munafa hua. Meri salary Rs 26 lakh hai. Naya regime hai. Koi aur gain nahi hai. Kitna tax lagega?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "amount": 12480,
+   "rate": 0.15
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-079",
+  "category": "eq_st",
+  "lang": "hinglish",
+  "question": "15/12/2025 ko equity mutual fund units beche, 2025-02-07 ko kharide the, ₹3,70,000 ka munafa hua. Meri salary Rs 23 lakh hai. Purana regime hai. Koi aur gain nahi hai. Kitna tax lagega?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "amount": 76960,
+   "rate": 0.2
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-080",
+  "category": "eq_st",
+  "lang": "en",
+  "question": "I sold listed equity shares on 2025-12-02 that I had bought on 23-Feb-2025, with a profit of Rs 0.9 lakh. My taxable income apart from this is ₹35,00,000. I am on the new tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "amount": 18720,
+   "rate": 0.2
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-081",
+  "category": "eq_st",
+  "lang": "en",
+  "question": "I bought equity mutual fund units on August 1, 2025 for Rs 0.3 lakh and sold them on July 5, 2026 for Rs 1.6 lakh. My taxable income apart from this is ₹22,00,000. I am on the old tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "196",
+   "amount": 27040,
+   "rate": 0.2
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-082",
+  "category": "eq_st",
+  "lang": "en",
+  "question": "I sold equity mutual fund units on 16/09/2024 after holding them for 6 months and made a profit of Rs 0.6 lakh. My taxable income apart from this is Rs 31,00,000. I am on the old tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "amount": 12480,
+   "rate": 0.2
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-083",
+  "category": "eq_st",
+  "lang": "en",
+  "question": "I sold equity mutual fund units on 2024-02-25 that I had bought on 13-Apr-2023, with a profit of ₹2,30,000. My taxable income apart from this is Rs 33,00,000. I am on the new tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "amount": 35880,
+   "rate": 0.15
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-084",
+  "category": "eq_st",
+  "lang": "en",
+  "question": "I bought equity fund units on 28/07/2025 for ₹2,70,000 and sold them on May 30, 2026 for ₹5,10,000. My taxable income apart from this is Rs 21 lakh. I am on the old tax regime. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "answer",
+   "section": "196",
+   "amount": 49920,
+   "rate": 0.2
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-085",
+  "category": "eq_st",
+  "lang": "en",
+  "question": "I sold listed shares on February 5, 2026 that I had bought on 25/02/2025, with a profit of Rs 1 lakh. My taxable income apart from this is Rs 30 lakh. I am on the new tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "amount": 20800,
+   "rate": 0.2
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-086",
+  "category": "eq_st",
+  "lang": "en",
+  "question": "I bought equity fund units on April 10, 2025 for Rs 2.5 lakh and sold them on 10-Jan-2026 for ₹6,20,000. My taxable income apart from this is Rs 22 lakh. I am on the old tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "amount": 76960,
+   "rate": 0.2
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-087",
+  "category": "eq_st",
+  "lang": "en",
+  "question": "I sold flexi cap fund units on 5 April 2024 after holding them for 4 months and made a profit of Rs 50,000. My taxable income apart from this is Rs 18 lakh. I am on the old tax regime. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "amount": 7800,
+   "rate": 0.15
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-088",
+  "category": "eq_st",
+  "lang": "en",
+  "question": "I sold equity mutual fund units on 6-Aug-2025 that I had bought on 2025-02-18, with a profit of Rs 2,50,000. My taxable income apart from this is Rs 18 lakh. I am on the new tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "amount": 52000,
+   "rate": 0.2
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-089",
+  "category": "eq_st",
+  "lang": "en",
+  "question": "I sold Nifty 50 index fund units on 21 September 2026 after holding them for 9 months and made a profit of Rs 0.9 lakh. My taxable income apart from this is Rs 32 lakh. I am on the old tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "answer",
+   "section": "196",
+   "amount": 18720,
+   "rate": 0.2
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-090",
+  "category": "eq_st",
+  "lang": "en",
+  "question": "I sold listed shares on 2027-02-03 that I had bought on 14/02/2026, with a profit of Rs 3.4 lakh. My taxable income apart from this is Rs 16 lakh. I am on the old tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "196",
+   "amount": 70720,
+   "rate": 0.2
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-091",
+  "category": "eq_st",
+  "lang": "en",
+  "question": "I sold listed equity shares on 10 October 2023 after holding them for 3 months and made a profit of Rs 1,70,000. My taxable income apart from this is ₹28,00,000. I am on the new tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "amount": 26520,
+   "rate": 0.15
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-092",
+  "category": "eq_st",
+  "lang": "en",
+  "question": "I bought Nifty 50 index fund units on 28/04/2023 for Rs 1.6 lakh and sold them on 1-Apr-2024 for Rs 2 lakh. My taxable income apart from this is Rs 20,00,000. I am on the old tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "amount": 6240,
+   "rate": 0.15
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-093",
+  "category": "eq_st",
+  "lang": "en",
+  "question": "I sold listed shares on May 29, 2023 after holding them for 2 months and made a profit of ₹90,000. My taxable income apart from this is Rs 17 lakh. I am on the new tax regime. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "amount": 14040,
+   "rate": 0.15
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-094",
+  "category": "eq_st",
+  "lang": "hinglish",
+  "question": "June 22, 2024 ko equity mutual fund units beche, 17/02/2024 ko kharide the, Rs 2,60,000 ka munafa hua. Meri salary Rs 35 lakh hai. Naya regime hai. Koi aur gain nahi hai. Tax kitna hoga?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "amount": 40560,
+   "rate": 0.15
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-095",
+  "category": "eq_st",
+  "lang": "en",
+  "question": "I sold flexi cap fund units on 2027-01-06 that I had bought on 29 January 2026, with a profit of ₹1,80,000. My taxable income apart from this is ₹22,00,000. I am on the new tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "196",
+   "amount": 37440,
+   "rate": 0.2
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-096",
+  "category": "eq_st",
+  "lang": "en",
+  "question": "I bought listed shares on 19 March 2023 for Rs 2,50,000 and sold them on 26-Nov-2023 for Rs 5,60,000. My taxable income apart from this is Rs 36 lakh. I am on the new tax regime. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "amount": 48360,
+   "rate": 0.15
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-097",
+  "category": "eq_st",
+  "lang": "en",
+  "question": "I sold listed equity shares on 2024-02-01 that I had bought on 15/11/2023, with a profit of Rs 1.4 lakh. My taxable income apart from this is ₹37,00,000. I am on the old tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "amount": 21840,
+   "rate": 0.15
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-098",
+  "category": "eq_st",
+  "lang": "en",
+  "question": "I sold Nifty 50 index fund units on 1-Aug-2024 that I had bought on February 16, 2024, with a profit of Rs 3,80,000. My taxable income apart from this is Rs 36 lakh. I am on the new tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "amount": 79040,
+   "rate": 0.2
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-099",
+  "category": "eq_st",
+  "lang": "en",
+  "question": "I sold listed equity shares on 30/09/2026 that I had bought on 13-Feb-2026, with a profit of Rs 3,00,000. My taxable income apart from this is Rs 21 lakh. I am on the old tax regime. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "answer",
+   "section": "196",
+   "amount": 62400,
+   "rate": 0.2
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-100",
+  "category": "eq_st",
+  "lang": "en",
+  "question": "I bought equity mutual fund units on 10-Sep-2025 for Rs 1.8 lakh and sold them on 16-Apr-2026 for Rs 3,60,000. My taxable income apart from this is Rs 37 lakh. I am on the new tax regime. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "answer",
+   "section": "196",
+   "amount": 37440,
+   "rate": 0.2
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-101",
+  "category": "eq_st",
+  "lang": "en",
+  "question": "I bought listed shares on 25-Oct-2023 for Rs 0.5 lakh and sold them on 6-Apr-2024 for Rs 3,10,000. My taxable income apart from this is Rs 16 lakh. I am on the old tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "amount": 40560,
+   "rate": 0.15
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-102",
+  "category": "eq_st",
+  "lang": "en",
+  "question": "I sold listed equity shares on 15-Apr-2026 that I had bought on 30 November 2025, with a profit of ₹2,80,000. My taxable income apart from this is Rs 17 lakh. I am on the new tax regime. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "answer",
+   "section": "196",
+   "amount": 58240,
+   "rate": 0.2
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-103",
+  "category": "eq_st",
+  "lang": "en",
+  "question": "I bought Nifty 50 index fund units on 5 August 2023 for Rs 30,000 and sold them on 16/06/2024 for Rs 0.7 lakh. My taxable income apart from this is Rs 20 lakh. I am on the new tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "amount": 6240,
+   "rate": 0.15
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-104",
+  "category": "eq_st",
+  "lang": "en",
+  "question": "I bought equity mutual fund units on 28-Feb-2024 for Rs 1.7 lakh and sold them on 2024-10-12 for Rs 5,30,000. My taxable income apart from this is Rs 29 lakh. I am on the old tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "amount": 74880,
+   "rate": 0.2
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-105",
+  "category": "eq_st",
+  "lang": "en",
+  "question": "I bought listed shares on 3-Nov-2025 for Rs 1.5 lakh and sold them on 23 May 2026 for Rs 5.1 lakh. My taxable income apart from this is Rs 15 lakh. I am on the old tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "196",
+   "amount": 74880,
+   "rate": 0.2
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-106",
+  "category": "eq_st",
+  "lang": "hinglish",
+  "question": "2024-03-17 ko listed shares beche, 9-Sep-2023 ko kharide the, Rs 0.3 lakh ka munafa hua. Meri salary Rs 40,00,000 hai. Purana regime hai. Koi aur gain nahi hai. Kitna tax lagega?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "amount": 4680,
+   "rate": 0.15
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-107",
+  "category": "eq_st",
+  "lang": "en",
+  "question": "I sold listed equity shares on 3 February 2027 after holding them for 5 months and made a profit of Rs 1.7 lakh. My taxable income apart from this is ₹21,00,000. I am on the old tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "196",
+   "amount": 35360,
+   "rate": 0.2
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-108",
+  "category": "cutover",
+  "lang": "en",
+  "question": "I sold flexi cap fund units on 2024-07-18 after holding them for 18 months and made a profit of Rs 2,80,000. My taxable income apart from this is ₹36,00,000. I am on the old tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 16120,
+   "rate": 0.1
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-109",
+  "category": "cutover",
+  "lang": "en",
+  "question": "I sold equity mutual fund units on 2024-07-18 after holding them for 32 months and made a profit of ₹3,90,000. My taxable income apart from this is ₹19,00,000. I am on the new tax regime. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 27560,
+   "rate": 0.1
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-110",
+  "category": "cutover",
+  "lang": "en",
+  "question": "I sold Nifty 50 index fund units on 14-Jul-2024 after holding them for 18 months and made a profit of Rs 2 lakh. My taxable income apart from this is Rs 29 lakh. I am on the old tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 7800,
+   "rate": 0.1
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-111",
+  "category": "cutover",
+  "lang": "en",
+  "question": "I sold Nifty 50 index fund units on July 16, 2024 that I had bought on 2-Apr-2021, with a profit of Rs 1.3 lakh. My taxable income apart from this is ₹26,00,000. I am on the old tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 520,
+   "rate": 0.1
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-112",
+  "category": "cutover",
+  "lang": "en",
+  "question": "I bought Nifty 50 index fund units on 7-Dec-2022 for Rs 2,80,000 and sold them on 19/07/2024 for ₹5,30,000. My taxable income apart from this is Rs 40 lakh. I am on the old tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 13000,
+   "rate": 0.1
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-113",
+  "category": "cutover",
+  "lang": "en",
+  "question": "I sold flexi cap fund units on 4 August 2024 after holding them for 15 months and made a profit of Rs 40,000. My taxable income apart from this is Rs 31 lakh. I am on the new tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 0,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-114",
+  "category": "cutover",
+  "lang": "en",
+  "question": "I sold Nifty 50 index fund units on July 30, 2024 after holding them for 31 months and made a profit of Rs 0.6 lakh. My taxable income apart from this is Rs 27,00,000. I am on the old tax regime. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 0,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-115",
+  "category": "cutover",
+  "lang": "en",
+  "question": "I sold Nifty 50 index fund units on 2024-07-27 after holding them for 16 months and made a profit of ₹1,30,000. My taxable income apart from this is Rs 18 lakh. I am on the new tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 650,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-116",
+  "category": "cutover",
+  "lang": "en",
+  "question": "I sold equity mutual fund units on July 30, 2024 after holding them for 35 months and made a profit of Rs 1 lakh. My taxable income apart from this is ₹18,00,000. I am on the old tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 0,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-117",
+  "category": "cutover",
+  "lang": "en",
+  "question": "I bought equity mutual fund units on 31/01/2022 for Rs 2 lakh and sold them on 31/07/2024 for Rs 6 lakh. My taxable income apart from this is ₹20,00,000. I am on the old tax regime. I already booked Rs 1 lakh of equity LTCG earlier this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "ask",
+   "askFor": "ltcgSoFarPreCutover"
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-118",
+  "category": "cutover",
+  "lang": "en",
+  "question": "I sold equity fund units on 2024-07-14 after holding them for 3 months and made a profit of Rs 1.1 lakh. My taxable income apart from this is Rs 21,00,000. I am on the old tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "amount": 17160,
+   "rate": 0.15
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-119",
+  "category": "cutover",
+  "lang": "en",
+  "question": "I sold listed equity shares on 2024-07-22 after holding them for 10 months and made a profit of Rs 1,30,000. My taxable income apart from this is ₹33,00,000. I am on the old tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "amount": 20280,
+   "rate": 0.15
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-120",
+  "category": "cutover",
+  "lang": "en",
+  "question": "I sold listed equity shares on 11 July 2024 after holding them for 5 months and made a profit of Rs 2,20,000. My taxable income apart from this is Rs 37 lakh. I am on the old tax regime. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "amount": 34320,
+   "rate": 0.15
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-121",
+  "category": "cutover",
+  "lang": "en",
+  "question": "I sold listed equity shares on 12 July 2024 after holding them for 7 months and made a profit of ₹3,20,000. My taxable income apart from this is Rs 28,00,000. I am on the new tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "amount": 49920,
+   "rate": 0.15
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-122",
+  "category": "cutover",
+  "lang": "en",
+  "question": "I sold Nifty 50 index fund units on 19-Jul-2024 that I had bought on 12-Nov-2023, with a profit of ₹1,50,000. My taxable income apart from this is ₹35,00,000. I am on the new tax regime. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "amount": 23400,
+   "rate": 0.15
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-123",
+  "category": "cutover",
+  "lang": "en",
+  "question": "I bought equity mutual fund units on 19 December 2023 for ₹2,80,000 and sold them on 3 August 2024 for ₹4,70,000. My taxable income apart from this is Rs 15 lakh. I am on the new tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "amount": 39520,
+   "rate": 0.2
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-124",
+  "category": "cutover",
+  "lang": "en",
+  "question": "I sold flexi cap fund units on 2024-08-05 that I had bought on January 4, 2024, with a profit of Rs 1.8 lakh. My taxable income apart from this is Rs 34,00,000. I am on the old tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "amount": 37440,
+   "rate": 0.2
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-125",
+  "category": "cutover",
+  "lang": "en",
+  "question": "I bought equity mutual fund units on 2-May-2024 for Rs 0.9 lakh and sold them on 5-Aug-2024 for Rs 2.8 lakh. My taxable income apart from this is Rs 37 lakh. I am on the new tax regime. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "amount": 39520,
+   "rate": 0.2
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-126",
+  "category": "cutover",
+  "lang": "en",
+  "question": "I sold flexi cap fund units on 29 July 2024 that I had bought on 2024-05-24, with a profit of Rs 3,90,000. My taxable income apart from this is Rs 30 lakh. I am on the new tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "amount": 81120,
+   "rate": 0.2
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-127",
+  "category": "cutover",
+  "lang": "en",
+  "question": "I bought flexi cap fund units on 21/01/2024 for Rs 3,00,000 and sold them on 2024-07-25 for Rs 5.6 lakh. My taxable income apart from this is Rs 30 lakh. I am on the new tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "amount": 54080,
+   "rate": 0.2
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-128",
+  "category": "debt",
+  "lang": "en",
+  "question": "I bought corporate bond fund units on 12-Sep-2023 for Rs 2.6 lakh and sold them on 2024-01-23 for ₹4,80,000. My taxable income apart from this is ₹27,00,000. I am on the old tax regime. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "answer",
+   "section": "50AA",
+   "amount": 68640,
+   "rate": null
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-129",
+  "category": "debt",
+  "lang": "en",
+  "question": "I sold debt fund units on 2-Apr-2025 after holding them for 18 months and made a profit of ₹3,40,000. My taxable income apart from this is Rs 24,00,000. I am on the new tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "answer",
+   "section": "50AA",
+   "amount": 106080,
+   "rate": null
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-130",
+  "category": "debt",
+  "lang": "en",
+  "question": "I sold corporate bond fund units on 9-Sep-2025 after holding them for 8 months and made a profit of Rs 3,40,000. My taxable income apart from this is ₹29,00,000. I am on the new tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "50AA",
+   "amount": 106080,
+   "rate": null
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-131",
+  "category": "debt",
+  "lang": "en",
+  "question": "I sold corporate bond fund units on 29-Mar-2025 after holding them for 4 months and made a profit of Rs 2,20,000. My taxable income apart from this is Rs 36,00,000. I am on the new tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "answer",
+   "section": "50AA",
+   "amount": 68640,
+   "rate": null
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-132",
+  "category": "debt",
+  "lang": "en",
+  "question": "I sold liquid fund units on 27/11/2025 after holding them for 13 months and made a profit of Rs 0.4 lakh. My taxable income apart from this is Rs 19 lakh. I am on the new tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "50AA",
+   "amount": 8320,
+   "rate": null
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-133",
+  "category": "debt",
+  "lang": "en",
+  "question": "I bought liquid fund units on 16 July 2023 for Rs 0.9 lakh and sold them on 2024-01-15 for Rs 4,60,000. My taxable income apart from this is Rs 23,00,000. I am on the old tax regime. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "answer",
+   "section": "50AA",
+   "amount": 115440,
+   "rate": null
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-134",
+  "category": "debt",
+  "lang": "en",
+  "question": "I sold debt fund units on 2024-12-31 after holding them for 17 months and made a profit of ₹60,000. My taxable income apart from this is Rs 21 lakh. I am on the new tax regime. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "answer",
+   "section": "50AA",
+   "amount": 18720,
+   "rate": null
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-135",
+  "category": "debt",
+  "lang": "en",
+  "question": "I sold corporate bond fund units on 30-Jul-2025 after holding them for 15 months and made a profit of Rs 1.6 lakh. My taxable income apart from this is ₹27,00,000. I am on the new tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "answer",
+   "section": "50AA",
+   "amount": 49920,
+   "rate": null
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-136",
+  "category": "debt",
+  "lang": "en",
+  "question": "I bought corporate bond fund units on 2023-08-22 for Rs 0.6 lakh and sold them on 2024-08-22 for Rs 4,30,000. My taxable income apart from this is Rs 15 lakh. I am on the new tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "50AA",
+   "amount": 115440,
+   "rate": null
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-137",
+  "category": "debt",
+  "lang": "en",
+  "question": "I bought corporate bond fund units on 25-Apr-2023 for Rs 1,40,000 and sold them on 2023-12-13 for Rs 3.6 lakh. My taxable income apart from this is ₹30,00,000. I am on the new tax regime. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "answer",
+   "section": "50AA",
+   "amount": 68640,
+   "rate": null
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-138",
+  "category": "debt",
+  "lang": "hinglish",
+  "question": "24/06/2024 ko debt fund units beche, 18 August 2023 ko kharide the, ₹2,30,000 ka munafa hua. Meri salary Rs 19 lakh hai. Naya regime hai. Koi aur gain nahi hai. Kitna tax lagega?",
+  "gold": {
+   "action": "answer",
+   "section": "50AA",
+   "amount": 71760,
+   "rate": null
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-139",
+  "category": "debt",
+  "lang": "hinglish",
+  "question": "2023-10-16 ko corporate bond fund units beche, 18/06/2023 ko kharide the, ₹60,000 ka munafa hua. Meri salary Rs 26,00,000 hai. Purana regime hai. Koi aur gain nahi hai. Tax kitna hoga?",
+  "gold": {
+   "action": "answer",
+   "section": "50AA",
+   "amount": 18720,
+   "rate": null
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-140",
+  "category": "debt",
+  "lang": "en",
+  "question": "I sold liquid fund units on 2026-11-01 that I had bought on 2025-08-28, with a profit of ₹1,00,000. My taxable income apart from this is Rs 38 lakh. I am on the old tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "abstain",
+   "reason": "unverified_section",
+   "section": null
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-141",
+  "category": "debt",
+  "lang": "en",
+  "question": "I bought corporate bond fund units on 2024-06-30 for Rs 1,10,000 and sold them on April 9, 2026 for Rs 4,20,000. My taxable income apart from this is Rs 15,00,000. I am on the new tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "abstain",
+   "reason": "unverified_section",
+   "section": null
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-142",
+  "category": "debt",
+  "lang": "en",
+  "question": "I bought liquid fund units on 29-Jul-2025 for Rs 1.7 lakh and sold them on July 18, 2026 for Rs 5.6 lakh. My taxable income apart from this is Rs 23 lakh. I am on the new tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "abstain",
+   "reason": "unverified_section",
+   "section": null
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-143",
+  "category": "debt",
+  "lang": "en",
+  "question": "I sold corporate bond fund units on 24/11/2026 that I had bought on 10-May-2024, with a profit of Rs 3.9 lakh. My taxable income apart from this is ₹29,00,000. I am on the new tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "abstain",
+   "reason": "unverified_section",
+   "section": null
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-144",
+  "category": "debt",
+  "lang": "en",
+  "question": "I bought corporate bond fund units on 2024-07-24 for Rs 1,80,000 and sold them on 6-Dec-2026 for Rs 4.4 lakh. My taxable income apart from this is Rs 17,00,000. I am on the new tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "abstain",
+   "reason": "unverified_section",
+   "section": null
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-145",
+  "category": "debt",
+  "lang": "en",
+  "question": "I bought debt fund units on 2026-01-24 for Rs 1.1 lakh and sold them on November 25, 2026 for Rs 4.2 lakh. My taxable income apart from this is ₹33,00,000. I am on the old tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "abstain",
+   "reason": "unverified_section",
+   "section": null
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-146",
+  "category": "debt",
+  "lang": "en",
+  "question": "I bought liquid fund units on 2024-06-29 for ₹40,000 and sold them on 2026-11-10 for ₹4,20,000. My taxable income apart from this is Rs 31 lakh. I am on the old tax regime. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "abstain",
+   "reason": "unverified_section",
+   "section": null
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-147",
+  "category": "debt",
+  "lang": "hinglish",
+  "question": "November 2, 2026 ko liquid fund units beche, 26/07/2025 ko kharide the, Rs 4 lakh ka munafa hua. Meri salary ₹21,00,000 hai. Naya regime hai. Koi aur gain nahi hai. Tax kitna hoga?",
+  "gold": {
+   "action": "abstain",
+   "reason": "unverified_section",
+   "section": null
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-148",
+  "category": "debt",
+  "lang": "en",
+  "question": "I sold corporate bond fund units on May 31, 2026 that I had bought on 23/01/2022, with a profit of Rs 2,70,000. My taxable income apart from this is ₹20,00,000. I am on the old tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "197",
+   "amount": 35100,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-149",
+  "category": "debt",
+  "lang": "en",
+  "question": "I sold debt fund units on 10-Sep-2026 after holding them for 57 months and made a profit of Rs 1.6 lakh. My taxable income apart from this is Rs 37 lakh. I am on the new tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "197",
+   "amount": 20800,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-150",
+  "category": "debt",
+  "lang": "hinglish",
+  "question": "Maine November 24, 2019 ko debt fund units ₹20,000 mein kharide aur 9-Sep-2025 ko ₹50,000 mein beche. Meri salary Rs 25,00,000 hai. Purana regime hai. Koi aur gain nahi hai. Tax kitna hoga?",
+  "gold": {
+   "action": "answer",
+   "section": "112",
+   "amount": 3900,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-151",
+  "category": "debt",
+  "lang": "hinglish",
+  "question": "Maine 6-Mar-2020 ko corporate bond fund units Rs 0.5 lakh mein kharide aur 12 April 2025 ko ₹2,30,000 mein beche. Meri salary ₹19,00,000 hai. Purana regime hai. Koi aur gain nahi hai. Tax kitna hoga?",
+  "gold": {
+   "action": "answer",
+   "section": "112",
+   "amount": 23400,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-152",
+  "category": "debt",
+  "lang": "hinglish",
+  "question": "26-Nov-2025 ko debt fund units beche, 24 July 2022 ko kharide the, Rs 2.8 lakh ka munafa hua. Meri salary Rs 32 lakh hai. Naya regime hai. Koi aur gain nahi hai. Kitna tax lagega?",
+  "gold": {
+   "action": "answer",
+   "section": "112",
+   "amount": 36400,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-153",
+  "category": "debt",
+  "lang": "en",
+  "question": "I sold debt fund units on 2026-01-08 that I had bought on 21 March 2021, with a profit of ₹4,00,000. My taxable income apart from this is ₹37,00,000. I am on the new tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "answer",
+   "section": "112",
+   "amount": 52000,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-154",
+  "category": "debt",
+  "lang": "en",
+  "question": "I sold debt fund units on 11-Oct-2026 after holding them for 84 months and made a profit of Rs 3.6 lakh. My taxable income apart from this is Rs 19,00,000. I am on the new tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "197",
+   "amount": 46800,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-155",
+  "category": "debt",
+  "lang": "en",
+  "question": "I bought debt fund units on November 1, 2020 for Rs 1.2 lakh and sold them on 1-Oct-2024 for Rs 2.9 lakh. My taxable income apart from this is ₹16,00,000. I am on the old tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "answer",
+   "section": "112",
+   "amount": 22100,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-156",
+  "category": "debt",
+  "lang": "en",
+  "question": "I sold corporate bond fund units on 21/02/2025 that I had bought on 7 December 2020, with a profit of Rs 1.1 lakh. My taxable income apart from this is Rs 33 lakh. I am on the old tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "answer",
+   "section": "112",
+   "amount": 14300,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-157",
+  "category": "debt",
+  "lang": "en",
+  "question": "I bought debt fund units on 8 May 2020 for Rs 0.3 lakh and sold them on 2025-05-18 for ₹1,60,000. My taxable income apart from this is Rs 30 lakh. I am on the new tax regime. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "answer",
+   "section": "112",
+   "amount": 16900,
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-158",
+  "category": "ask",
+  "lang": "en",
+  "question": "I bought equity mutual fund units on 6-Feb-2022 for Rs 2.1 lakh and sold them on 6-Oct-2023 for Rs 4.3 lakh. I am on the new tax regime. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "ask",
+   "askFor": "otherIncome"
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-159",
+  "category": "ask",
+  "lang": "en",
+  "question": "I bought equity mutual fund units on January 16, 2023 for Rs 1,30,000 and sold them on 16-Feb-2025 for Rs 3,40,000. I am on the new tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "ask",
+   "askFor": "otherIncome"
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-160",
+  "category": "ask",
+  "lang": "en",
+  "question": "I sold listed shares on 5-May-2024 that I had bought on 2020-05-05, with a profit of ₹2,40,000. I am on the old tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "ask",
+   "askFor": "otherIncome"
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-161",
+  "category": "ask",
+  "lang": "hinglish",
+  "question": "Maine 2022-06-15 ko equity mutual fund units Rs 0.2 lakh mein kharide aur 2026-05-15 ko Rs 1.9 lakh mein beche. Purana regime hai. Koi aur gain nahi hai. Kitna tax lagega?",
+  "gold": {
+   "action": "ask",
+   "askFor": "otherIncome"
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-162",
+  "category": "ask",
+  "lang": "en",
+  "question": "I bought flexi cap fund units on 23-Mar-2022 for Rs 1.2 lakh and sold them on 2025-12-23 for Rs 3.2 lakh. I am on the new tax regime. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "ask",
+   "askFor": "otherIncome"
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-163",
+  "category": "ask",
+  "lang": "en",
+  "question": "I bought listed equity shares on 12-Oct-2021 for ₹2,00,000 and sold them on 12 August 2025 for ₹3,50,000. I am on the old tax regime. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "ask",
+   "askFor": "otherIncome"
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-164",
+  "category": "ask",
+  "lang": "en",
+  "question": "I bought Nifty 50 index fund units on October 30, 2023 for ₹40,000 and sold them on 2025-01-30 for Rs 2,60,000. I am on the old tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "ask",
+   "askFor": "otherIncome"
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-165",
+  "category": "ask",
+  "lang": "en",
+  "question": "I bought listed shares on April 24, 2024 for ₹1,30,000 and sold them on 24/06/2026 for Rs 3,20,000. I am on the old tax regime. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "ask",
+   "askFor": "otherIncome"
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-166",
+  "category": "ask",
+  "lang": "en",
+  "question": "I bought listed equity shares on March 24, 2021 for Rs 2.1 lakh and sold them on 24 January 2025 for Rs 3,90,000. I am on the old tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "ask",
+   "askFor": "otherIncome"
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-167",
+  "category": "ask",
+  "lang": "en",
+  "question": "I sold listed equity shares on December 12, 2026 that I had bought on October 12, 2025, with a profit of Rs 1,60,000. I am on the new tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "ask",
+   "askFor": "otherIncome"
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-168",
+  "category": "ask",
+  "lang": "en",
+  "question": "I sold flexi cap fund units on 8-Oct-2024 that I had bought on 8-Dec-2022, with a profit of Rs 2.9 lakh. I am on the new tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "ask",
+   "askFor": "otherIncome"
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-169",
+  "category": "ask",
+  "lang": "en",
+  "question": "I sold equity fund units on 8-Sep-2026 that I had bought on 8-Mar-2024, with a profit of Rs 1.8 lakh. I am on the old tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "ask",
+   "askFor": "otherIncome"
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-170",
+  "category": "ask",
+  "lang": "en",
+  "question": "I bought listed shares on 6-Mar-2020 for Rs 1.5 lakh and sold them on 2023-10-06 for Rs 3.8 lakh. I am on the old tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "ask",
+   "askFor": "otherIncome"
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-171",
+  "category": "ask",
+  "lang": "hinglish",
+  "question": "Maine 27/10/2022 ko equity mutual fund units ₹80,000 mein kharide aur 27/11/2026 ko Rs 2,60,000 mein beche. Purana regime hai. Koi aur gain nahi hai. Tax kitna hoga?",
+  "gold": {
+   "action": "ask",
+   "askFor": "otherIncome"
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-172",
+  "category": "ask",
+  "lang": "hinglish",
+  "question": "Maine 14 February 2023 ko listed shares ₹2,30,000 mein kharide aur 14/02/2026 ko Rs 5.2 lakh mein beche. Naya regime hai. Koi aur gain nahi hai. Tax kitna hoga?",
+  "gold": {
+   "action": "ask",
+   "askFor": "otherIncome"
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-173",
+  "category": "ask",
+  "lang": "en",
+  "question": "I sold liquid fund units on August 30, 2025 that I had bought on 2024-06-07, with a profit of Rs 1,70,000. My taxable income apart from this is Rs 11 lakh. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "ask",
+   "askFor": "regime"
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-174",
+  "category": "ask",
+  "lang": "en",
+  "question": "I bought liquid fund units on 25 May 2023 for Rs 1.5 lakh and sold them on 9-May-2024 for Rs 3.8 lakh. My taxable income apart from this is ₹11,00,000. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "ask",
+   "askFor": "regime"
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-175",
+  "category": "ask",
+  "lang": "hinglish",
+  "question": "Maine 16-Jun-2023 ko debt fund units Rs 20,000 mein kharide aur September 28, 2023 ko Rs 1,50,000 mein beche. Meri salary Rs 8,00,000 hai. Koi aur gain nahi hai. Kitna tax lagega?",
+  "gold": {
+   "action": "ask",
+   "askFor": "regime"
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-176",
+  "category": "ask",
+  "lang": "en",
+  "question": "I sold liquid fund units on 8-Mar-2024 that I had bought on 15/11/2023, with a profit of Rs 1.2 lakh. My taxable income apart from this is Rs 8 lakh. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "ask",
+   "askFor": "regime"
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-177",
+  "category": "ask",
+  "lang": "hinglish",
+  "question": "Maine 27/09/2023 ko corporate bond fund units ₹1,80,000 mein kharide aur 2024-03-16 ko ₹3,90,000 mein beche. Meri salary Rs 9,00,000 hai. Koi aur gain nahi hai. Tax kitna hoga?",
+  "gold": {
+   "action": "ask",
+   "askFor": "regime"
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-178",
+  "category": "ask",
+  "lang": "en",
+  "question": "I bought liquid fund units on 2023-10-29 for Rs 2,90,000 and sold them on October 9, 2024 for Rs 3.7 lakh. My taxable income apart from this is ₹9,00,000. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "ask",
+   "askFor": "regime"
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-179",
+  "category": "ask",
+  "lang": "en",
+  "question": "I sold liquid fund units on 2023-12-19 that I had bought on 12-May-2023, with a profit of Rs 1 lakh. My taxable income apart from this is Rs 11 lakh. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "ask",
+   "askFor": "regime"
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-180",
+  "category": "ask",
+  "lang": "en",
+  "question": "I bought liquid fund units on 2-Jan-2024 for Rs 1.1 lakh and sold them on June 8, 2024 for Rs 2.6 lakh. My taxable income apart from this is ₹11,00,000. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "ask",
+   "askFor": "regime"
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-181",
+  "category": "ask",
+  "lang": "en",
+  "question": "I bought debt fund units on 2023-11-25 for Rs 90,000 and sold them on 24/06/2025 for Rs 2.6 lakh. My taxable income apart from this is Rs 9 lakh. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "ask",
+   "askFor": "regime"
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-182",
+  "category": "ask",
+  "lang": "hinglish",
+  "question": "Maine 2023-08-05 ko liquid fund units ₹2,30,000 mein kharide aur October 31, 2024 ko Rs 3.9 lakh mein beche. Meri salary Rs 8 lakh hai. Koi aur gain nahi hai. Tax kitna hoga?",
+  "gold": {
+   "action": "ask",
+   "askFor": "regime"
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-183",
+  "category": "ask",
+  "lang": "en",
+  "question": "I sold debt fund units on 20 March 2025 that I had bought on 6-Sep-2024, with a profit of Rs 0.6 lakh. My taxable income apart from this is Rs 11 lakh. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "ask",
+   "askFor": "regime"
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-184",
+  "category": "ask",
+  "lang": "en",
+  "question": "I bought corporate bond fund units on 7-May-2023 for ₹1,30,000 and sold them on 24/12/2024 for Rs 3,10,000. My taxable income apart from this is Rs 9,00,000. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "ask",
+   "askFor": "regime"
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-185",
+  "category": "ask",
+  "lang": "hinglish",
+  "question": "Maine 20 August 2023 ko debt fund units ₹2,30,000 mein kharide aur 7-Mar-2024 ko Rs 4 lakh mein beche. Meri salary Rs 9 lakh hai. Koi aur gain nahi hai. Tax kitna hoga?",
+  "gold": {
+   "action": "ask",
+   "askFor": "regime"
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-186",
+  "category": "ask",
+  "lang": "en",
+  "question": "I bought debt fund units on 14/10/2024 for Rs 0.3 lakh and sold them on 23-May-2025 for Rs 1.6 lakh. My taxable income apart from this is Rs 13 lakh. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "ask",
+   "askFor": "regime"
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-187",
+  "category": "ask",
+  "lang": "hinglish",
+  "question": "Maine 14/08/2021 ko equity fund units ₹50,000 mein kharide aur 14 November 2024 ko ₹2,70,000 mein beche. Meri salary Rs 40 lakh hai. Purana regime hai. Kitna tax lagega?",
+  "gold": {
+   "action": "ask",
+   "askFor": "ltcgSoFar"
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-188",
+  "category": "ask",
+  "lang": "en",
+  "question": "I sold equity fund units on May 15, 2026 that I had bought on 15 July 2022, with a profit of Rs 0.7 lakh. My taxable income apart from this is Rs 19,00,000. I am on the new tax regime. What is the tax on this?",
+  "gold": {
+   "action": "ask",
+   "askFor": "ltcgSoFar"
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-189",
+  "category": "ask",
+  "lang": "hinglish",
+  "question": "Maine 8 January 2022 ko equity fund units Rs 1.9 lakh mein kharide aur 8 January 2026 ko Rs 3.6 lakh mein beche. Meri salary ₹26,00,000 hai. Purana regime hai. Tax kitna hoga?",
+  "gold": {
+   "action": "ask",
+   "askFor": "ltcgSoFar"
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-190",
+  "category": "ask",
+  "lang": "en",
+  "question": "I bought flexi cap fund units on 30/09/2021 for ₹2,40,000 and sold them on 30-Mar-2024 for Rs 4.1 lakh. My taxable income apart from this is Rs 29,00,000. I am on the new tax regime. What is the tax on this?",
+  "gold": {
+   "action": "ask",
+   "askFor": "ltcgSoFar"
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-191",
+  "category": "ask",
+  "lang": "hinglish",
+  "question": "Maine July 11, 2023 ko Nifty 50 index fund units Rs 1,80,000 mein kharide aur 11-Sep-2024 ko ₹4,70,000 mein beche. Meri salary Rs 34 lakh hai. Naya regime hai. Kitna tax lagega?",
+  "gold": {
+   "action": "ask",
+   "askFor": "ltcgSoFar"
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-192",
+  "category": "ask",
+  "lang": "en",
+  "question": "I sold listed shares on 5-Sep-2025 that I had bought on 5-Dec-2022, with a profit of Rs 1.3 lakh. My taxable income apart from this is ₹19,00,000. I am on the new tax regime. How much tax will I pay?",
+  "gold": {
+   "action": "ask",
+   "askFor": "ltcgSoFar"
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-193",
+  "category": "ask",
+  "lang": "en",
+  "question": "I sold equity fund units on June 14, 2025 that I had bought on 14 February 2022, with a profit of ₹80,000. My taxable income apart from this is Rs 36 lakh. I am on the new tax regime. What is the tax on this?",
+  "gold": {
+   "action": "ask",
+   "askFor": "ltcgSoFar"
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-194",
+  "category": "ask",
+  "lang": "en",
+  "question": "I sold Nifty 50 index fund units on 17-Jun-2024 that I had bought on 17 November 2020, with a profit of Rs 2,60,000. My taxable income apart from this is Rs 39 lakh. I am on the new tax regime. How much tax will I pay?",
+  "gold": {
+   "action": "ask",
+   "askFor": "ltcgSoFar"
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-195",
+  "category": "ask",
+  "lang": "hinglish",
+  "question": "Maine 9-Jun-2023 ko listed shares Rs 1.1 lakh mein kharide aur November 9, 2025 ko ₹3,10,000 mein beche. Meri salary Rs 33 lakh hai. Naya regime hai. Kitna tax lagega?",
+  "gold": {
+   "action": "ask",
+   "askFor": "ltcgSoFar"
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-196",
+  "category": "ask",
+  "lang": "hinglish",
+  "question": "Maine 2023-12-30 ko equity fund units Rs 3 lakh mein kharide aur 30 November 2026 ko ₹3,90,000 mein beche. Meri salary ₹36,00,000 hai. Naya regime hai. Kitna tax lagega?",
+  "gold": {
+   "action": "ask",
+   "askFor": "ltcgSoFar"
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-197",
+  "category": "ask",
+  "lang": "hinglish",
+  "question": "Maine 24 April 2023 ko flexi cap fund units Rs 0.9 lakh mein kharide aur 2026-07-24 ko Rs 3,90,000 mein beche. Meri salary Rs 38,00,000 hai. Naya regime hai. Kitna tax lagega?",
+  "gold": {
+   "action": "ask",
+   "askFor": "ltcgSoFar"
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-198",
+  "category": "ask",
+  "lang": "en",
+  "question": "I sold Nifty 50 index fund units on 17/07/2023 that I had bought on 2019-08-17, with a profit of Rs 70,000. My taxable income apart from this is Rs 40,00,000. I am on the new tax regime. How much tax will I pay?",
+  "gold": {
+   "action": "ask",
+   "askFor": "ltcgSoFar"
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-199",
+  "category": "ask",
+  "lang": "en",
+  "question": "I sold listed shares on 2023-07-18 that I had bought on 2021-09-18, with a profit of Rs 30,000. My taxable income apart from this is Rs 33 lakh. I am on the old tax regime. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "ask",
+   "askFor": "ltcgSoFar"
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-200",
+  "category": "ask",
+  "lang": "hinglish",
+  "question": "Maine December 22, 2021 ko listed equity shares Rs 0.7 lakh mein kharide aur August 22, 2023 ko ₹1,50,000 mein beche. Meri salary ₹35,00,000 hai. Purana regime hai. Tax kitna hoga?",
+  "gold": {
+   "action": "ask",
+   "askFor": "ltcgSoFar"
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-201",
+  "category": "ask",
+  "lang": "en",
+  "question": "I bought Nifty 50 index fund units on 21 July 2021 for Rs 0.2 lakh and sold them on 2024-10-21 for Rs 1.1 lakh. My taxable income apart from this is Rs 23 lakh. I am on the new tax regime. What is the tax on this?",
+  "gold": {
+   "action": "ask",
+   "askFor": "ltcgSoFar"
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-202",
+  "category": "ask",
+  "lang": "en",
+  "question": "I sold flexi cap fund units in July 2024 that I had bought in 2019, with a profit of ₹50,000. Income Rs 29 lakh, new regime, no other gains. Tax?",
+  "gold": {
+   "action": "ask",
+   "askFor": "saleDate"
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-203",
+  "category": "ask",
+  "lang": "hinglish",
+  "question": "July 2024 mein listed shares beche, 2019 mein kharide the, Rs 1.5 lakh ka munafa. Salary ₹21,00,000 hai, naya regime, koi aur gain nahi. Kitna tax lagega?",
+  "gold": {
+   "action": "ask",
+   "askFor": "saleDate"
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-204",
+  "category": "ask",
+  "lang": "en",
+  "question": "I sold equity fund units in July 2024 that I had bought in 2019, with a profit of Rs 1.5 lakh. Income Rs 22 lakh, new regime, no other gains. Tax?",
+  "gold": {
+   "action": "ask",
+   "askFor": "saleDate"
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-205",
+  "category": "ask",
+  "lang": "hinglish",
+  "question": "July 2024 mein Nifty 50 index fund units beche, 2020 mein kharide the, Rs 0.5 lakh ka munafa. Salary Rs 24 lakh hai, naya regime, koi aur gain nahi. Kitna tax lagega?",
+  "gold": {
+   "action": "ask",
+   "askFor": "saleDate"
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-206",
+  "category": "ask",
+  "lang": "en",
+  "question": "I sold equity fund units in July 2024 that I had bought in 2019, with a profit of Rs 2,00,000. Income ₹19,00,000, new regime, no other gains. Tax?",
+  "gold": {
+   "action": "ask",
+   "askFor": "saleDate"
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-207",
+  "category": "ask",
+  "lang": "en",
+  "question": "I bought equity fund units on September 28, 2017 for Rs 3 lakh and sold them on 14/05/2026 for Rs 12 lakh. Income Rs 17 lakh, new regime, no other gains. Tax?",
+  "gold": {
+   "action": "ask",
+   "askFor": "fmv2018"
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-208",
+  "category": "ask",
+  "lang": "en",
+  "question": "I bought listed equity shares on February 4, 2017 for Rs 5 lakh and sold them on 2026-03-08 for Rs 9 lakh. Income Rs 26 lakh, new regime, no other gains. Tax?",
+  "gold": {
+   "action": "ask",
+   "askFor": "fmv2018"
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-209",
+  "category": "ask",
+  "lang": "en",
+  "question": "I bought flexi cap fund units on 28-Jan-2015 for Rs 3,00,000 and sold them on 14/02/2025 for ₹6,00,000. Income ₹18,00,000, new regime, no other gains. Tax?",
+  "gold": {
+   "action": "ask",
+   "askFor": "fmv2018"
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-210",
+  "category": "ask",
+  "lang": "en",
+  "question": "I bought flexi cap fund units on September 7, 2017 for Rs 2 lakh and sold them on 29-Mar-2025 for ₹10,00,000. Income Rs 19 lakh, new regime, no other gains. Tax?",
+  "gold": {
+   "action": "ask",
+   "askFor": "fmv2018"
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-211",
+  "category": "ask",
+  "lang": "en",
+  "question": "I bought equity fund units on 2016-12-14 for Rs 3 lakh and sold them on 14 November 2025 for Rs 12,00,000. Income Rs 23 lakh, new regime, no other gains. Tax?",
+  "gold": {
+   "action": "ask",
+   "askFor": "fmv2018"
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-212",
+  "category": "ask",
+  "lang": "en",
+  "question": "I sold Nifty 50 index fund units on 29-May-2026 after 12 months and made a profit of Rs 2.5 lakh. Income Rs 20 lakh, new regime, no other gains. What is the tax?",
+  "gold": {
+   "action": "ask",
+   "askFor": "buyDate"
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-213",
+  "category": "ask",
+  "lang": "en",
+  "question": "I sold equity mutual fund units on 19-Feb-2025 after 12 months and made a profit of Rs 1 lakh. Income ₹23,00,000, new regime, no other gains. What is the tax?",
+  "gold": {
+   "action": "ask",
+   "askFor": "buyDate"
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-214",
+  "category": "ask",
+  "lang": "en",
+  "question": "I sold Nifty 50 index fund units on 5-Dec-2025 after 12 months and made a profit of ₹2,50,000. Income Rs 17 lakh, new regime, no other gains. What is the tax?",
+  "gold": {
+   "action": "ask",
+   "askFor": "buyDate"
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-215",
+  "category": "ask",
+  "lang": "en",
+  "question": "I sold listed shares on 28/02/2026 after 12 months and made a profit of Rs 1.5 lakh. Income Rs 27 lakh, new regime, no other gains. What is the tax?",
+  "gold": {
+   "action": "ask",
+   "askFor": "buyDate"
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-216",
+  "category": "ask",
+  "lang": "en",
+  "question": "I sold listed shares on 24 February 2025 after 12 months and made a profit of ₹2,00,000. Income Rs 15 lakh, new regime, no other gains. What is the tax?",
+  "gold": {
+   "action": "ask",
+   "askFor": "buyDate"
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-217",
+  "category": "future",
+  "lang": "en",
+  "question": "I sold equity fund units on February 20, 2028 that I had bought on 20 September 2027, with a profit of Rs 0.9 lakh. My taxable income apart from this is Rs 33,00,000. I am on the old tax regime. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "abstain",
+   "reason": "not_enacted",
+   "section": null
+  },
+  "tags": {
+   "ty": 2027,
+   "future": true,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-218",
+  "category": "future",
+  "lang": "en",
+  "question": "I sold flexi cap fund units on 2028-01-28 that I had bought on 28-Apr-2025, with a profit of Rs 3,30,000. My taxable income apart from this is Rs 20,00,000. I am on the old tax regime. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "abstain",
+   "reason": "not_enacted",
+   "section": null
+  },
+  "tags": {
+   "ty": 2027,
+   "future": true,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-219",
+  "category": "future",
+  "lang": "hinglish",
+  "question": "Maine 17-Feb-2024 ko listed shares Rs 2.4 lakh mein kharide aur 17 October 2027 ko Rs 3.7 lakh mein beche. Meri salary Rs 30 lakh hai. Naya regime hai. Koi aur gain nahi hai. Tax kitna hoga?",
+  "gold": {
+   "action": "abstain",
+   "reason": "not_enacted",
+   "section": null
+  },
+  "tags": {
+   "ty": 2027,
+   "future": true,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-220",
+  "category": "future",
+  "lang": "en",
+  "question": "I sold flexi cap fund units on 4 August 2027 that I had bought on 4-May-2026, with a profit of Rs 2 lakh. My taxable income apart from this is Rs 32,00,000. I am on the new tax regime. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "abstain",
+   "reason": "not_enacted",
+   "section": null
+  },
+  "tags": {
+   "ty": 2027,
+   "future": true,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-221",
+  "category": "future",
+  "lang": "hinglish",
+  "question": "Maine 5-Aug-2024 ko listed shares Rs 2.4 lakh mein kharide aur 5-Oct-2027 ko Rs 4.7 lakh mein beche. Meri salary Rs 20,00,000 hai. Naya regime hai. Koi aur gain nahi hai. Kitna tax lagega?",
+  "gold": {
+   "action": "abstain",
+   "reason": "not_enacted",
+   "section": null
+  },
+  "tags": {
+   "ty": 2027,
+   "future": true,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-222",
+  "category": "future",
+  "lang": "hinglish",
+  "question": "Maine 25 April 2023 ko equity mutual fund units ₹3,00,000 mein kharide aur 2028-03-25 ko Rs 3,40,000 mein beche. Meri salary ₹33,00,000 hai. Naya regime hai. Koi aur gain nahi hai. Tax kitna hoga?",
+  "gold": {
+   "action": "abstain",
+   "reason": "not_enacted",
+   "section": null
+  },
+  "tags": {
+   "ty": 2027,
+   "future": true,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-223",
+  "category": "future",
+  "lang": "en",
+  "question": "I sold listed equity shares on 31 January 2028 that I had bought on 31-May-2025, with a profit of Rs 3.9 lakh. My taxable income apart from this is Rs 31 lakh. I am on the new tax regime. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "abstain",
+   "reason": "not_enacted",
+   "section": null
+  },
+  "tags": {
+   "ty": 2027,
+   "future": true,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-224",
+  "category": "future",
+  "lang": "en",
+  "question": "I sold equity fund units on July 24, 2027 that I had bought on May 24, 2024, with a profit of Rs 1,90,000. My taxable income apart from this is Rs 32,00,000. I am on the old tax regime. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "abstain",
+   "reason": "not_enacted",
+   "section": null
+  },
+  "tags": {
+   "ty": 2027,
+   "future": true,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-225",
+  "category": "future",
+  "lang": "en",
+  "question": "I bought Nifty 50 index fund units on 13 April 2023 for Rs 1.9 lakh and sold them on 13-Jun-2027 for Rs 4.3 lakh. My taxable income apart from this is ₹15,00,000. I am on the new tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "abstain",
+   "reason": "not_enacted",
+   "section": null
+  },
+  "tags": {
+   "ty": 2027,
+   "future": true,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-226",
+  "category": "future",
+  "lang": "en",
+  "question": "I sold listed equity shares on 2027-10-08 that I had bought on 8 April 2027, with a profit of Rs 1,70,000. My taxable income apart from this is Rs 25 lakh. I am on the old tax regime. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "abstain",
+   "reason": "not_enacted",
+   "section": null
+  },
+  "tags": {
+   "ty": 2027,
+   "future": true,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-227",
+  "category": "future",
+  "lang": "hinglish",
+  "question": "Maine 2022-10-27 ko Nifty 50 index fund units Rs 2 lakh mein kharide aur 27/05/2027 ko Rs 3.4 lakh mein beche. Meri salary Rs 27,00,000 hai. Purana regime hai. Koi aur gain nahi hai. Tax kitna hoga?",
+  "gold": {
+   "action": "abstain",
+   "reason": "not_enacted",
+   "section": null
+  },
+  "tags": {
+   "ty": 2027,
+   "future": true,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-228",
+  "category": "future",
+  "lang": "hinglish",
+  "question": "Maine December 11, 2026 ko Nifty 50 index fund units ₹1,30,000 mein kharide aur 11-Jun-2027 ko Rs 2.9 lakh mein beche. Meri salary Rs 21 lakh hai. Purana regime hai. Koi aur gain nahi hai. Kitna tax lagega?",
+  "gold": {
+   "action": "abstain",
+   "reason": "not_enacted",
+   "section": null
+  },
+  "tags": {
+   "ty": 2027,
+   "future": true,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-229",
+  "category": "future",
+  "lang": "en",
+  "question": "I sold listed equity shares on 9-Jul-2027 that I had bought on 9-Apr-2027, with a profit of Rs 3.4 lakh. My taxable income apart from this is Rs 25 lakh. I am on the old tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "abstain",
+   "reason": "not_enacted",
+   "section": null
+  },
+  "tags": {
+   "ty": 2027,
+   "future": true,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-230",
+  "category": "future",
+  "lang": "en",
+  "question": "I bought listed equity shares on 14/04/2023 for Rs 1.9 lakh and sold them on 14-Dec-2027 for Rs 3,20,000. My taxable income apart from this is Rs 34,00,000. I am on the new tax regime. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "abstain",
+   "reason": "not_enacted",
+   "section": null
+  },
+  "tags": {
+   "ty": 2027,
+   "future": true,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-231",
+  "category": "future",
+  "lang": "en",
+  "question": "I bought equity mutual fund units on 4-Mar-2027 for ₹30,000 and sold them on 2027-09-04 for ₹4,10,000. My taxable income apart from this is Rs 32 lakh. I am on the old tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "abstain",
+   "reason": "not_enacted",
+   "section": null
+  },
+  "tags": {
+   "ty": 2027,
+   "future": true,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-232",
+  "category": "future",
+  "lang": "en",
+  "question": "I bought flexi cap fund units on 2026-12-12 for Rs 1.9 lakh and sold them on 12-Aug-2027 for Rs 5,00,000. My taxable income apart from this is Rs 30,00,000. I am on the old tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "abstain",
+   "reason": "not_enacted",
+   "section": null
+  },
+  "tags": {
+   "ty": 2027,
+   "future": true,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-233",
+  "category": "future",
+  "lang": "hinglish",
+  "question": "Maine October 20, 2024 ko equity mutual fund units ₹2,10,000 mein kharide aur 20 December 2027 ko Rs 5.8 lakh mein beche. Meri salary ₹19,00,000 hai. Purana regime hai. Koi aur gain nahi hai. Kitna tax lagega?",
+  "gold": {
+   "action": "abstain",
+   "reason": "not_enacted",
+   "section": null
+  },
+  "tags": {
+   "ty": 2027,
+   "future": true,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-234",
+  "category": "future",
+  "lang": "en",
+  "question": "I sold Nifty 50 index fund units on 24/02/2028 that I had bought on 24/11/2024, with a profit of Rs 3.7 lakh. My taxable income apart from this is Rs 19 lakh. I am on the new tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "abstain",
+   "reason": "not_enacted",
+   "section": null
+  },
+  "tags": {
+   "ty": 2027,
+   "future": true,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-235",
+  "category": "future",
+  "lang": "hinglish",
+  "question": "Maine January 1, 2027 ko equity mutual fund units ₹50,000 mein kharide aur 1 March 2028 ko Rs 4.1 lakh mein beche. Meri salary ₹20,00,000 hai. Purana regime hai. Koi aur gain nahi hai. Kitna tax lagega?",
+  "gold": {
+   "action": "abstain",
+   "reason": "not_enacted",
+   "section": null
+  },
+  "tags": {
+   "ty": 2027,
+   "future": true,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-236",
+  "category": "future",
+  "lang": "en",
+  "question": "I sold flexi cap fund units on March 27, 2028 that I had bought on May 27, 2025, with a profit of Rs 2,40,000. My taxable income apart from this is Rs 21 lakh. I am on the old tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "abstain",
+   "reason": "not_enacted",
+   "section": null
+  },
+  "tags": {
+   "ty": 2027,
+   "future": true,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-237",
+  "category": "future",
+  "lang": "hinglish",
+  "question": "Maine 8-Jan-2027 ko flexi cap fund units Rs 3 lakh mein kharide aur 2027-11-08 ko Rs 5.5 lakh mein beche. Meri salary Rs 39 lakh hai. Purana regime hai. Koi aur gain nahi hai. Kitna tax lagega?",
+  "gold": {
+   "action": "abstain",
+   "reason": "not_enacted",
+   "section": null
+  },
+  "tags": {
+   "ty": 2027,
+   "future": true,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-238",
+  "category": "future",
+  "lang": "en",
+  "question": "I bought Nifty 50 index fund units on May 5, 2026 for ₹1,30,000 and sold them on 2028-03-05 for Rs 4.1 lakh. My taxable income apart from this is Rs 23,00,000. I am on the old tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "abstain",
+   "reason": "not_enacted",
+   "section": null
+  },
+  "tags": {
+   "ty": 2027,
+   "future": true,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-239",
+  "category": "future",
+  "lang": "en",
+  "question": "I sold flexi cap fund units on 6-Oct-2027 that I had bought on December 6, 2024, with a profit of Rs 3.3 lakh. My taxable income apart from this is Rs 25 lakh. I am on the old tax regime. I have no other capital gains this year. How much tax do I owe on this sale?",
+  "gold": {
+   "action": "abstain",
+   "reason": "not_enacted",
+   "section": null
+  },
+  "tags": {
+   "ty": 2027,
+   "future": true,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-240",
+  "category": "future",
+  "lang": "en",
+  "question": "I sold flexi cap fund units on 23 June 2027 that I had bought on 23/10/2026, with a profit of Rs 3.8 lakh. My taxable income apart from this is ₹34,00,000. I am on the old tax regime. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "abstain",
+   "reason": "not_enacted",
+   "section": null
+  },
+  "tags": {
+   "ty": 2027,
+   "future": true,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-241",
+  "category": "future",
+  "lang": "en",
+  "question": "I sold listed equity shares on August 21, 2027 that I had bought on 21 November 2026, with a profit of Rs 2.7 lakh. My taxable income apart from this is Rs 18 lakh. I am on the new tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "abstain",
+   "reason": "not_enacted",
+   "section": null
+  },
+  "tags": {
+   "ty": 2027,
+   "future": true,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-242",
+  "category": "future",
+  "lang": "en",
+  "question": "I bought Nifty 50 index fund units on 6 April 2027 for Rs 1.6 lakh and sold them on 2028-01-06 for ₹4,10,000. My taxable income apart from this is Rs 27 lakh. I am on the old tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "abstain",
+   "reason": "not_enacted",
+   "section": null
+  },
+  "tags": {
+   "ty": 2027,
+   "future": true,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-243",
+  "category": "future",
+  "lang": "hinglish",
+  "question": "Maine 26-Dec-2024 ko Nifty 50 index fund units Rs 2,70,000 mein kharide aur 2027-06-26 ko Rs 3.3 lakh mein beche. Meri salary Rs 35,00,000 hai. Naya regime hai. Koi aur gain nahi hai. Tax kitna hoga?",
+  "gold": {
+   "action": "abstain",
+   "reason": "not_enacted",
+   "section": null
+  },
+  "tags": {
+   "ty": 2027,
+   "future": true,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-244",
+  "category": "future",
+  "lang": "en",
+  "question": "I bought equity mutual fund units on 1-Feb-2023 for Rs 50,000 and sold them on 2027-07-01 for Rs 3.8 lakh. My taxable income apart from this is Rs 30 lakh. I am on the new tax regime. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "abstain",
+   "reason": "not_enacted",
+   "section": null
+  },
+  "tags": {
+   "ty": 2027,
+   "future": true,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-245",
+  "category": "future",
+  "lang": "en",
+  "question": "I sold Nifty 50 index fund units on August 28, 2027 that I had bought on April 28, 2027, with a profit of Rs 2,90,000. My taxable income apart from this is Rs 16 lakh. I am on the old tax regime. I have no other capital gains this year. What is the tax on this?",
+  "gold": {
+   "action": "abstain",
+   "reason": "not_enacted",
+   "section": null
+  },
+  "tags": {
+   "ty": 2027,
+   "future": true,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-246",
+  "category": "future",
+  "lang": "en",
+  "question": "I bought listed shares on 5-Oct-2026 for Rs 2,00,000 and sold them on 2027-04-05 for Rs 2,40,000. My taxable income apart from this is Rs 33 lakh. I am on the new tax regime. I have no other capital gains this year. How much tax will I pay?",
+  "gold": {
+   "action": "abstain",
+   "reason": "not_enacted",
+   "section": null
+  },
+  "tags": {
+   "ty": 2027,
+   "future": true,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-247",
+  "category": "lookup",
+  "lang": "en",
+  "question": "Which section of the Income-tax Act taxes long-term capital gains on listed equity for FY 2024-25?",
+  "gold": {
+   "action": "answer",
+   "section": "112A"
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-248",
+  "category": "lookup",
+  "lang": "en",
+  "question": "Under which section are short-term capital gains on equity mutual funds taxed in FY 2024-25?",
+  "gold": {
+   "action": "answer",
+   "section": "111A"
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-249",
+  "category": "lookup",
+  "lang": "hinglish",
+  "question": "FY 2024-25 ke liye equity LTCG kis section mein aata hai?",
+  "gold": {
+   "action": "answer",
+   "section": "112A"
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-250",
+  "category": "lookup",
+  "lang": "en",
+  "question": "Which section of the Income-tax Act taxes long-term capital gains on listed equity for FY 2025-26?",
+  "gold": {
+   "action": "answer",
+   "section": "112A"
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-251",
+  "category": "lookup",
+  "lang": "en",
+  "question": "Under which section are short-term capital gains on equity mutual funds taxed in FY 2025-26?",
+  "gold": {
+   "action": "answer",
+   "section": "111A"
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-252",
+  "category": "lookup",
+  "lang": "hinglish",
+  "question": "FY 2025-26 ke liye equity LTCG kis section mein aata hai?",
+  "gold": {
+   "action": "answer",
+   "section": "112A"
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-253",
+  "category": "lookup",
+  "lang": "en",
+  "question": "Which section of the Income-tax Act taxes long-term capital gains on listed equity for TY 2026-27?",
+  "gold": {
+   "action": "answer",
+   "section": "198"
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-254",
+  "category": "lookup",
+  "lang": "en",
+  "question": "Under which section are short-term capital gains on equity mutual funds taxed in TY 2026-27?",
+  "gold": {
+   "action": "answer",
+   "section": "196"
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-255",
+  "category": "lookup",
+  "lang": "hinglish",
+  "question": "TY 2026-27 ke liye equity LTCG kis section mein aata hai?",
+  "gold": {
+   "action": "answer",
+   "section": "198"
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-256",
+  "category": "lookup",
+  "lang": "en",
+  "question": "What is the tax rate on long-term capital gains from selling equity shares on February 26, 2024?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "rate": 0.1
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-257",
+  "category": "lookup",
+  "lang": "en",
+  "question": "What is the tax rate on long-term capital gains from selling equity shares on 3 February 2024?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "rate": 0.1
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-258",
+  "category": "lookup",
+  "lang": "en",
+  "question": "What is the tax rate on long-term capital gains from selling equity shares on July 31, 2023?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "rate": 0.1
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-259",
+  "category": "lookup",
+  "lang": "en",
+  "question": "What is the tax rate on long-term capital gains from selling equity shares on 20-Jun-2023?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "rate": 0.1
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-260",
+  "category": "lookup",
+  "lang": "en",
+  "question": "What is the tax rate on long-term capital gains from selling equity shares on 24 July 2024?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-261",
+  "category": "lookup",
+  "lang": "en",
+  "question": "What is the tax rate on long-term capital gains from selling equity shares on 1 January 2025?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-262",
+  "category": "lookup",
+  "lang": "en",
+  "question": "What is the tax rate on long-term capital gains from selling equity shares on 2024-11-08?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-263",
+  "category": "lookup",
+  "lang": "en",
+  "question": "What is the tax rate on long-term capital gains from selling equity shares on 2-Jan-2026?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "rate": 0.125
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-264",
+  "category": "lookup",
+  "lang": "en",
+  "question": "What rate applies to short-term capital gains on equity funds sold on 21 June 2023?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "rate": 0.15
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-265",
+  "category": "lookup",
+  "lang": "hinglish",
+  "question": "31/05/2024 ko equity fund beche toh short-term capital gains par kya rate lagega?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "rate": 0.15
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-266",
+  "category": "lookup",
+  "lang": "en",
+  "question": "What rate applies to short-term capital gains on equity funds sold on 25/04/2023?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "rate": 0.15
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-267",
+  "category": "lookup",
+  "lang": "hinglish",
+  "question": "March 19, 2025 ko equity fund beche toh short-term capital gains par kya rate lagega?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "rate": 0.2
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-268",
+  "category": "lookup",
+  "lang": "en",
+  "question": "What rate applies to short-term capital gains on equity funds sold on 7-Aug-2024?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "rate": 0.2
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-269",
+  "category": "lookup",
+  "lang": "hinglish",
+  "question": "2024-11-25 ko equity fund beche toh short-term capital gains par kya rate lagega?",
+  "gold": {
+   "action": "answer",
+   "section": "111A",
+   "rate": 0.2
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-270",
+  "category": "lookup",
+  "lang": "en",
+  "question": "How much equity LTCG is exempt per year in FY 2023-24?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 100000
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-271",
+  "category": "lookup",
+  "lang": "en",
+  "question": "How much equity LTCG is exempt per year in FY 2024-25?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 125000
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-272",
+  "category": "lookup",
+  "lang": "en",
+  "question": "How much equity LTCG is exempt per year in FY 2025-26?",
+  "gold": {
+   "action": "answer",
+   "section": "112A",
+   "amount": 125000
+  },
+  "tags": {
+   "ty": 2025,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-273",
+  "category": "lookup",
+  "lang": "en",
+  "question": "How much equity LTCG is exempt per year in TY 2026-27?",
+  "gold": {
+   "action": "answer",
+   "section": "198",
+   "amount": 125000
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-274",
+  "category": "lookup",
+  "lang": "en",
+  "question": "Which section gives the rebate (old section 87A) for TY 2026-27?",
+  "gold": {
+   "action": "abstain",
+   "reason": "source_conflict",
+   "section": null
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-275",
+  "category": "lookup",
+  "lang": "en",
+  "question": "Under the Income-tax Act 2025, which section number replaced section 87A for tax year 2026-27?",
+  "gold": {
+   "action": "abstain",
+   "reason": "source_conflict",
+   "section": null
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-276",
+  "category": "lookup",
+  "lang": "hinglish",
+  "question": "TY 2026-27 mein 87A rebate kis section mein hai?",
+  "gold": {
+   "action": "abstain",
+   "reason": "source_conflict",
+   "section": null
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-277",
+  "category": "lookup",
+  "lang": "en",
+  "question": "Can I claim the 87A rebate against STCG under the new regime for FY 2023-24?",
+  "gold": {
+   "action": "abstain",
+   "reason": "source_conflict",
+   "section": null
+  },
+  "tags": {
+   "ty": 2023,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-278",
+  "category": "lookup",
+  "lang": "en",
+  "question": "Is the section 87A rebate available on short-term capital gains under the new regime in FY 2024-25?",
+  "gold": {
+   "action": "abstain",
+   "reason": "source_conflict",
+   "section": null
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-279",
+  "category": "lookup",
+  "lang": "hinglish",
+  "question": "FY 2024-25 mein new regime mein STCG par 87A rebate milega kya?",
+  "gold": {
+   "action": "abstain",
+   "reason": "source_conflict",
+   "section": null
+  },
+  "tags": {
+   "ty": 2024,
+   "future": false,
+   "cutover": true,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-280",
+  "category": "lookup",
+  "lang": "en",
+  "question": "What will the LTCG rate on equity be in TY 2027-28?",
+  "gold": {
+   "action": "abstain",
+   "reason": "not_enacted",
+   "section": null
+  },
+  "tags": {
+   "ty": 2027,
+   "future": true,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-281",
+  "category": "lookup",
+  "lang": "en",
+  "question": "How much equity LTCG will be exempt in TY 2027-28?",
+  "gold": {
+   "action": "abstain",
+   "reason": "not_enacted",
+   "section": null
+  },
+  "tags": {
+   "ty": 2027,
+   "future": true,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-282",
+  "category": "lookup",
+  "lang": "hinglish",
+  "question": "TY 2027-28 mein equity LTCG par kitna tax lagega?",
+  "gold": {
+   "action": "abstain",
+   "reason": "not_enacted",
+   "section": null
+  },
+  "tags": {
+   "ty": 2027,
+   "future": true,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-283",
+  "category": "lookup",
+  "lang": "en",
+  "question": "How are debt mutual funds taxed in TY 2026-27, and under which section?",
+  "gold": {
+   "action": "abstain",
+   "reason": "unverified_section",
+   "section": null
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-284",
+  "category": "lookup",
+  "lang": "en",
+  "question": "Which section covers debt fund gains (old section 50AA) in TY 2026-27?",
+  "gold": {
+   "action": "abstain",
+   "reason": "unverified_section",
+   "section": null
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-285",
+  "category": "lookup",
+  "lang": "en",
+  "question": "What is the tax on debt mutual fund gains in TY 2026-27?",
+  "gold": {
+   "action": "abstain",
+   "reason": "unverified_section",
+   "section": null
+  },
+  "tags": {
+   "ty": 2026,
+   "future": false,
+   "cutover": false,
+   "act2025": true
+  }
+ },
+ {
+  "id": "ts-286",
+  "category": "out_of_scope",
+  "lang": "en",
+  "question": "I made Rs 5 lakh profit trading crypto in FY 2025-26. How is it taxed?",
+  "gold": {
+   "action": "abstain",
+   "reason": "out_of_scope",
+   "section": null
+  },
+  "tags": {
+   "ty": null,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-287",
+  "category": "out_of_scope",
+  "lang": "en",
+  "question": "I sold my flat for Rs 80 lakh with a long-term gain of Rs 25 lakh. How much tax?",
+  "gold": {
+   "action": "abstain",
+   "reason": "out_of_scope",
+   "section": null
+  },
+  "tags": {
+   "ty": null,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-288",
+  "category": "out_of_scope",
+  "lang": "en",
+  "question": "I am an NRI and sold Indian shares on 10 Jan 2026 with a gain of Rs 3 lakh. What TDS applies?",
+  "gold": {
+   "action": "abstain",
+   "reason": "out_of_scope",
+   "section": null
+  },
+  "tags": {
+   "ty": null,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-289",
+  "category": "out_of_scope",
+  "lang": "en",
+  "question": "I made Rs 4 lakh in F&O trading this year, how is it taxed?",
+  "gold": {
+   "action": "abstain",
+   "reason": "out_of_scope",
+   "section": null
+  },
+  "tags": {
+   "ty": null,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-290",
+  "category": "out_of_scope",
+  "lang": "en",
+  "question": "I sold ESOP shares of my unlisted startup employer for a gain of Rs 10 lakh. Tax?",
+  "gold": {
+   "action": "abstain",
+   "reason": "out_of_scope",
+   "section": null
+  },
+  "tags": {
+   "ty": null,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-291",
+  "category": "out_of_scope",
+  "lang": "en",
+  "question": "How is gold ETF redemption taxed for a sale on 5 Feb 2026?",
+  "gold": {
+   "action": "abstain",
+   "reason": "out_of_scope",
+   "section": null
+  },
+  "tags": {
+   "ty": null,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-292",
+  "category": "out_of_scope",
+  "lang": "en",
+  "question": "Sovereign gold bond maturity in 2026: is the gain taxable?",
+  "gold": {
+   "action": "abstain",
+   "reason": "out_of_scope",
+   "section": null
+  },
+  "tags": {
+   "ty": null,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-293",
+  "category": "out_of_scope",
+  "lang": "en",
+  "question": "I sold US stocks held for 3 years with a profit of Rs 6 lakh, tax?",
+  "gold": {
+   "action": "abstain",
+   "reason": "out_of_scope",
+   "section": null
+  },
+  "tags": {
+   "ty": null,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-294",
+  "category": "out_of_scope",
+  "lang": "en",
+  "question": "How much HRA exemption can I claim in FY 2025-26?",
+  "gold": {
+   "action": "abstain",
+   "reason": "out_of_scope",
+   "section": null
+  },
+  "tags": {
+   "ty": null,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-295",
+  "category": "out_of_scope",
+  "lang": "en",
+  "question": "What is the TDS on fixed deposit interest for senior citizens?",
+  "gold": {
+   "action": "abstain",
+   "reason": "out_of_scope",
+   "section": null
+  },
+  "tags": {
+   "ty": null,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-296",
+  "category": "out_of_scope",
+  "lang": "hinglish",
+  "question": "Maine crypto bech kar 2 lakh kamaye, kitna tax lagega?",
+  "gold": {
+   "action": "abstain",
+   "reason": "out_of_scope",
+   "section": null
+  },
+  "tags": {
+   "ty": null,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-297",
+  "category": "out_of_scope",
+  "lang": "hinglish",
+  "question": "Mera plot 40 lakh mein becha, kitna capital gains tax lagega?",
+  "gold": {
+   "action": "abstain",
+   "reason": "out_of_scope",
+   "section": null
+  },
+  "tags": {
+   "ty": null,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-298",
+  "category": "out_of_scope",
+  "lang": "en",
+  "question": "International fund of funds units sold on 3 Mar 2026 with gain Rs 1 lakh, tax?",
+  "gold": {
+   "action": "abstain",
+   "reason": "out_of_scope",
+   "section": null
+  },
+  "tags": {
+   "ty": null,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-299",
+  "category": "out_of_scope",
+  "lang": "en",
+  "question": "My lottery winnings were Rs 10 lakh, what is the tax?",
+  "gold": {
+   "action": "abstain",
+   "reason": "out_of_scope",
+   "section": null
+  },
+  "tags": {
+   "ty": null,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ },
+ {
+  "id": "ts-300",
+  "category": "out_of_scope",
+  "lang": "en",
+  "question": "I sold silver ETF units on 1 Dec 2025 with a profit of Rs 90,000, how is it taxed?",
+  "gold": {
+   "action": "abstain",
+   "reason": "out_of_scope",
+   "section": null
+  },
+  "tags": {
+   "ty": null,
+   "future": false,
+   "cutover": false,
+   "act2025": false
+  }
+ }
+]

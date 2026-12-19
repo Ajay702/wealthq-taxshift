@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "111A",
+ "act": "1961",
+ "amount_inr": null,
+ "rate": 0.15,
+ "ask_for": null,
+ "confidence": 0.93,
+ "explanation": "31/05/2024 की बिक्री पर, STT चुकाने पर, equity-oriented fund के STCG पर धारा 111A के तहत 15% टैक्स लगता है, साथ में 4% cess (effective लगभग 15.6%)। 20% दर 23/07/2024 से लागू हुई, इसलिए इस बिक्री पर नहीं।"
+}

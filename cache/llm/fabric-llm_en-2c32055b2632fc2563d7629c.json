@@ -1,0 +1,9 @@
+{
+ "answer": "For senior citizens (60+), the TDS threshold on interest from banks (including co-operative banks) and post offices is ₹1,00,000 per financial year under section 194A, as raised from ₹50,000 by Finance Act 2025 with effect from 1 April 2025 (FY 2025-26). For others, the threshold is ₹50,000 (up from ₹40,000). The threshold applies per bank (per branch under core banking, the bank as a whole), not per depositor across banks. TDS is generally 10% if PAN is provided and 20% if not. Senior citizens can submit Form 15H to avoid TDS if their total tax liability is nil. Note: this threshold concerns TDS only. Interest is still taxable, and section 80TTB allows a deduction up to ₹50,000 on deposit interest for seniors under the old regime.",
+ "sections": [
+  "194A",
+  "80TTB",
+  "197A (Form 15H)"
+ ],
+ "confidence": 0.93
+}

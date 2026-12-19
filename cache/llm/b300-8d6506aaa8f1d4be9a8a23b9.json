@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "111A",
+ "act": "1961",
+ "amount_inr": 6240,
+ "rate": 0.15,
+ "ask_for": null,
+ "confidence": 0.9,
+ "explanation": "Sale on 1 Apr 2024 (FY 2024-25) after under 12 months' holding, so short-term gain of Rs 40,000 on an equity-oriented fund. Section 111A rate was 15% before 23 July 2024. Tax Rs 6,000 plus 4% cess Rs 240 = Rs 6,240. No surcharge, since income is under Rs 50 lakh. Assumes STT was paid."
+}

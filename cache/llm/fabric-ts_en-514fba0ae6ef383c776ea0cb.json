@@ -1,0 +1,8 @@
+{
+ "answer": "Holding period: 8 months is under the 12-month threshold in [R-112A-12.5] (holdingMonths 12), so this is a short-term capital gain, not long-term. Section 112A and its Rs 1,25,000 exemption [R-112A-EX-1.25L] therefore don't apply to this gain.\n\nTax: STCG on equity-oriented units is taxed under section 111A at 20% [R-111A-20] (transfers on or after 23 Jul 2024).\n20% × Rs 50,000 = Rs 10,000, plus applicable surcharge and cess.\n\nThe records don't cover these points, so I can't state them: the 4% cess rate, surcharge, set-off of losses, adjusting unused basic exemption limit against STCG, and STT conditions. Please check these separately. The records also don't confirm whether the fund counts as equity-oriented, so I've taken that from your description.",
+ "sections": [
+  "111A",
+  "112A"
+ ],
+ "confidence": 0.85
+}

@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 125000,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.93,
+ "explanation": "For listed equity shares held over 12 months with STT paid, a sale on 8 Nov 2024 falls under section 112A of the 1961 Act. The rate is 12.5% (plus 4% cess) on gains above ₹1.25 lakh a year. The 12.5% rate applies to transfers from 23 July 2024."
+}

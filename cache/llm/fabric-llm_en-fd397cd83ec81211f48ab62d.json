@@ -1,0 +1,11 @@
+{
+ "answer": "Choose the new regime. Assuming Rs 12 lakh gross salary and no other income: New regime taxable income = 12,00,000 - 75,000 standard deduction = Rs 11,25,000. Slab tax is Rs 52,500, fully covered by the Sec 87A rebate (up to Rs 60,000 for taxable income up to Rs 12 lakh), so tax payable is Rs 0. Old regime: with only Rs 50,000 standard deduction, taxable income is Rs 11.5 lakh, tax Rs 1,57,500 + 4% cess = Rs 1,63,800. With Rs 1.5 lakh under 80C, taxable income is Rs 10 lakh, tax Rs 1,12,500 + cess = about Rs 1,17,000. To reach nil under old regime you would need roughly Rs 6.5-7 lakh of deductions beyond standard deduction, which is unrealistic for most people. Caveat: if income exceeds Rs 12 lakh, marginal relief applies; the new regime disallows most deductions except employer NPS (80CCD(2)).",
+ "sections": [
+  "87A",
+  "115BAC",
+  "16(ia)",
+  "80C",
+  "80CCD(2)"
+ ],
+ "confidence": 0.9
+}

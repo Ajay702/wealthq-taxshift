@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "2(42A)",
+ "act": "1961",
+ "amount_inr": 12480,
+ "rate": 0.312,
+ "ask_for": null,
+ "confidence": 0.82,
+ "explanation": "Sale in FY2024-25 falls under the 1961 Act. Units bought before 1 Apr 2023, so s.50AA doesn't apply. Held 20 months (<24 for non-listed units), so short-term. Gain Rs 40,000 is taxed at the 30% slab rate, with no surcharge. Tax is 12,000 plus 4% cess, which is Rs 12,480."
+}

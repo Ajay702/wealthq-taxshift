@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 0,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.8,
+ "explanation": "FY2024-25, 1961 Act. LTCG Rs 4,00,000 less Rs 1.25L exemption = 2.75L. Unused basic exemption (Rs 2L) absorbs part; remaining 75,000 at 12.5% = Rs 9,375. Section 87A rebate (total income under 7L, allowed against 112A for FY24-25) wipes it out. Extra tax Rs 0."
+}

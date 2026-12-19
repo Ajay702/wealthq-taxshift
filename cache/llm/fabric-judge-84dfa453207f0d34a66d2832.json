@@ -1,0 +1,24 @@
+{
+ "grades": [
+  {
+   "key": "mf_006#A",
+   "correct": false,
+   "why": "Covers only equity rates; omits debt fund slab taxation, Regular-to-Direct switch, and exit load, and hedges that switch-as-transfer is unconfirmed. Incomplete versus reference."
+  },
+  {
+   "key": "mf_006#B",
+   "correct": false,
+   "why": "Equity rates correct, but says nothing on debt funds, Regular-to-Direct, or IDCW. Also doubts the switch=transfer principle. Too incomplete."
+  },
+  {
+   "key": "mf_006#C",
+   "correct": true,
+   "why": "Redemption plus purchase, equity 12.5%/20% with Rs 1.25 lakh, debt post-April 2023 at slab, Regular-to-Direct taxable, exit load. Awkward 'Only' phrasing is minor."
+  },
+  {
+   "key": "mf_006#D",
+   "correct": true,
+   "why": "Taxable switch, equity LTCG 12.5% over Rs 1.25 lakh, STCG 20%, debt at slab, Regular-to-Direct taxable, exit load all match reference."
+  }
+ ]
+}

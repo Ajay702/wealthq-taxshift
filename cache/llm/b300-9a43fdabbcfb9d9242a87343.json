@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "87A",
+ "act": "1961",
+ "amount_inr": 25000,
+ "rate": null,
+ "ask_for": null,
+ "confidence": 0.82,
+ "explanation": "Yes, for a resident individual. For FY 2023-24 (AY 2024-25), the new-regime rebate is up to ₹25,000 if total income, including STCG, is ₹7 lakh or less. The bar on rebate against special-rate capital gains came only from AY 2026-27 (FY 2025-26) and doesn't apply to this year."
+}

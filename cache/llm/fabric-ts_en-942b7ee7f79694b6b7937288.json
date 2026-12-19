@@ -1,0 +1,8 @@
+{
+ "answer": "No indexation. Your fund units were bought in June 2023, which is after 1 Apr 2023. Under section 50AA [R-50AA], every gain on such units is treated as short-term, whatever the holding period. Gains are taxed at your slab rate, with no indexation. Holding for nearly 3 years doesn't change this.\n\nThe 12.5% long-term rate without indexation after 24 months [R-112-12.5] doesn't apply to you. Section 50AA [R-50AA] overrides it for these units.\n\nTax payable = (redemption value − Rs 10 lakh cost) × your slab rate. For example, a Rs 3 lakh gain at the 30% slab gives about Rs 90,000 before cess. The records don't give slab rates, cess, surcharge or the fund's actual gain. I can't state those figures, so check them for your income. Also, the records say 50AA is effective to 2026-03-31, and they say nothing about what applies after that date. Confirm the position if you redeem later.",
+ "sections": [
+  "Income-tax Act 1961 section 50AA",
+  "Income-tax Act 1961 section 112"
+ ],
+ "confidence": 0.85
+}

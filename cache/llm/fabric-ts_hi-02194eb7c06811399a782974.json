@@ -1,0 +1,8 @@
+{
+ "answer": "Indexation benefit nahi milega. Aapka fund June 2023 mein kharida gaya, yaani 1 Apr 2023 ke baad, isliye section 50AA lagta hai [R-50AA]. Is rule mein har gain short-term mana jata hai, chahe holding 3 saal ho. Gain slab rate par tax hota hai aur indexation nahi milta [R-50AA]. 12.5% ka LTCG rate (section 112) aur 24 mahine ka holding period aap par lagu nahi hoga [R-112-12.5]. Records ke hisaab se 50AA ke tehat gain short-term hi rahega.\n\nActual tax kitna dena hoga, yeh nikalne ke liye redemption value aur aapka slab rate chahiye. Dono records mein nahi hain, isliye main rupaye ka figure nahi de sakta. Formula yeh hai: tax = (redemption value − Rs 10 lakh) × aapka slab rate. Uske upar cess alag se lagega. Cess aur slab rates records mein nahi hain, isliye unke figures main nahi de raha.\n\nEk note: records FY 2025-26 ke hain (31 Mar 2026 tak). Agar aap us date ke baad redeem karte hain, toh us period ke rules in records mein nahi hain.",
+ "sections": [
+  "50AA",
+  "112"
+ ],
+ "confidence": 0.85
+}

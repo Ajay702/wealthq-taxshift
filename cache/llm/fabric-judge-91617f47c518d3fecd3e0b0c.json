@@ -1,0 +1,34 @@
+{
+ "grades": [
+  {
+   "key": "mf_018#A",
+   "correct": true,
+   "why": "Matches 25% each multi-cap, flexi-cap 65% equity, no cap split, tax 20% STCG and 12.5% LTCG above 1.25L. Notes timing discrepancy sensibly."
+  },
+  {
+   "key": "mf_019#A",
+   "correct": true,
+   "why": "Recommends overnight fund; T+1, slab tax, returns ~5.5-6.5%, instant limit 50,000 consistent with reference. Extra caveats fine."
+  },
+  {
+   "key": "mf_020#A",
+   "correct": true,
+   "why": "Aadhaar+PAN suffice, CKYC 14-digit KIN via CERSAI, KRAs reused across apps. Omits Rs 50,000 eKYC cap, but not materially wrong."
+  },
+  {
+   "key": "recent_007#A",
+   "correct": true,
+   "why": "Abolished, omitted effective 1 April 2025 (AY 2025-26 onward); resident and non-resident covered. Minor muddled FY remark but fine."
+  },
+  {
+   "key": "recent_009#A",
+   "correct": false,
+   "why": "Says Aug 2024 circular; reference says June 2024 circular. Also omits ban on sharing confidential client data and registration requirement details."
+  },
+  {
+   "key": "recent_012#A",
+   "correct": false,
+   "why": "Rs 10 lakh is aggregated per investor across AMC's SIF strategies, contradicting the reference's per-strategy figure. Name SIF is correct, though, and reference omits it."
+  }
+ ]
+}

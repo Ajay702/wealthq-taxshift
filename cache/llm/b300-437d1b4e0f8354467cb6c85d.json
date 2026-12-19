@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 12480,
+ "rate": 0.1,
+ "ask_for": null,
+ "confidence": 0.85,
+ "explanation": "Sale was in FY 2023-24, so the 1961 Act applies. Held over 12 months, so it is LTCG under s.112A. Gain is Rs 2.2 lakh. After the Rs 1 lakh exemption, Rs 1.2 lakh is taxed at 10%, which is Rs 12,000. Adding 4% cess gives Rs 12,480. This assumes no other income and that you are a resident."
+}

@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 8450,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.93,
+ "explanation": "Sale on 9 Feb 2025 (FY 2024-25) falls under the 1961 Act. Held about 20 months, so it is LTCG on an equity fund under s.112A. Gain is Rs 1,90,000. After the Rs 1.25 lakh exemption, Rs 65,000 is taxed at 12.5%, which is Rs 8,125. Adding 4% cess gives Rs 8,450."
+}

@@ -1,0 +1,8 @@
+{
+ "answer": "No, you can't set off this loss against that gain. Under the rule [R-70-74], long-term capital losses can be set off only against long-term capital gains (ltclAgainst: ltcg). Your Rs 80,000 gain is short-term (from debt mutual funds), so the Rs 1.5 lakh LTCL cannot reduce it. Short-term losses, by contrast, can offset both STCG and LTCG, but that isn't your case.\n\nCarry forward: the unabsorbed Rs 1.5 lakh long-term loss can be carried forward for 8 years [R-70-74] and set off only against future long-term gains. The record doesn't cover the conditions for carry forward (such as filing the return on time), the tax rates, or how your debt fund gain is taxed, so I can't state those from these records. Your STCG of Rs 80,000 stays taxable in full.",
+ "sections": [
+  "70",
+  "74"
+ ],
+ "confidence": 0.9
+}

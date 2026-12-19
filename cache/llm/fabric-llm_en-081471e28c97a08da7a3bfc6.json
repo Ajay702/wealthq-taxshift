@@ -1,0 +1,11 @@
+{
+ "answer": "Yes. For an NRI, interest from an NRO savings account in India is taxable in India (s.5, India-sourced income). Interest on an NRE savings account is exempt (s.10(4)(ii)) while you're a non-resident, so this applies only if the account is NRO or a resident-type account.\n\nRate: \n- Banks deduct TDS at 30% plus surcharge and cess on NRO interest (s.195), about 31.2% at minimum, more at higher income.\n- Under the old regime, the tax is at slab rates. For a non-resident, the Rs 2 lakh interest has no special concessional rate. The s.80TTA deduction (Rs 10,000) is for residents and is not available to NRIs. Basic exemption is Rs 2.5 lakh (old regime) or Rs 4 lakh (new regime, FY 2025-26), so if this is your only Indian income, actual tax could be nil or small. You can claim a refund by filing an ITR.\n- If the US-India DTAA applies, the tax on interest is capped at 15% (bank interest). You need a Tax Residency Certificate, Form 10F and a self-declaration to get TDS cut to 15%. You can claim a US foreign tax credit for the Indian tax.\n\nTips: Convert to NRE if funds are foreign-sourced. File an Indian ITR to reclaim excess TDS. Check the current-year rules and consult a CA, since I'm working from memory and haven't verified the latest figures.",
+ "sections": [
+  "5",
+  "10(4)(ii)",
+  "195",
+  "90",
+  "6"
+ ],
+ "confidence": 0.72
+}

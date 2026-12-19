@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "393",
+ "act": "2025",
+ "amount_inr": 100000,
+ "rate": 0.1,
+ "ask_for": null,
+ "confidence": 0.85,
+ "explanation": "For a resident senior citizen (60+), banks deduct 10% TDS on FD interest once interest at that bank exceeds ₹1,00,000 in the financial year. This was section 194A under the 1961 Act and is now section 393 under the 2025 Act. Without PAN the rate is 20%. Form 15H can prevent TDS if your tax is nil."
+}

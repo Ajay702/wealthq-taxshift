@@ -1,0 +1,9 @@
+{
+ "answer": "Target maturity funds (TMFs) are open-ended index debt funds that hold a basket of bonds (G-secs, SDLs, PSU bonds) maturing close to the fund's target date, and hold them to maturity. Examples are Bharat Bond ETF/FoF and CPSE/SDL/G-sec index funds 2030.\n\nWhy they can suit your 2030 goal:\n1. Lower interest-rate risk at the horizon: the fund's duration shrinks as 2030 nears. It matches your time frame, whereas a regular fund's duration stays roughly constant, so its NAV can swing with rates when you redeem.\n2. Predictable returns: the starting yield to maturity (YTM) roughly approximates your return if you hold to maturity, before expenses and small tracking error. A regular fund has no such anchor.\n3. Low cost: passive, so expense ratios are typically about 0.1–0.4%.\n4. High credit quality: mostly government or PSU papers.\n5. Tax: since April 2023, debt funds are taxed at your slab rate with no indexation, regardless of holding period. So TMFs have no tax edge over regular debt funds, and an FD is taxed the same way. The TMF's edge is rate-risk control and cost.\n\nCaveats:\n- The return isn't guaranteed. Interim NAV moves, tracking error and reinvestment of coupons all matter.\n- Exit before maturity can mean a gain or a loss.\n- Check that the maturity falls before you need the money. Pick a fund maturing in early or mid 2030 or earlier, not late 2030.\n- Check the YTM, and compare it with FD rates after tax.\n- Use a lump sum or SIP. Whether you can reach Rs 25 lakh depends on your corpus, the YTM and the years left. Today is 1 March 2026, so you have about 4 years.\n\nPlease check current YTMs, fund availability and the maturity dates on the fund factsheets. I haven't looked up live data here. This is general information, not personalised advice.",
+ "sections": [
+  "50AA",
+  "Section 2(42A)",
+  "Section 111A"
+ ],
+ "confidence": 0.8
+}

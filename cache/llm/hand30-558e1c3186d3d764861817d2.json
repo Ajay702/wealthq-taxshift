@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 9750,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.93,
+ "explanation": "Sale on 10 Jun 2025 (FY 2025-26, 1961 Act) after about 17 months is long-term. Gain is Rs 2,00,000. Less the Rs 1,25,000 exemption, the taxable amount is Rs 75,000. At 12.5% the tax is Rs 9,375. Income is below Rs 50 lakh, so there's no surcharge. With 4% cess the total is Rs 9,750."
+}

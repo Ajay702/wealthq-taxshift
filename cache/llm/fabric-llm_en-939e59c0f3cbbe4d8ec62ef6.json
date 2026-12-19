@@ -1,0 +1,12 @@
+{
+ "answer": "Yes, the dividend is taxable in India. Indian residents are taxed on global income, so the Rs 5,00,000 goes under \"Income from Other Sources\" at your slab rate (up to 30% plus surcharge and cess). There is no special dividend rate and no exemption.\n\nDTAA doesn't remove the Indian tax. It gives relief for the US tax you already paid, as a Foreign Tax Credit (FTC) under section 90 and Rule 128.\n\nKey points:\n- Under the India-US DTAA (Article 10), the US tax on dividends paid to Indian residents is capped at 25% for non-corporate holders. Typically 15% applies with a valid Form W-8BEN, so 25% may mean the form is missing or wasn't processed. Check this, because you may be able to reclaim the excess from the IRS.\n- The credit is limited to the lower of the US tax paid and the Indian tax on that income. The credit applies only to the DTAA-permitted amount.\n- Example: US tax at 25% is Rs 1,25,000. If your Indian marginal rate is 30% plus cess, Indian tax is about Rs 1,56,000. After the credit, you pay about Rs 31,000 more in India. If your Indian rate is below 25%, the excess credit is not refunded.\n- To claim it, file Form 67 before the ITR due date (or the belated or revised return date), and attach proof of US tax paid, such as the 1042-S. Report the assets in Schedule FA and the income in Schedule FSI/TR.\n\nNote: this is general guidance. Rates and rules should be checked against your own return or with a CA.",
+ "sections": [
+  "Section 5",
+  "Section 56(2)(i)",
+  "Section 90",
+  "Section 91",
+  "Rule 128",
+  "Form 67"
+ ],
+ "confidence": 0.85
+}

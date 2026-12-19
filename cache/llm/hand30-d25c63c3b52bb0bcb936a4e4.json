@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 1300,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.9,
+ "explanation": "Sale was in FY2025-26, so the 1961 Act applies. The 2021 lot gives LTCG of Rs 15,000. The 2025 lot is short-term, with a Rs 5,000 loss that sets off against LTCG. Net added LTCG is Rs 10,000. The Rs 1.25L exemption is already used up, so tax is 12.5% × 10,000 = 1,250, plus 4% cess = 1,300. No surcharge applies."
+}

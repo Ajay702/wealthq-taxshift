@@ -1,0 +1,12 @@
+{
+ "answer": "An FoF is taxed by what it holds, not by the fact that it's an FoF. Rates below apply to sales on or after 23 July 2024.\n\n1. **Equity-oriented FoF.** It qualifies if it puts at least 90% in an underlying fund that itself holds at least 90% in domestic equity. Gains up to 12 months are STCG at 20%. Gains after 12 months are LTCG at 12.5% on the amount above ₹1.25 lakh a year.\n2. **Debt FoF** (more than 65% in debt funds), bought after 1 April 2023. Gains are taxed at your slab rate, whatever the holding period.\n3. **Other FoFs** (international, gold, or hybrid mixes). Holding for 24 months or less is STCG at slab rate. Holding for more than 24 months is LTCG at 12.5% with no indexation.\n\n**Versus the underlying fund:**\n- An equity FoF is taxed the same as holding the equity fund directly.\n- A gold or international FoF has the 24-month threshold. A listed ETF on the same asset needs only 12 months.\n- Switches the FoF makes between underlying funds aren't taxed in your hands. Your own switches between funds are.\n- Expenses are charged twice, at the FoF and at the underlying fund.\n\nCheck the FoF's asset mix. The new Income-tax Act 2025 applies from 1 April 2026 and renumbers the sections. I expect the rates to stay the same, but I haven't checked.",
+ "sections": [
+  "111A",
+  "112A",
+  "112",
+  "50AA",
+  "2(42A)",
+  "10(23D)"
+ ],
+ "confidence": 0.8
+}

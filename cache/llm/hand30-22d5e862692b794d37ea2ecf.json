@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 9750,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.9,
+ "explanation": "LTCG is Rs 2,00,000. After the Rs 1,25,000 exemption, Rs 75,000 is taxed at 12.5%, which is Rs 9,375. The 87A rebate is not available against 112A tax, and no surcharge applies. Adding 4% cess gives Rs 9,750."
+}

@@ -1,0 +1,10 @@
+{
+ "action": "abstain",
+ "section": null,
+ "act": null,
+ "amount_inr": null,
+ "rate": null,
+ "ask_for": null,
+ "confidence": 0.7,
+ "explanation": "31 January 2028 is after today's date (19 Dec 2026), and FY 2027-28 rates aren't legislated yet. Budget 2027 could change them. Under current rules this would be LTCG at 12.5% above the Rs 1.25 lakh exemption, about Rs 34,450 with cess. Please check the date. If it's a typo, I can recompute."
+}

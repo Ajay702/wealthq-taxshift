@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "198",
+ "act": "2025",
+ "amount_inr": 7150,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.85,
+ "explanation": "Held about 18 months, so it's long-term. The sale falls in FY 2026-27, under the Income-tax Act 2025 (section 198, formerly 112A). Gain of 1.8L less 1.25L exemption leaves 55,000, taxed at 12.5% = 6,875. Adding 4% cess of 275 gives 7,150. Regime choice doesn't matter."
+}

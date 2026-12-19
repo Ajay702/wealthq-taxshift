@@ -1,0 +1,10 @@
+{
+ "action": "ask",
+ "section": null,
+ "act": null,
+ "amount_inr": null,
+ "rate": null,
+ "ask_for": "Please confirm the actual sale date. 4 August 2027 is in the future (today is 19 Dec 2026). Did you mean 4 August 2026?",
+ "confidence": 0.9,
+ "explanation": "A sale on 4 Aug 2027 can't have happened yet, and FY 2027-28 rates aren't settled. If you meant 4 Aug 2026, the holding period is about 3 months, so it is short-term. I can then compute the tax at the applicable rate plus 4% cess."
+}

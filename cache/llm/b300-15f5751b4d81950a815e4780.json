@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 31200,
+ "rate": 0.1,
+ "ask_for": null,
+ "confidence": 0.88,
+ "explanation": "Holding was about 25 months, so it is LTCG under section 112A of the 1961 Act (FY 2023-24). The rate was 10% above the Rs 1,00,000 exemption. (4,00,000 − 1,00,000) × 10% = Rs 30,000. Adding 4% cess gives Rs 31,200. No surcharge applies. I assumed STT was paid on a recognised exchange."
+}

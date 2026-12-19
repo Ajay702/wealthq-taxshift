@@ -1,0 +1,24 @@
+{
+ "grades": [
+  {
+   "key": "mf_017#A",
+   "correct": true,
+   "why": "Structure, falling duration, YTM predictability, low cost, slab-rate tax with no indexation all match; expense range 0.1–0.4% is close."
+  },
+  {
+   "key": "mf_017#B",
+   "correct": true,
+   "why": "Matches on structure, duration, YTM and Sec 50AA slab taxation. The 7%, 4-year figure of about Rs 19 lakh is correct."
+  },
+  {
+   "key": "mf_017#C",
+   "correct": true,
+   "why": "Core features are right. It concludes slab-rate tax under 50AA with no indexation, though it hedges on classification. 12.5% LTCG is rightly excluded."
+  },
+  {
+   "key": "mf_017#D",
+   "correct": false,
+   "why": "It doesn't confirm that TMF gains are taxed at slab rate under 50AA. It leaves open the 12.5% LTCG rate, which is materially unresolved against the reference."
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 0,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.93,
+ "explanation": "Flexi cap is equity-oriented; 15 months is long-term. The sale was in FY 2024-25, after 23 July 2024, so LTCG is taxed at 12.5% under section 112A of the 1961 Act. The first Rs 1.25 lakh of LTCG is exempt, so the Rs 40,000 gain is fully exempt. Extra tax is nil, whatever your other income."
+}

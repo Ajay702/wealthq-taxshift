@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": 0,
+ "rate": 0.125,
+ "ask_for": null,
+ "confidence": 0.93,
+ "explanation": "Equity fund held over 12 months gives LTCG under section 112A. The ₹50,000 gain is below the exemption, which was ₹1 lakh before 23 July 2024 and ₹1.25 lakh after. So the tax is nil, whatever the July sale date. The rate was 10% before 23 July and 12.5% after. Your income level doesn't change this."
+}

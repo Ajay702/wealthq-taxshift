@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "50AA",
+ "act": "1961",
+ "amount_inr": 68640,
+ "rate": 0.3,
+ "ask_for": null,
+ "confidence": 0.88,
+ "explanation": "Debt fund bought after 1 Apr 2023 is deemed short-term gain under s.50AA, whatever the holding period. Gain is ₹2,20,000, taxed at the 30% slab rate (FY 2023-24, 1961 Act). Add 4% cess for ₹68,640. No surcharge, since income is under ₹50 lakh."
+}

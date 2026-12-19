@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "111A",
+ "act": "1961",
+ "amount_inr": 23400,
+ "rate": 0.15,
+ "ask_for": null,
+ "confidence": 0.9,
+ "explanation": "Held about 8 months, so it's short-term equity-oriented fund gain. The sale was on 19-Jul-2024, before the 23-Jul-2024 rate change, so 15% applies under s.111A. Tax is ₹22,500. Total income is about ₹36.5 lakh, under ₹50 lakh, so no surcharge. Adding 4% cess gives ₹23,400."
+}

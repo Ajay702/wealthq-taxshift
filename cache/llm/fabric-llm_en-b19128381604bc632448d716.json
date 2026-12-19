@@ -1,0 +1,9 @@
+{
+ "answer": "A segregated portfolio (side-pocketing, SEBI circular Dec 2018) separates the downgraded/defaulted paper from the rest of the fund. You don't lose your money by default, but the side-pocketed part is at risk.\n\nWhat happens:\n- Each investor gets units in the new segregated fund, equal to their holding in the main fund on the cut-off date. Unit count is 1:1.\n- The main fund continues with the good assets. You can redeem those units at the normal NAV.\n- The segregated units can't be redeemed. They may be listed on an exchange, but trading is usually thin and at a deep discount.\n- Recoveries from the bad paper are paid out to you as they come in. Recovery may be partial, full, or nil.\n\nConditions: it applies only when a holding is downgraded to below investment grade (below BBB-) and the AMC's trustees approve it. It is allowed only for open-ended debt schemes. Check your AMC's notice and your statement for the segregated units.\n\nTax: Check with a tax adviser. Cost of acquisition is split between the two portfolios in proportion to NAV. The holding period carries over from the original units.\n\nNext steps: Read the AMC's notice, check the cut-off NAV and the split, and decide whether to stay in the main fund based on its remaining credit quality.",
+ "sections": [
+  "Section 49(2AF)",
+  "Section 49(2AG)",
+  "Section 2(42A)"
+ ],
+ "confidence": 0.8
+}

@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "111A",
+ "act": "1961",
+ "amount_inr": 312,
+ "rate": 0.2,
+ "ask_for": null,
+ "confidence": 0.88,
+ "explanation": "FIFO: 100 units (gain 5,000) and 100 units (gain 7,000) are long-term. LTCG of 12,000 is under the Rs 1.25 lakh exemption, so its tax is nil. The last 50 units were held under 12 months, so STCG is 1,500. Sale is after 23 Jul 2024, so the rate is 20%: 300, plus 4% cess = 312. No surcharge applies."
+}

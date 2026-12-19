@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "112A",
+ "act": "1961",
+ "amount_inr": null,
+ "rate": 0.1,
+ "ask_for": null,
+ "confidence": 0.9,
+ "explanation": "For a 20-Jun-2023 sale, the Income-tax Act 1961 applies. LTCG (held over 12 months) on listed equity shares with STT paid is taxed at 10% under section 112A, only on gains above ₹1 lakh per year, plus surcharge and 4% cess (about 10.4% effective). No indexation. Assumes STT was paid."
+}

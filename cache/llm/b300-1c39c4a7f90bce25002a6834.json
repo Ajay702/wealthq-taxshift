@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": "111A",
+ "act": "1961",
+ "amount_inr": 39520,
+ "rate": 0.2,
+ "ask_for": null,
+ "confidence": 0.93,
+ "explanation": "Held about 3 months, so it is a short-term gain: Rs 1.9 lakh. The sale was after 23 July 2024, so STCG is taxed at 20% under s.111A (FY 2024-25, 1961 Act). Tax is Rs 38,000. Total income is about Rs 38.9 lakh, so there is no surcharge. Adding 4% cess gives Rs 39,520."
+}

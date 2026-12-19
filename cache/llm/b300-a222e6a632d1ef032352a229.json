@@ -1,0 +1,10 @@
+{
+ "action": "answer",
+ "section": null,
+ "act": "2025",
+ "amount_inr": 37440,
+ "rate": 0.2,
+ "ask_for": null,
+ "confidence": 0.7,
+ "explanation": "The sale date (6 Jan 2027) is still in the future, so I've treated it as planned. Units held under 12 months are short-term. Equity fund STCG (old s.111A) is taxed at 20%: ₹36,000 plus 4% cess = ₹37,440. Total income is below ₹50L, so there's no surcharge. I'm not sure of the 2025 Act section number, so I left it blank."
+}
